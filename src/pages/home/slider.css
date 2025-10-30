@@ -1,0 +1,55 @@
+/* Tailwind overrides for Swiper controls */
+.swiper-button-next,
+.swiper-button-prev {
+  background-color: rgba(255, 255, 255, 0.7); /* Slight background */
+  padding: 10px;
+  border-radius: 50%;
+}
+
+/* Adjust active control size */
+.swiper-pagination-bullet-active {
+  width: 16px;
+  height: 16px;
+  background-color: #5964d3; /* Active control color */
+}
+
+.swiper-pagination-bullet {
+  width: 10px;
+  height: 10px;
+  background-color: #d1d1d1; /* Inactive control color */
+}
+
+
+
+
+/*  */
+
+.pagination-swiper .swiper-pagination-bullet {
+	width: 8px;
+	height: 8px;
+	background-color: #ccc; /* Default inactive color */
+	opacity: 1;
+	border-radius: 9999px;
+	transition: all 0.3s ease;
+}
+
+.pagination-swiper .swiper-pagination-bullet-active {
+	width: 50px;
+	background-color: #6E00B7; /* Active color */
+}
+
+/*  */
+
+.company-details-swiper .swiper-pagination{
+  bottom: -50px !important;
+}
+
+.company-details-swiper .swiper-button-next, .company-details-swiper .swiper-button-prev{
+  color: black !important;
+  height: 30px;
+  width: 30px;
+}
+.company-details-swiper .swiper-button-next::after, .company-details-swiper .swiper-button-prev::after{
+  font-size: 10px;
+  font-weight: bold;
+}

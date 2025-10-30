@@ -1,0 +1,156 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=DM+Serif+Display:ital@0;1&display=swap");
+/* @import "tailwindcss"; */
+
+@theme {
+  --font-sans: "DM Sans" !important;
+  --font-serif: "DM Serif Display" !important;
+  --color-primary: #6e00b7 !important;
+  --color-para: #666666 !important;
+  --color-secondary: #070027 !important;
+
+  /* aur bhi variables */
+}
+.home {
+  --font-sans: "DM Sans", sans-serif !important;
+  --color-primary: #6e00b7 !important;
+  --color-para: #666666 !important;
+  --color-secondary: #070027 !important;
+
+  /* add more variables as needed */
+}
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+
+.scroll::-webkit-scrollbar {
+  display: none;
+}
+.home .font-sans{
+  font-family: "DM Sans", sans-serif !important;
+}
+.home .font-serif{
+  font-family: "DM Serif Display", serif !important;
+}
+.home .text-primary{
+  color: #6e00b7 !important;
+}
+.home .bg-primary{
+  background-color: #6e00b7 !important;
+}
+.home .text-secondary{
+  color:  black !important;
+}
+
+/* .home h1 {
+  font-family: var(--font-serif);
+  color: var(--color-primary);
+}
+
+.home p {
+  font-family: var(--font-sans);
+  color: var(--color-para);
+} */
+
+
+.home section {
+  max-width: 1440px !important;
+  margin: 0 auto !important;
+  padding: 0 18px !important;
+}
+
+@media only screen and (max-width:650px) {
+
+  .mobile-hero {
+     height: 200px !important;
+  }
+}
+@media only screen and (max-width:460px) {
+
+  .mobile-hero {
+     height: 130px !important;
+  }
+}
+@media only screen and (max-width:500px) {
+
+  .one-box {
+     height: 180px !important;
+  }
+  .one-img {
+     height: 180px !important;
+  }
+}
+@media only screen and (max-width:400px) {
+
+  .one-box {
+     height: 150px;
+  }
+  .one-img {
+     height: 150px;
+  }
+}
+
+
+.hero {
+  background: #6e00b7 !important;
+  background: linear-gradient(360deg,
+      rgb(110, 0, 183) 5%,
+      rgba(255, 255, 255, 1) 90%) !important;
+}
+
+/* .hero {
+  background: radial-gradient(circle at 50% 20%, rgba(255, 255, 255, 0.5), transparent 40%),
+    linear-gradient(to bottom, #ffffff 0%, #f8e7ff 30%, #b36cf6 60%, #6414e9 100%);
+} */
+
+.home a {
+  font-weight: 500 !important;
+  color: #646cff !important;
+  text-decoration: inherit !important;
+}
+
+.home a:hover {
+  color: #535bf2 !important;
+}
+
+.home {
+  margin: 0 !important;
+  min-width: 320px !important;
+  min-height: 100vh !important;
+}
+
+.home h1 {
+  line-height: 1.1 !important;
+}
+
+.home button {
+  border-radius: 8px !important;
+  cursor: pointer !important;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+
+}
+.home .from-cuspurple-100 {
+  background-color: oklch(94.6% 0.033 307.174) !important;
+}
+.home .to-cuspurple-200 {
+  background-color: oklch(90.2% 0.063 306.703) !important;
+}
