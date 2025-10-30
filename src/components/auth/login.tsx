@@ -1,6 +1,4 @@
 import { EyeIcon, EyeSlashIcon } from '@heroicons/react/24/outline'
-import { QuestionMarkCircleIcon } from '@heroicons/react/24/solid'
-import { Tooltip } from 'flowbite-react'
 import React, { useState } from 'react'
 import {
 	Control,
@@ -35,6 +33,7 @@ interface LoginProps {
 	showHighlights?: boolean
 	showSubmitButton?: boolean
 	openforgotPassword?: boolean
+	labelClass?: string
 }
 
 export const Login: React.FC<LoginProps> = ({
@@ -46,7 +45,8 @@ export const Login: React.FC<LoginProps> = ({
 	isLoading,
 	openforgotPassword = false,
 	showSubmitButton = true,
-	showHighlights = true
+	showHighlights = true,
+	labelClass
 }) => {
 	const { t } = useTranslation()
 	const [_searchParams, setSearchParams] = useSearchParams()
@@ -61,7 +61,7 @@ export const Login: React.FC<LoginProps> = ({
 
 	return (
 		<div>
-			<h2 className="font-domine text-[#123258] lg:text-3xl text-[22px] font-bold leading-10 pb-2 max-lg:text-center">
+			{/* <h2 className="font-domine text-[#123258] lg:text-3xl text-[22px] font-bold leading-10 pb-2 max-lg:text-center">
 				{t(tKey('title'))}
 			</h2>
 			<p className="whitespace-nowrap max-lg:px-5 flex items-center gap-x-1 text-secondary font-nunito text-base font-normal leading-6 pb-4 2xl:pb-8 max-lg:text-center">
@@ -69,7 +69,7 @@ export const Login: React.FC<LoginProps> = ({
 				<Tooltip placement="bottom" style="light" content={t(tKey('tooltip'))}>
 					<QuestionMarkCircleIcon className="cursor-pointer h-7 w-7 p-px fill-[#C7D1D9] stroke-white" />
 				</Tooltip>
-			</p>
+			</p> */}
 			<div className="max-lg:px-5">
 				<div className="flex flex-col gap-y-5">
 					{!showEmailInput ? (
@@ -126,6 +126,7 @@ export const Login: React.FC<LoginProps> = ({
 									type="email"
 									autoFocus={true}
 									value={value}
+									labelClass={labelClass}
 									onChange={event => {
 										onChange(event.target.value)
 										setShowEmailInput(
@@ -151,6 +152,7 @@ export const Login: React.FC<LoginProps> = ({
 							autoCorrect="off"
 							autoComplete="new-password"
 							name="password"
+							labelClass={labelClass}
 							labelText={t(tKey('labels.password'))}
 						/>
 						<div

@@ -12,6 +12,7 @@ interface InputProps extends InputHTMLAttributes<HTMLInputElement> {
 	register?: UseFormRegister<any>
 	errors?: FieldErrors<FieldValues>
 	className?: string
+	labelClass?: string
 }
 
 export const Input = ({
@@ -117,7 +118,7 @@ export const LabelInput = ({ labelText, index, name, register, errors, ...props 
 			<div className={clsx('relative overflow-visible rounded-md', props.className)}>
 				<label
 					htmlFor="name"
-					className="absolute -top-2.5 text-xs cursor-text px-0.5 text-primary bg-white left-3 transition-all duration-300">
+					className={clsx("absolute -top-2.5 text-xs cursor-text px-0.5 text-primary bg-white left-3 transition-all duration-300", props.labelClass)}>
 					{labelText}
 				</label>
 				<input

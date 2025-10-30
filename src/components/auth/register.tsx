@@ -24,6 +24,7 @@ interface RegisterProps {
 	isLoading: boolean
 	showSubmitButton?: boolean
 	showHighlights?: boolean
+	labelClass?: string
 }
 
 export const Register: React.FC<RegisterProps> = ({
@@ -33,7 +34,8 @@ export const Register: React.FC<RegisterProps> = ({
 	control,
 	isLoading,
 	showSubmitButton = true,
-	showHighlights = true
+	showHighlights = true,
+	labelClass
 }) => {
 	const { t } = useTranslation()
 	const tKey = getTKey('auth')
@@ -61,6 +63,7 @@ export const Register: React.FC<RegisterProps> = ({
 						id="fname"
 						labelText={t(tKey('register.labels.firstName'))}
 						errors={errors}
+						labelClass={labelClass}
 					/>
 
 					<LabelInput
@@ -69,12 +72,14 @@ export const Register: React.FC<RegisterProps> = ({
 						name="lname"
 						labelText={t(tKey('register.labels.lastName'))}
 						errors={errors}
+						labelClass={labelClass}
 					/>
 					<LabelInput
 						labelText={t(tKey('register.labels.email'))}
 						name="email"
 						register={register}
 						errors={errors}
+						labelClass={labelClass}
 					/>
 					<Controller
 						control={control}
