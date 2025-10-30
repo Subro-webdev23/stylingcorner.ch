@@ -1,4 +1,5 @@
-import { FaInstagram, FaLinkedinIn, FaTiktok } from "react-icons/fa";
+import { AppointoWhiteIcon } from 'assets/icons'
+import { FaInstagram, FaLinkedinIn, FaTiktok } from 'react-icons/fa'
 
 export default function Footer() {
   return (
@@ -9,11 +10,7 @@ export default function Footer() {
           {/* Logo Section */}
           <div className="col-span-1">
             <div className="mb-8">
-              <img
-                src="/images/black-logo.png"
-                alt="Styling Corner Logo"
-                className="h-auto w-auto"
-              />
+              <img src={AppointoWhiteIcon} alt="Styling Corner Logo" className="h-auto w-auto" />
             </div>
           </div>
 
@@ -111,7 +108,7 @@ export default function Footer() {
           {/* Copyright */}
           <div className="lg:mb-0 md:px-7 px-2">
             <p className="font-sans font-light md:text-[16px] text-[14px] text-white mx-auto text-center">
-              © 2025 Styling Corner |{" "}
+              © 2025 Styling Corner |{' '}
               <span className="text-white hover:text-purple-200 transition-colors font-bold italic">
                 Customer-Login
               </span>
@@ -124,9 +121,7 @@ export default function Footer() {
             <div className="flex items-center gap-4 font-sans md:text-[16px] text-[14px] font-light text-white ">
               <p className="hover:text-white transition-colors">AGB's</p>
               <span>|</span>
-              <p className="hover:text-white transition-colors">
-                Data Protection Center
-              </p>
+              <p className="hover:text-white transition-colors">Data Protection Center</p>
               <span>|</span>
               <p className="hover:text-white transition-colors">Imprint</p>
             </div>
@@ -134,5 +129,5 @@ export default function Footer() {
         </div>
       </div>
     </footer>
-  );
+  )
 }

@@ -7,8 +7,7 @@ import { toast } from 'react-toastify'
 
 import * as yup from 'yup'
 
-import { AppointoGreenIcon, CheckmarkIcon, DeleteIcon, StylingCornerColorIcon } from 'assets/icons'
-import { ReactComponent as PoweredByIcon } from 'assets/svgs/powered-by.svg'
+import { AppointoWhiteIcon, CheckmarkIcon, DeleteIcon, HomeLogo } from 'assets/icons'
 import { LanguageMenu } from 'components/app/language-menu'
 import { AppLayout } from 'components/app/layout'
 import { Modal } from 'components/app/modal'
@@ -436,7 +435,7 @@ export const Auth = () => {
 							/>
 						</div>
 						<div className="flex flex-col mb-6 items-center">
-							<img src={StylingCornerColorIcon} className="w-52" />
+							<img src={HomeLogo} className="w-52" />
 						</div>
 
 						{!isMobile && (
@@ -506,17 +505,17 @@ export const Auth = () => {
 								</div>
 							</form>
 						)}
-						<PoweredByIcon
+						{/* <PoweredByIcon
 							onClick={() => window.open('https://resolut-technologies.ch/', '_blank')}
 							className="ml-auto cursor-pointer max-lg:hidden mt-auto relative max-md:h-12 max-md:w-48 bottom-0 translate-y-4 mr-4 md:mb-7 md:mr-8"
-						/>
+						/> */}
 					</div>
 					<div className="lg:hidden">
 						<AppLayout renderHeader>
 							<div className="relative flex flex-col items-center gap-y-6 h-screen">
 								<div className="relative flex flex-col items-center gap-y-2.5 w-full h-80 pt-11 bg-blue-gradient">
-									<img src={AppointoGreenIcon} className="w-52" />
-									<h3 className="uppercase text-[22px] text-[#FFF]">Styling Corner</h3>
+									<img src={AppointoWhiteIcon} className="w-52" />
+									{/* <h3 className="uppercase text-[22px] text-[#FFF]">Styling Corner</h3> */}
 									<svg
 										xmlns="http://www.w3.org/2000/svg"
 										width="375"
@@ -592,10 +591,10 @@ export const Auth = () => {
 												isLoading={isLoading.otp}
 											/>
 										)}
-										<PoweredByIcon
+										{/* <PoweredByIcon
 											onClick={() => window.open('https://resolut-technologies.ch/', '_blank')}
 											className="ml-auto cursor-pointer mt-auto max-md:h-12 relative max-md:w-48 bottom-0 translate-y-4 mr-4"
-										/>
+										/> */}
 									</form>
 								)}
 							</div>
