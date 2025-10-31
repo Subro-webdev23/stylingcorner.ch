@@ -128,12 +128,12 @@ export const Footer = ({ className }: FooterProps) => {
 
 			<div className="flex max-md:flex-col max-md:gap-6 md:items-center md:justify-between">
 				<p className="text-sm md:text-base leading-6">
-					© {new Date().getFullYear()} Styling Corner |{' '}
-					<span
+					© {new Date().getFullYear()} Styling Corner{' '}
+					{/* <span
 						onClick={() => navigate('/auth')}
 						className="text-white cursor-pointer hover:underline">
 						Kunden Login
-					</span>{' '}
+					</span>{' '} */}
 				</p>
 				<div className="flex items-center gap-4">
 					<Link

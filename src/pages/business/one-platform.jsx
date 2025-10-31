@@ -8,62 +8,62 @@ function OnePlatform() {
     {
       src: "/images/p1.jpg",
       name: "Salon",
-      href: "/",
+      href: "/search-results",
     },
     {
       src: "/images/p2.jpg",
       name: "Medizinisches Spa",
-      href: "/",
+      href: "/search-results",
     },
     {
       src: "/images/p3.jpg",
       name: "Spa & Sauna",
-      href: "/",
+      href: "/search-results",
     },
     {
       src: "/images/p4.jpg",
       name: "Massage",
-      href: "/",
+      href: "/search-results",
     },
     {
       src: "/images/p5.jpg",
       name: "Fitness and relaxation",
-      href: "/",
+      href: "/search-results",
     },
     {
       src: "/images/p6.jpg",
       name: "Physiotherapy",
-      href: "/",
+      href: "/search-results",
     },
     {
       src: "/images/p7.jpg",
       name: "healthcare facility",
-      href: "/",
+      href: "/search-results",
     },
     {
       src: "/images/p8.jpg",
       name: "Tattoos and piercings",
-      href: "/",
+      href: "/search-results",
     },
     {
       src: "/images/p9.jpg",
       name: "tanning salon",
-      href: "/",
+      href: "/search-results",
     },
     {
       src: "/images/p10.jpg",
       name: "Pet care",
-      href: "/",
+      href: "/search-results",
     },
     {
       src: "/images/p11.jpg",
       name: "Barber",
-      href: "/",
+      href: "/search-results",
     },
     {
       src: "/images/p12.jpg",
       name: "Nails",
-      href: "/",
+      href: "/search-results",
     },
   ];
 
@@ -115,7 +115,9 @@ function OnePlatform() {
                 </div>
 
                 <div className="absolute  bottom-4 left-4 right-4 opacity-0 transition-all duration-300 ease-in-out group-hover:opacity-100">
-                  <div className="bg-purple-600 opacity-80  rounded-full px-4 py-3 flex items-center justify-between transform translate-y-full transition-transform duration-500 ease-out group-hover:translate-y-0">
+                  <div
+                    onClick={() => navigate(image.href)}
+                    className="bg-purple-600 opacity-80  rounded-full px-4 py-3 flex items-center justify-between transform translate-y-full transition-transform duration-500 ease-out group-hover:translate-y-0">
                     <h3 className="text-white font-semibold sm:text-lg text-[12px]">{image.name}</h3>
                     <div className="bg-white rounded-full sm:p-2 p-1">
                       <ArrowRight className="sm:w-4 sm:h-4 h-2 w-2 text-purple-600" />
