@@ -590,7 +590,7 @@
 			"textCopied": "Company Url Copied Successfully!",
 			"thanksNote": "Thanks for booking your appointment. Bring this QR code at the time of appointment.",
 			"bringQRCode": "Bring this QR code at the time of appointment.",
-			"makeAppointment": "Make An <i class='font-bold' style='color:#6E00B7;font-family:emoji;'>Appointment</i>",
+			"makeAppointment": "Make An <i class='font-bold' style='color:#6E00B7;font-family:emoji; letter-spacing:0px'>Appointment</i>",
 			"days": {
 				"monday": "Mon",
 				"tuesday": "Tue",
