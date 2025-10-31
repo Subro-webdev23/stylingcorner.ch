@@ -114,7 +114,7 @@ export const Home = () => {
 								))}
 							</div> */}
 
-							<div className="absolute left-2/3 h-full right-0 -z-10 top-4">
+							<div className="absolute left-2/3 h-full right-0 z-1 top-4">
 								{/* <Swiper
 									slidesPerView={1}
 									loop={true}
