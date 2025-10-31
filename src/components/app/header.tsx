@@ -776,7 +776,7 @@ export const HomeHeader = () => {
 							</Link>
 							<Link
 								to="/auth"
-								className="text-black font-normal py-1 px-2 lg:py-2 lg:px-4 text-xs lg:text-base rounded-lg">
+								className="text-white bg-[#6E00B7] cursor-pointer px-3 py-2.5 rounded-md text-md font-normal">
 								{t('home.buttons.login')}
 							</Link>
 						</div>

@@ -609,8 +609,10 @@ export const CompanyDetails = () => {
 				/> */}
 				<div className="flex self-start w-full items-center justify-between py-5">
 					<div className="flex items-start w-full lg:items-center gap-2 lg:gap-4">
-
-						<PinkEllipseIcon className="absolute top-[-5%] left-[-25%] w-[1250px] 2xl:w-[1500px] " style={{ height:1050}}/>
+						<PinkEllipseIcon
+							className="absolute top-[-5%] left-[-25%] w-[1250px] 2xl:w-[1500px] "
+							style={{ height: 1050 }}
+						/>
 						<img
 							loading="lazy"
 							src={company?.logo_url}
@@ -655,7 +657,8 @@ export const CompanyDetails = () => {
 										</div>
 									</div>
 									<p className="text-primary max-md:hidden text-sm">
-										({company?.total_reviews}{''})
+										({company?.total_reviews}
+										{''})
 										{/* {company?.total_reviews === 1 ? t(tKey('review')) : t(tKey('reviews'))} */}
 									</p>
 								</div>
@@ -685,7 +688,9 @@ export const CompanyDetails = () => {
 													const pauseStart = DateTime.fromObject(schedule?.pause_start).toFormat(
 														'HH:mm'
 													)
-													const pauseEnd = DateTime.fromObject(schedule?.pause_end).toFormat('HH:mm')
+													const pauseEnd = DateTime.fromObject(schedule?.pause_end).toFormat(
+														'HH:mm'
+													)
 													const end = DateTime.fromObject(schedule?.end).toFormat('HH:mm')
 
 													const hasPause = !DateTime.fromObject(schedule?.pause_start).equals(
@@ -700,7 +705,7 @@ export const CompanyDetails = () => {
 										)}
 									</p>
 								</div>
-								<div className='flex'>
+								<div className="flex">
 									<MapPinIcon className="h-6 w-6 text-black-500" />
 									<Link
 										to={company?.google_map as string}
@@ -709,8 +714,7 @@ export const CompanyDetails = () => {
 										<p className="text-primary text-sm">
 											{company?.address} {company?.address_no}, {company?.zip} {company?.city}
 										</p>
-										<div
-											className="items-center justify-center text-sm px-1 text-[#6E00B7] underline">
+										<div className="items-center justify-center text-sm px-1 text-[#6E00B7] underline">
 											See on map
 										</div>
 									</Link>
@@ -759,7 +763,7 @@ export const CompanyDetails = () => {
 						</div>
 					</div>
 					<div className="max-lg:hidden flex items-center gap-4 -mb-5">
-						<div className="bg-white group border cursor-pointer rounded-full flex items-center justify-center">	
+						<div className="bg-white group border cursor-pointer rounded-full flex items-center justify-center">
 							<ShareCompanyIcon
 								onClick={() => setOpenShareModal(true)}
 								className="cursor-pointer shrink-0"
@@ -790,20 +794,19 @@ export const CompanyDetails = () => {
 							loop={true}
 							autoplay={{
 								delay: 2500,
-								disableOnInteraction: false,
+								disableOnInteraction: false
 							}}
 							breakpoints={{
 								768: { slidesPerView: 2 },
 								1024: { slidesPerView: 3 }
 							}}
 							pagination={{ clickable: true }}
-							className="swiper-container pagination-swiper company-details-swiper overflow-visible overflow-x-clip !mb-20"
-						>
+							className="swiper-container pagination-swiper company-details-swiper overflow-visible overflow-x-clip !mb-20">
 							{company?.slider_url && (
 								<SwiperSlide>
 									<img
 										onClick={() => {
-											setSelectedImageIndex(0);
+											setSelectedImageIndex(0)
 										}}
 										loading="lazy"
 										className="object-cover bg-white object-center border border-[#B790D8] h-52 cursor-pointer rounded-[18px] w-full"
@@ -817,8 +820,8 @@ export const CompanyDetails = () => {
 								<SwiperSlide key={index}>
 									<img
 										onClick={() => {
-											const imageIndex = company?.slider_url ? index + 1 : index;
-											setSelectedImageIndex(imageIndex);
+											const imageIndex = company?.slider_url ? index + 1 : index
+											setSelectedImageIndex(imageIndex)
 										}}
 										loading="lazy"
 										className="object-cover bg-white object-center border border-[#B790D8] h-52 cursor-pointer rounded-[18px] w-full"
@@ -833,8 +836,6 @@ export const CompanyDetails = () => {
 
 				<div className="flex max-lg:w-full max-lg:flex-col items-start gap-6 lg:gap-[37px]">
 					<div className="flex max-lg:w-full flex-col gap-y-6 lg:gap-y-[33px] basis-full overflow-hidden lg:basis-[70%]">
-						
-
 						<div ref={categoriesRef} className="max-w-[99%] lg:max-w-[99%]">
 							<Swiper
 								slidesPerView="auto"
@@ -997,7 +998,7 @@ export const CompanyDetails = () => {
 								<p className="text-primary">{t(tKey('noServices'))}</p>
 							)}
 							{visibleServices < filteredServices.length && (
-								<div className='w-full justify-center flex border-b border-[#B790D8]'>
+								<div className="w-full justify-center flex border-b border-[#B790D8]">
 									<button
 										onClick={handleShowMore}
 										className="bg-[#6E00B7] rounded-md font-light text-xs cursor-pointer flex items-center gap-2.5 p-2 text-white -mb-4 mt-5">
@@ -1215,7 +1216,7 @@ export const CompanyDetails = () => {
 							</Link>
 						</div>
 						<div ref={reviewsRef} className="flex flex-col gap-6">
-							<div className='flex justify-between'>
+							<div className="flex justify-between">
 								<h1 className="text-primary font-domine font-bold text-lg">{t(tKey('reviews'))}</h1>
 								{reviews.length > 6 && !showAllReviews && (
 									<button
@@ -1269,88 +1270,90 @@ export const CompanyDetails = () => {
 										loop={true}
 										autoplay={{
 											delay: 2500,
-											disableOnInteraction: false,
+											disableOnInteraction: false
 										}}
 										pagination={{ clickable: true }}
 										navigation={{
 											nextEl: '.swiper-button-next-custom',
-											prevEl: '.swiper-button-prev-custom',
+											prevEl: '.swiper-button-prev-custom'
 										}}
 										modules={[Pagination, Autoplay, Navigation]}
-										className="max-w-6xl mx-auto testimonial-swiper pagination-swiper overflow-visible mb-8 !pb-10"
-									>
-									{(showAllReviews ? reviews : reviews.slice(0, 6))
-										.sort(
-											(a, b) =>
-												DateTime.fromISO(b.created_date).toMillis() -
-												DateTime.fromISO(a.created_date).toMillis()
-										)
-										.map(review => (
-											<SwiperSlide>
-											<div
-												style={{ boxShadow: '0px 4px 24px 0px #1232580F' }}
-												key={review._id}
-												className="border border-[#D3E3F1] p-4 bg-white gap-3.5 rounded-xl flex flex-col">
-												<div className='flex'>
-													<img
-														loading="lazy"
-														src={
-															!review.id_client ||
-															review.id_client === null ||
-															review.id_client?.profile_url === 'crm'
-																? ProfilePhotoIcon
-																: review.id_client?.profile_url
-														}
-														className="lg:size-14 size-8 rounded-full shrink-0 border border-[#CFD8DC] object-cover object-center"
-													/>
-													<div className="flex w-full flex-col gap-3 justify-center px-3.5">
-														<div className="items-start flex flex-col w-full justify-between">
-															<h3 className="text-primary font-bold text-sm">
-																{review.id_client
-																	? review.id_client?.fname + ' ' + review.id_client?.lname
-																	: review?.client_name}
-															</h3>
-															
-															<p className="text-[#07002780] text-xs">
-																{getDuration(DateTime.fromISO(review.created_date))} ago
+										className="max-w-6xl mx-auto testimonial-swiper pagination-swiper overflow-visible mb-8 !pb-10">
+										{(showAllReviews ? reviews : reviews.slice(0, 6))
+											.sort(
+												(a, b) =>
+													DateTime.fromISO(b.created_date).toMillis() -
+													DateTime.fromISO(a.created_date).toMillis()
+											)
+											.map(review => (
+												<SwiperSlide>
+													<div
+														style={{ boxShadow: '0px 4px 24px 0px #1232580F' }}
+														key={review._id}
+														className="border border-[#D3E3F1] p-4 bg-white gap-3.5 rounded-xl flex flex-col">
+														<div className="flex">
+															<img
+																loading="lazy"
+																src={
+																	!review.id_client ||
+																	review.id_client === null ||
+																	review.id_client?.profile_url === 'crm'
+																		? ProfilePhotoIcon
+																		: review.id_client?.profile_url
+																}
+																className="lg:size-14 size-8 rounded-full shrink-0 border border-[#CFD8DC] object-cover object-center"
+															/>
+															<div className="flex w-full flex-col gap-3 justify-center px-3.5">
+																<div className="items-start flex flex-col w-full justify-between">
+																	<h3 className="text-primary font-bold text-sm">
+																		{review.id_client
+																			? review.id_client?.fname + ' ' + review.id_client?.lname
+																			: review?.client_name}
+																	</h3>
+
+																	<p className="text-[#07002780] text-xs">
+																		{getDuration(DateTime.fromISO(review.created_date))} ago
+																	</p>
+																</div>
+															</div>
+														</div>
+														<div className="flex w-full flex-col gap-3">
+															<div className="flex items-center w-full justify-between">
+																<div className="flex items-center gap-1">
+																	{[1, 2, 3, 4, 5].map(star => (
+																		<StarIcon
+																			key={star}
+																			className={clsx(
+																				review.stars >= star
+																					? 'text-[#FFB400] stroke-[#FFB400]'
+																					: 'text-white stroke-[#FFB400]',
+																				'h-4 w-4 flex-shrink-0'
+																			)}
+																			aria-hidden="true"
+																		/>
+																	))}
+																	<span className="font-semibold px-2">
+																		{Number(review.stars).toFixed(1)}
+																	</span>
+																</div>
+															</div>
+															<p className="text-primary text-sm min-h-40">
+																{review.review.slice(0, 300)}
 															</p>
 														</div>
 													</div>
-												</div>
-												<div className="flex w-full flex-col gap-3">
-													<div className="flex items-center w-full justify-between">
-														<div className="flex items-center gap-1">
-															{[1, 2, 3, 4, 5].map(star => (
-																<StarIcon
-																	key={star}
-																	className={clsx(
-																		review.stars >= star
-																			? 'text-[#FFB400] stroke-[#FFB400]'
-																			: 'text-white stroke-[#FFB400]',
-																		'h-4 w-4 flex-shrink-0'
-																	)}
-																	aria-hidden="true"
-																/>
-															))} 
-															<span className='font-semibold px-2'>{Number(review.stars).toFixed(1)}</span>
-														</div>
-													</div>
-													<p className="text-primary text-sm min-h-40">{review.review.slice(0,300)}</p>
-												</div>
-											</div>
-											</SwiperSlide>
-										))}
+												</SwiperSlide>
+											))}
 										<div className="flex justify-center items-center gap-4 absolute w-full bottom-[-12%]">
-												<button className="swiper-button-prev-custom w-10 h-10 rounded-full flex items-center justify-center text-white text-lg">
-													<img src={SliderLeftArrow} alt="SliderLeftArrow" />
-												</button>
-												<button className="swiper-button-next-custom w-10 h-10 rounded-full flex items-center justify-center text-white text-lg">
-													<img src={SliderRightArrow} />
-												</button>
+											<button className="swiper-button-prev-custom w-10 h-10 rounded-full flex items-center justify-center text-white text-lg">
+												<img src={SliderLeftArrow} alt="SliderLeftArrow" />
+											</button>
+											<button className="swiper-button-next-custom w-10 h-10 rounded-full flex items-center justify-center text-white text-lg">
+												<img src={SliderRightArrow} />
+											</button>
 										</div>
 									</Swiper>
 								</div>
-								
 							</div>
 							{!reviews.find(review => review.id_client?._id === auth.id)?._id &&
 								auth.accessToken && (
@@ -1475,8 +1478,7 @@ export const CompanyDetails = () => {
 										className=""
 										dangerouslySetInnerHTML={{
 											__html: `${t(tKey('aboutUs'))}`
-										}}
-									></span>
+										}}></span>
 								</h1>
 								<p
 									dangerouslySetInnerHTML={{ __html: company?.about_company as string }}
@@ -1506,8 +1508,7 @@ export const CompanyDetails = () => {
 								NavigationIcon={NavigationIcon}
 								ClockIcon={ClockIcon}
 								Language={Language}
-								/>
-
+							/>
 						</div>
 					</div>
 
@@ -1552,7 +1553,7 @@ export const CompanyDetails = () => {
 							</div> */}
 							<div>
 								<div className="flex flex-col gap-1 max-md:w-full">
-									<div className='flex items-center'>
+									<div className="flex items-center">
 										<img
 											loading="lazy"
 											src={company?.logo_url}
@@ -1590,11 +1591,14 @@ export const CompanyDetails = () => {
 															)
 														})}
 													</div>
-													<p className="text-primary md:hidden text-sm">({company?.total_reviews})</p>
+													<p className="text-primary md:hidden text-sm">
+														({company?.total_reviews})
+													</p>
 												</div>
 											</div>
 											<p className="text-primary max-md:hidden text-sm">
-												({company?.total_reviews}{''})
+												({company?.total_reviews}
+												{''})
 												{/* {company?.total_reviews === 1 ? t(tKey('review')) : t(tKey('reviews'))} */}
 											</p>
 										</div>
@@ -1602,7 +1606,9 @@ export const CompanyDetails = () => {
 								</div>
 							</div>
 							<div className="py-5 max-lg:hidden border-y flex flex-col gap-2 border-[#FFFFFF80]">
-								<button className='text-white bg-[#6E00B7] cursor-pointer px-3 py-2.5 rounded-md text-md font-normal'>Book Now</button>
+								<button className="text-white bg-[#6E00B7] cursor-pointer px-3 py-2.5 rounded-md text-md font-normal">
+									Book Now
+								</button>
 							</div>
 							<div className="flex max-lg:hidden flex-col gap-2.5">
 								<h3 className="text-primary text-sm font-domine font-bold">
@@ -1646,14 +1652,14 @@ export const CompanyDetails = () => {
 										)}
 									</p>
 									<p
-									onClick={() => setShowWeekSchedule(prev => !prev)}
-									className="cursor-pointer flex items-center gap-2.5 text-sm text-[#5964D3]">
-									{showWeekSchedule ? (
-										<ChevronUpIcon className="size-[18px]" />
-									) : (
-										<ChevronDownIcon className="size-[18px]" />
-									)}
-								</p>
+										onClick={() => setShowWeekSchedule(prev => !prev)}
+										className="cursor-pointer flex items-center gap-2.5 text-sm text-[#5964D3]">
+										{showWeekSchedule ? (
+											<ChevronUpIcon className="size-[18px]" />
+										) : (
+											<ChevronDownIcon className="size-[18px]" />
+										)}
+									</p>
 								</div>
 								{showWeekSchedule && (
 									<div className="flex flex-col rounded-xl gap-2.5">
@@ -1719,7 +1725,7 @@ export const CompanyDetails = () => {
 										<ChevronDownIcon className="size-[18px]" />
 									)}
 								</p> */}
-								<div className='flex'>
+								<div className="flex">
 									<MapPinIcon className="h-6 w-6 text-black-500" />
 									<Link
 										to={company?.google_map as string}
@@ -1728,14 +1734,13 @@ export const CompanyDetails = () => {
 										<p className="text-primary text-sm">
 											{company?.address} {company?.address_no}, {company?.zip} {company?.city}
 										</p>
-										<div
-											className="items-start justify-start text-sm px-1 text-[#6E00B7] underline">
+										<div className="items-start justify-start text-sm px-1 text-[#6E00B7] underline">
 											See on map
 										</div>
 									</Link>
 								</div>
 							</div>
-							
+
 							{faqs.length > 0 && (
 								<div ref={faqsRef} className="flex flex-col gap-2.5">
 									<Disclosure as="div">
@@ -1771,7 +1776,7 @@ export const CompanyDetails = () => {
 				</div>
 			</div>
 			<div>
-				<ProvidersNearbySection/>
+				<ProvidersNearbySection />
 			</div>
 			<Footer className="lg:mt-10 mt-5" />
 

@@ -43,8 +43,9 @@ function Navbar() {
 					</div>
 					<div
 						className="border-r-2 border-[#D2C7C7] w-[160px] h-[36px] flex items-center cursor-pointer"
-						onClick={() => navigate('/join/partner')}>
-						<h2 className="">FOR COMPANIES</h2>
+						onClick={() => navigate('/auth')}>
+						{/* <h2 className="">FOR COMPANIES</h2> */}
+						<h2 className="text-center">REGISTER</h2>
 					</div>
 
 					<div className="cursor-pointer" onClick={() => navigate('/auth')}>

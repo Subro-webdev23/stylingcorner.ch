@@ -216,7 +216,7 @@ export const Login: React.FC<LoginProps> = ({
 					{showSubmitButton && (
 						<div className="flex justify-center my-6">
 							<Button
-								className="bg-primary-light text-white w-3/5 py-3 px-0 capitalize text-sm"
+								className="!bg-[#6E00B7] text-white w-3/5 py-3 px-0 capitalize text-sm"
 								type="submit"
 								disabled={isLoading}>
 								{isLoading ? (

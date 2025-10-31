@@ -12,8 +12,11 @@ const mapContainerStyle = {
 }
 
 const defaultCenter = {
-	lat: 31.3945,
-	lng: 74.261
+	// lat: 31.3945,
+	// lng: 74.261
+	// Zurich (Switzerland)
+	lat: 47.3769,
+	lng: 8.5417
 }
 
 interface MapProps {
@@ -42,8 +45,10 @@ export const Map = ({
 		.filter(result => result.latitude !== null && result.longitude !== null)
 		.map((result, index) => ({
 			id: index + 1,
-			lat: result.latitude as number,
-			lng: result.longitude as number
+			// lat: result.latitude as number,
+			// lng: result.longitude as number
+			lat: 47.3769,
+			lng: 8.5417
 		}))
 
 	const { isLoaded } = useJsApiLoader({
@@ -202,12 +207,12 @@ export const Map = ({
 							? { lat: markersData[0].lat, lng: markersData[0].lng }
 							: defaultCenter
 				}
-				zoom={9}
+				zoom={12}
 				options={mapOptions}
 				onLoad={map => {
 					setMap(map)
 					mapRef.current = map
-					map.setZoom(9)
+					map.setZoom(12)
 				}}>
 				{currentLocation && (
 					<MarkerF
