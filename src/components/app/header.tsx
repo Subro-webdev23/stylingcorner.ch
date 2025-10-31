@@ -298,16 +298,18 @@ export const DashboardHeader = ({ navigationItems, onLogoClick }: HeaderProps) =
 	const changeLanguage = (lng: string) => {
 		i18n.changeLanguage(lng)
 	}
-	const [scrolled, setScrolled] = useState(false);
+	const [scrolled, setScrolled] = useState(false)
 
 	useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 0);
-    window.addEventListener('scroll', onScroll);
-    return () => window.removeEventListener('scroll', onScroll);
-  }, []);
+		const onScroll = () => setScrolled(window.scrollY > 0)
+		window.addEventListener('scroll', onScroll)
+		return () => window.removeEventListener('scroll', onScroll)
+	}, [])
 
 	return (
-		<Disclosure as="nav" className={`max-lg:py-3.5 text-black lg:px-[60px] px-5 ${scrolled ? 'fixed top-0 left-0 z-50 w-full bg-white' : ''}`}>
+		<Disclosure
+			as="nav"
+			className={`max-lg:py-3.5 text-black lg:px-[60px] px-5 ${scrolled ? 'fixed top-0 left-0 z-50 w-full bg-white' : ''}`}>
 			{({ open }) => (
 				<>
 					{isSupportVisible && <Support onClose={() => setIsSupportVisible(false)} />}
@@ -321,13 +323,17 @@ export const DashboardHeader = ({ navigationItems, onLogoClick }: HeaderProps) =
 								<Bars3Icon className="block h-6 w-6 text-black" aria-hidden="true" />
 							</Disclosure.Button> */}
 							<div className="w-full flex items-center h-10 justify-between">
-								<div onClick={() => navigate('/')} className="flex-grow shrink-0 flex cursor-pointer">
+								<div
+									onClick={() => navigate('/')}
+									className="flex-grow shrink-0 flex cursor-pointer">
 									<img className="w-48" src={HomeLogo} alt="Your Company" />
 								</div>
 
-									<button onClick={() => setMobileMenuOpen(true)} className="text-black focus:outline-none">
-										<Bars3Icon className="h-6 w-6" />
-									</button>
+								<button
+									onClick={() => setMobileMenuOpen(true)}
+									className="text-black focus:outline-none">
+									<Bars3Icon className="h-6 w-6" />
+								</button>
 							</div>
 
 							{/* <div className="lg:hidden flex items-center gap-x-3">
@@ -522,7 +528,7 @@ export const DashboardHeader = ({ navigationItems, onLogoClick }: HeaderProps) =
 									</NavLink>
 								))}
 							</div> */}
-								{/* profile dropdown */}
+							{/* profile dropdown */}
 							<div className="max-lg:hidden flex gap-x-5 items-center">
 								<LanguageMenu
 									value={i18n.language || window.localStorage.i18nextLng}
@@ -555,25 +561,28 @@ export const DashboardHeader = ({ navigationItems, onLogoClick }: HeaderProps) =
 										leaveFrom="transform opacity-100 scale-100"
 										leaveTo="transform opacity-0 scale-95">
 										<Menu.Items className="absolute gap-2 z-50 py-6 right-0 mt-2 w-64 origin-top-right rounded-md bg-white py-1 shadow-lg ring-1 ring-black ring-opacity-5 focus:outline-none">
-											
 											{navigation.map(item => (
 												<NavLink key={item.name} to={item.href}>
 													<Menu.Item>
-													{({ active }) => (
-														<div className={clsx(
-																	!active ? 'bg-white text-black' : 'bg-[#5964D3] text-white',
-																	'flex flex-row items-center gap-x-2.5 px-4 py-2 group')}>
-															{item.icon}
-															<p
+														{({ active }) => (
+															<div
 																className={clsx(
 																	!active ? 'bg-white text-black' : 'bg-[#5964D3] text-white',
-																	'text-center font-nunito texy-base leading-6',
-																	item.current ? 'text-tertiary font-semibold' : 'text-black font-normal'
+																	'flex flex-row items-center gap-x-2.5 px-4 py-2 group'
 																)}>
-																{item.name}
-															</p>
-														</div>
-													)}
+																{item.icon}
+																<p
+																	className={clsx(
+																		!active ? 'bg-white text-black' : 'bg-[#5964D3] text-white',
+																		'text-center font-nunito texy-base leading-6',
+																		item.current
+																			? 'text-tertiary font-semibold'
+																			: 'text-black font-normal'
+																	)}>
+																	{item.name}
+																</p>
+															</div>
+														)}
 													</Menu.Item>
 												</NavLink>
 											))}
@@ -733,16 +742,18 @@ export const HomeHeader = () => {
 		i18n.changeLanguage(lng)
 	}
 
-	const [scrolled, setScrolled] = useState(false);
+	const [scrolled, setScrolled] = useState(false)
 
 	useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 0);
-    window.addEventListener('scroll', onScroll);
-    return () => window.removeEventListener('scroll', onScroll);
-  }, []);
+		const onScroll = () => setScrolled(window.scrollY > 0)
+		window.addEventListener('scroll', onScroll)
+		return () => window.removeEventListener('scroll', onScroll)
+	}, [])
 
 	return (
-		<Disclosure as="nav" className={`lg:py-6 bg-white py-2 lg:px-[60px] px-[20px] ${scrolled ? 'fixed top-0 left-0 z-50 w-full bg-white' : ''}`}>
+		<Disclosure
+			as="nav"
+			className={`lg:py-6 bg-white py-2 lg:px-[60px] px-[20px] ${scrolled ? 'fixed top-0 left-0 z-50 w-full bg-white' : ''}`}>
 			<div className="mx-auto w-full">
 				<div className="w-full flex items-center h-12 justify-between">
 					<div onClick={() => navigate('/')} className="flex-grow shrink-0 flex cursor-pointer">
@@ -901,9 +912,7 @@ const MobileMenu = ({ navigationItems, isOpen, onLogoClick, onClose }: MobileMen
 						)}
 						<div className="bg-white rounded-xl p-6 space-y-6">
 							{navigationItems?.map(item => (
-								<div
-									key={item.name}
-									className="flex items-center justify-between">
+								<div key={item.name} className="flex items-center justify-between">
 									<a href={item.href} className="text-xl font-semibold text-black">
 										<span className="flex gap-x-3.5">
 											{item.icon}
@@ -919,31 +928,31 @@ const MobileMenu = ({ navigationItems, isOpen, onLogoClick, onClose }: MobileMen
 							<Link
 								to="/user/edit"
 								className="flex justify-between items-center text-xl font-medium text-black">
-									<span className="flex gap-x-3.5">
-										<svg
-											xmlns="http://www.w3.org/2000/svg"
-											width="20"
-											height="20"
-											viewBox="0 0 20 20"
-											fill="none">
-											<path
-												d="M10.0001 10.3857C11.1853 10.3857 12.3425 9.66665 13.2588 8.36094C14.0674 7.20866 14.5501 5.78399 14.5501 4.54995C14.5502 2.04112 12.509 0 10.0001 0C7.49131 0 5.4502 2.04112 5.4502 4.54995C5.4502 5.78399 5.9329 7.20866 6.74151 8.36094C7.65775 9.66665 8.81503 10.3857 10.0001 10.3857ZM10.0001 0.741937C12.0999 0.741937 13.8082 2.45022 13.8082 4.54995C13.8082 5.62106 13.3649 6.91802 12.6515 7.93477C11.8893 9.02087 10.923 9.6438 10.0001 9.6438C9.07733 9.6438 8.11098 9.02087 7.34881 7.93477C6.63537 6.91802 6.19213 5.62106 6.19213 4.54995C6.19213 2.45022 7.90042 0.741937 10.0001 0.741937Z"
-												fill={'black'}
-											/>
-											<path
-												d="M16.6675 12.421C15.8658 11.1768 14.7372 10.1836 13.4036 9.54879C13.2619 9.48137 13.0933 9.51031 12.9822 9.62105C12.0883 10.5124 11.0571 10.9835 9.99994 10.9835C8.94263 10.9835 7.91154 10.5124 7.01825 9.6211C6.90715 9.51026 6.73839 9.48127 6.59678 9.54874C5.26317 10.1836 4.13444 11.1768 3.33265 12.4209C2.50905 13.6989 2.07373 15.1816 2.07373 16.7086V16.7151C2.07373 16.8197 2.11795 16.9195 2.19546 16.9899C4.336 18.9311 7.10767 20.0002 9.99989 20.0002C12.8921 20.0002 15.6637 18.9311 17.8043 16.9899C17.8818 16.9195 17.9261 16.8198 17.9261 16.7151V16.7086C17.9262 15.1816 17.4909 13.6989 16.6675 12.421ZM9.99994 19.2583C7.34772 19.2583 4.80366 18.2979 2.8174 16.5506C2.84624 15.2223 3.23852 13.9367 3.95632 12.8229C4.63727 11.7663 5.5781 10.9094 6.68798 10.3321C7.67946 11.2448 8.81952 11.7254 9.99994 11.7254C11.1802 11.7254 12.3204 11.2447 13.3124 10.332C14.4222 10.9093 15.363 11.7662 16.0438 12.8228C16.7615 13.9366 17.1536 15.2221 17.1825 16.5505C15.1962 18.2979 12.6522 19.2583 9.99994 19.2583Z"
-												fill={'black'}
-											/>
-										</svg>
-										{t(tKey('personalInfo'))}
-									</span>
+								<span className="flex gap-x-3.5">
+									<svg
+										xmlns="http://www.w3.org/2000/svg"
+										width="20"
+										height="20"
+										viewBox="0 0 20 20"
+										fill="none">
+										<path
+											d="M10.0001 10.3857C11.1853 10.3857 12.3425 9.66665 13.2588 8.36094C14.0674 7.20866 14.5501 5.78399 14.5501 4.54995C14.5502 2.04112 12.509 0 10.0001 0C7.49131 0 5.4502 2.04112 5.4502 4.54995C5.4502 5.78399 5.9329 7.20866 6.74151 8.36094C7.65775 9.66665 8.81503 10.3857 10.0001 10.3857ZM10.0001 0.741937C12.0999 0.741937 13.8082 2.45022 13.8082 4.54995C13.8082 5.62106 13.3649 6.91802 12.6515 7.93477C11.8893 9.02087 10.923 9.6438 10.0001 9.6438C9.07733 9.6438 8.11098 9.02087 7.34881 7.93477C6.63537 6.91802 6.19213 5.62106 6.19213 4.54995C6.19213 2.45022 7.90042 0.741937 10.0001 0.741937Z"
+											fill={'black'}
+										/>
+										<path
+											d="M16.6675 12.421C15.8658 11.1768 14.7372 10.1836 13.4036 9.54879C13.2619 9.48137 13.0933 9.51031 12.9822 9.62105C12.0883 10.5124 11.0571 10.9835 9.99994 10.9835C8.94263 10.9835 7.91154 10.5124 7.01825 9.6211C6.90715 9.51026 6.73839 9.48127 6.59678 9.54874C5.26317 10.1836 4.13444 11.1768 3.33265 12.4209C2.50905 13.6989 2.07373 15.1816 2.07373 16.7086V16.7151C2.07373 16.8197 2.11795 16.9195 2.19546 16.9899C4.336 18.9311 7.10767 20.0002 9.99989 20.0002C12.8921 20.0002 15.6637 18.9311 17.8043 16.9899C17.8818 16.9195 17.9261 16.8198 17.9261 16.7151V16.7086C17.9262 15.1816 17.4909 13.6989 16.6675 12.421ZM9.99994 19.2583C7.34772 19.2583 4.80366 18.2979 2.8174 16.5506C2.84624 15.2223 3.23852 13.9367 3.95632 12.8229C4.63727 11.7663 5.5781 10.9094 6.68798 10.3321C7.67946 11.2448 8.81952 11.7254 9.99994 11.7254C11.1802 11.7254 12.3204 11.2447 13.3124 10.332C14.4222 10.9093 15.363 11.7662 16.0438 12.8228C16.7615 13.9366 17.1536 15.2221 17.1825 16.5505C15.1962 18.2979 12.6522 19.2583 9.99994 19.2583Z"
+											fill={'black'}
+										/>
+									</svg>
+									{t(tKey('personalInfo'))}
+								</span>
 								<ChevronRightIcon className="h-5 w-5 text-black" />
 							</Link>
 
 							<Link
 								to="/change-password"
 								className="flex justify-between items-center text-xl text-black">
-									<span className="flex gap-x-3.5">
+								<span className="flex gap-x-3.5">
 									<svg
 										xmlns="http://www.w3.org/2000/svg"
 										width="24"
@@ -954,9 +963,9 @@ const MobileMenu = ({ navigationItems, isOpen, onLogoClick, onClose }: MobileMen
 											d="M10.2824 10.6752C9.3646 10.6752 8.57888 10.3484 7.92526 9.69479C7.27165 9.04117 6.94484 8.25544 6.94484 7.3376C6.94484 6.41976 7.27165 5.63403 7.92526 4.98042C8.57888 4.32681 9.3646 4 10.2824 4C11.2003 4 11.986 4.32681 12.6396 4.98042C13.2932 5.63403 13.62 6.41976 13.62 7.3376C13.62 8.25544 13.2932 9.04117 12.6396 9.69479C11.986 10.3484 11.2003 10.6752 10.2824 10.6752ZM3.00024 19.3283C2.44796 19.3283 2.00024 18.8805 2.00024 18.3283V17.7213C2.00024 17.1856 2.13416 16.7375 2.40199 16.3769C2.66983 16.0164 3.05097 15.7228 3.54543 15.4962C4.53435 15.0223 5.52327 14.636 6.51219 14.3373C7.50111 14.0386 8.75786 13.8892 10.2824 13.8892H10.2925C10.5269 13.8892 10.6869 14.1236 10.6378 14.3528C10.6257 14.4092 10.6129 14.464 10.5992 14.5173C10.5625 14.6603 10.4301 14.7545 10.2824 14.7545C8.92268 14.7545 7.74834 14.8833 6.75942 15.1408C5.7705 15.3983 4.84339 15.764 3.97808 16.2379C3.54543 16.4645 3.25185 16.6911 3.09733 16.9178C2.94281 17.1444 2.86555 17.4122 2.86555 17.7213C2.86555 18.1309 3.19761 18.4629 3.60724 18.4629H10.1988C10.4702 18.4629 10.7114 18.6366 10.7924 18.8956C10.8561 19.0997 10.7108 19.3283 10.497 19.3283H3.00024ZM18.3447 19.73C18.1715 19.73 18.0267 19.5984 18.0103 19.426L17.9723 19.0266C17.9389 18.676 17.6696 18.4012 17.3389 18.2801C17.1765 18.2205 17.0185 18.1476 16.8649 18.0612C16.7103 17.9742 16.5647 17.8759 16.4282 17.7662C16.1512 17.5437 15.7772 17.4474 15.4514 17.5894L15.0685 17.7563C14.912 17.8245 14.7293 17.7652 14.6428 17.6181C14.5538 17.4668 14.5957 17.2725 14.739 17.1713L15.0408 16.9583C15.3287 16.7551 15.4219 16.378 15.3498 16.033C15.3092 15.8385 15.2888 15.639 15.2888 15.4344C15.2888 15.2316 15.3088 15.0338 15.3487 14.8411C15.4217 14.4887 15.3382 14.1042 15.0556 13.8815L14.7501 13.6408C14.6161 13.5352 14.5807 13.347 14.6672 13.2C14.7567 13.0478 14.9476 12.9891 15.1071 13.0647L15.4523 13.2282C15.7725 13.3798 16.1483 13.2789 16.4275 13.061C16.5568 12.96 16.6975 12.8704 16.8495 12.7921C17.0087 12.7101 17.1713 12.6405 17.3374 12.5833C17.6704 12.4687 17.9389 12.1927 17.9723 11.8421L18.0103 11.4428C18.0267 11.2704 18.1715 11.1388 18.3447 11.1388C18.5208 11.1388 18.6671 11.2749 18.6796 11.4507L18.7076 11.8419C18.7325 12.1908 18.9967 12.4692 19.3275 12.583C19.4938 12.6402 19.6567 12.7099 19.8162 12.7921C19.9682 12.8704 20.1089 12.96 20.2382 13.061C20.5175 13.2789 20.8933 13.3798 21.2134 13.2282L21.5586 13.0647C21.7182 12.9891 21.909 13.0478 21.9986 13.2C22.085 13.347 22.0496 13.5352 21.9157 13.6408L21.6084 13.8828C21.3264 14.105 21.2419 14.488 21.3154 14.8394C21.3564 15.0355 21.3769 15.2354 21.3769 15.4393C21.3769 15.6419 21.3566 15.8398 21.3162 16.0331C21.2439 16.378 21.337 16.7551 21.6249 16.9583L21.9267 17.1713C22.0701 17.2725 22.1119 17.4668 22.0229 17.6181C21.9364 17.7652 21.7537 17.8245 21.5973 17.7563L21.2143 17.5894C20.8885 17.4474 20.5146 17.5437 20.2375 17.7662C20.101 17.8759 19.9554 17.9742 19.8008 18.0612C19.647 18.1477 19.4887 18.2208 19.3259 18.2804C18.9974 18.4007 18.7325 18.6779 18.7076 19.0269L18.6796 19.4181C18.6671 19.5938 18.5208 19.73 18.3447 19.73ZM18.3202 17.5976C18.9158 17.5976 19.4248 17.3856 19.8471 16.9614C20.2695 16.5372 20.4807 16.0273 20.4807 15.4316C20.4807 14.836 20.2686 14.327 19.8444 13.9046C19.4202 13.4823 18.9103 13.2711 18.3147 13.2711C17.719 13.2711 17.21 13.4832 16.7877 13.9074C16.3653 14.3316 16.1542 14.8415 16.1542 15.4371C16.1542 16.0328 16.3662 16.5418 16.7904 16.9641C17.2146 17.3865 17.7245 17.5976 18.3202 17.5976ZM10.2824 9.8099C10.9623 9.8099 11.5443 9.56782 12.0285 9.08366C12.5127 8.59951 12.7547 8.01749 12.7547 7.3376C12.7547 6.65772 12.5127 6.0757 12.0285 5.59154C11.5443 5.10738 10.9623 4.8653 10.2824 4.8653C9.60256 4.8653 9.02054 5.10738 8.53638 5.59154C8.05223 6.0757 7.81015 6.65772 7.81015 7.3376C7.81015 8.01749 8.05223 8.59951 8.53638 9.08366C9.02054 9.56782 9.60256 9.8099 10.2824 9.8099Z"
 											fill={'black'}
 										/>
-										</svg>
-										{t(tKey('settings'))}
-									</span>
+									</svg>
+									{t(tKey('settings'))}
+								</span>
 								<ChevronRightIcon className="h-5 w-5 text-black" />
 							</Link>
 
@@ -971,43 +980,43 @@ const MobileMenu = ({ navigationItems, isOpen, onLogoClick, onClose }: MobileMen
 								to="/support"
 								className="flex justify-between items-center text-xl text-black"
 								onClick={() => authService.logout()}>
-									<span className="flex gap-x-3.5">
-										<svg
-												xmlns="http://www.w3.org/2000/svg"
-												width="20"
-												height="20"
-												viewBox="0 0 20 20"
-												fill="none">
-												<g clipPath="url(#clip0_1345_17121)">
-													<path
-														d="M10.125 15.75H7.125C6.918 15.75 6.75 15.582 6.75 15.375C6.75 15.168 6.918 15 7.125 15H10.125C10.7453 15 11.25 14.4953 11.25 13.875V10.125C11.25 9.918 11.418 9.75 11.625 9.75C11.832 9.75 12 9.918 12 10.125V13.875C12 14.9085 11.1593 15.75 10.125 15.75Z"
-														fill={'black'}
-													/>
-													<path
-														d="M17.625 8.25H10.125C9.918 8.25 9.75 8.082 9.75 7.875C9.75 7.668 9.918 7.5 10.125 7.5H17.625C17.832 7.5 18 7.668 18 7.875C18 8.082 17.832 8.25 17.625 8.25Z"
-														fill={'black'}
-													/>
-													<path
-														d="M14.6249 11.2497C14.5289 11.2497 14.4329 11.2129 14.3594 11.1402C14.2132 10.9939 14.2132 10.7562 14.3594 10.6099L17.0939 7.87541L14.3594 5.14091C14.2132 4.99466 14.2132 4.75691 14.3594 4.61066C14.5057 4.46441 14.7434 4.46441 14.8897 4.61066L17.8897 7.61066C18.0359 7.75691 18.0359 7.99466 17.8897 8.14091L14.8897 11.1409C14.8169 11.2129 14.7209 11.2497 14.6249 11.2497Z"
-														fill={'black'}
-													/>
-													<path
-														d="M6 18C5.835 18 5.67375 17.9722 5.5215 17.9183L1.029 16.4205C0.414 16.2157 0 15.6442 0 15V1.5C0 0.67275 0.67275 0 1.5 0C1.6665 0 1.8285 0.02775 1.97925 0.0825L6.471 1.5795C7.086 1.7835 7.5 2.355 7.5 3V16.5C7.5 17.3272 6.82725 18 6 18ZM1.5 0.75C1.086 0.75 0.75 1.08675 0.75 1.5V15C0.75 15.321 0.957 15.606 1.266 15.7095L5.766 17.2095C6.258 17.3842 6.75 16.9905 6.75 16.5V3C6.75 2.67825 6.543 2.39325 6.234 2.29125L1.734 0.79125C1.65675 0.7635 1.578 0.75 1.5 0.75Z"
-														fill={'black'}
-													/>
-													<path
-														d="M11.625 6C11.418 6 11.25 5.832 11.25 5.625V1.875C11.25 1.25475 10.7452 0.75 10.125 0.75H1.5C1.293 0.75 1.125 0.582 1.125 0.375C1.125 0.168 1.293 0 1.5 0H10.125C11.1593 0 12 0.8415 12 1.875V5.625C12 5.832 11.832 6 11.625 6Z"
-														fill={'black'}
-													/>
-												</g>
-												<defs>
-													<clipPath id="clip0_1345_17121">
-														<rect width="18" height="18" fill="white" />
-													</clipPath>
-												</defs>
-											</svg>
-										{t(tKey('signout'))}
-									</span>
+								<span className="flex gap-x-3.5">
+									<svg
+										xmlns="http://www.w3.org/2000/svg"
+										width="20"
+										height="20"
+										viewBox="0 0 20 20"
+										fill="none">
+										<g clipPath="url(#clip0_1345_17121)">
+											<path
+												d="M10.125 15.75H7.125C6.918 15.75 6.75 15.582 6.75 15.375C6.75 15.168 6.918 15 7.125 15H10.125C10.7453 15 11.25 14.4953 11.25 13.875V10.125C11.25 9.918 11.418 9.75 11.625 9.75C11.832 9.75 12 9.918 12 10.125V13.875C12 14.9085 11.1593 15.75 10.125 15.75Z"
+												fill={'black'}
+											/>
+											<path
+												d="M17.625 8.25H10.125C9.918 8.25 9.75 8.082 9.75 7.875C9.75 7.668 9.918 7.5 10.125 7.5H17.625C17.832 7.5 18 7.668 18 7.875C18 8.082 17.832 8.25 17.625 8.25Z"
+												fill={'black'}
+											/>
+											<path
+												d="M14.6249 11.2497C14.5289 11.2497 14.4329 11.2129 14.3594 11.1402C14.2132 10.9939 14.2132 10.7562 14.3594 10.6099L17.0939 7.87541L14.3594 5.14091C14.2132 4.99466 14.2132 4.75691 14.3594 4.61066C14.5057 4.46441 14.7434 4.46441 14.8897 4.61066L17.8897 7.61066C18.0359 7.75691 18.0359 7.99466 17.8897 8.14091L14.8897 11.1409C14.8169 11.2129 14.7209 11.2497 14.6249 11.2497Z"
+												fill={'black'}
+											/>
+											<path
+												d="M6 18C5.835 18 5.67375 17.9722 5.5215 17.9183L1.029 16.4205C0.414 16.2157 0 15.6442 0 15V1.5C0 0.67275 0.67275 0 1.5 0C1.6665 0 1.8285 0.02775 1.97925 0.0825L6.471 1.5795C7.086 1.7835 7.5 2.355 7.5 3V16.5C7.5 17.3272 6.82725 18 6 18ZM1.5 0.75C1.086 0.75 0.75 1.08675 0.75 1.5V15C0.75 15.321 0.957 15.606 1.266 15.7095L5.766 17.2095C6.258 17.3842 6.75 16.9905 6.75 16.5V3C6.75 2.67825 6.543 2.39325 6.234 2.29125L1.734 0.79125C1.65675 0.7635 1.578 0.75 1.5 0.75Z"
+												fill={'black'}
+											/>
+											<path
+												d="M11.625 6C11.418 6 11.25 5.832 11.25 5.625V1.875C11.25 1.25475 10.7452 0.75 10.125 0.75H1.5C1.293 0.75 1.125 0.582 1.125 0.375C1.125 0.168 1.293 0 1.5 0H10.125C11.1593 0 12 0.8415 12 1.875V5.625C12 5.832 11.832 6 11.625 6Z"
+												fill={'black'}
+											/>
+										</g>
+										<defs>
+											<clipPath id="clip0_1345_17121">
+												<rect width="18" height="18" fill="white" />
+											</clipPath>
+										</defs>
+									</svg>
+									{t(tKey('signout'))}
+								</span>
 								<ChevronRightIcon className="h-5 w-5 text-black" />
 							</Link>
 
@@ -1025,9 +1034,25 @@ const MobileMenu = ({ navigationItems, isOpen, onLogoClick, onClose }: MobileMen
 											height="24"
 											viewBox="0 0 24 24"
 											fill="none">
-											<circle cx="12" cy="12" r="10" stroke="black" strokeWidth="2" fill="none"/>
-											<ellipse cx="12" cy="12" rx="10" ry="4" stroke="black" strokeWidth="2" fill="none"/>
-											<ellipse cx="12" cy="12" rx="4" ry="10" stroke="black" strokeWidth="2" fill="none"/>
+											<circle cx="12" cy="12" r="10" stroke="black" strokeWidth="2" fill="none" />
+											<ellipse
+												cx="12"
+												cy="12"
+												rx="10"
+												ry="4"
+												stroke="black"
+												strokeWidth="2"
+												fill="none"
+											/>
+											<ellipse
+												cx="12"
+												cy="12"
+												rx="4"
+												ry="10"
+												stroke="black"
+												strokeWidth="2"
+												fill="none"
+											/>
 										</svg>
 										Language
 									</span>
