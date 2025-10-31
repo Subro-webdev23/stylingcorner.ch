@@ -96,15 +96,15 @@ const AboutCompanySection: React.FC<AboutCompanySectionProps> = ({
 	}
 
 	return (
-		<div className="flex rounded-b-3xl shrink-0 overflow-hidden flex-col max-lg:hidden basis-[30%] border border-[#CFD8DC] rounded-3xl">
-			<div className="relative flex items-end md:items-center justify-center md:justify-end">
+		<div className="flex rounded-b-3xl shrink-0 overflow-hidden flex-row max-lg:hidden basis-[30%] border border-[#CFD8DC] rounded-3xl">
+			<div className="relative flex basis-3/5 w-full items-end md:items-center justify-center md:justify-end">
 				<iframe
 					loading="lazy"
 					className="w-full rounded-t-3xl h-96"
 					src={company?.google_iframe}></iframe>
 			</div>
 
-			<div className="flex flex-row gap-6 p-5">
+			<div className="flex basis-2/5 flex-row gap-6 p-5">
 				{/* Opening Hours */}
 				<div className="flex flex-1 flex-col gap-2.5">
 					<h3 className="text-primary text-md font-domine font-bold p-3">

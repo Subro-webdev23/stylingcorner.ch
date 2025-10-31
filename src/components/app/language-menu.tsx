@@ -27,7 +27,7 @@ export const LanguageMenu = ({ value, options, icon, onChange, className }: List
 				<div className="relative">
 					<Listbox.Button
 						className={clsx(
-							`relative flex dropdown-menu !bg-gray-100 items-center gap-x-1 w-full cursor-pointer text-black px-3 py-2.5 text-center focus:outline-none focus-visible:border-main focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-opacity-75 focus-visible:ring-offset-2 focus-visible:ring-offset-main-300 sm:text-sm`,
+							`relative flex dropdown-menu !bg-transparent items-center gap-x-1 w-full cursor-pointer text-black px-3 py-2.5 text-center focus:outline-none focus-visible:border-main focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-opacity-75 focus-visible:ring-offset-2 focus-visible:ring-offset-main-300 sm:text-sm`,
 							className
 						)}>
 						<span className="uppercase flex shrink-0 items-center gap-x-2 truncate font-normal text-md">

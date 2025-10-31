@@ -751,9 +751,7 @@ export const HomeHeader = () => {
 	}, [])
 
 	return (
-		<Disclosure
-			as="nav"
-			className={`lg:py-6 bg-white py-2 lg:px-[60px] px-[20px] ${scrolled ? 'fixed top-0 left-0 z-50 w-full bg-white' : ''}`}>
+		<Disclosure as="nav" className={`lg:py-6 bg-white py-2 lg:px-[60px] px-[20px] z-50 ${scrolled ? 'fixed top-0 left-0 z-50 w-full bg-white' : 'relative'}`}>
 			<div className="mx-auto w-full">
 				<div className="w-full flex items-center h-12 justify-between">
 					<div onClick={() => navigate('/')} className="flex-grow shrink-0 flex cursor-pointer">

@@ -45,10 +45,10 @@ export const Map = ({
 		.filter(result => result.latitude !== null && result.longitude !== null)
 		.map((result, index) => ({
 			id: index + 1,
-			// lat: result.latitude as number,
-			// lng: result.longitude as number
-			lat: 47.3769,
-			lng: 8.5417
+			lat: result.latitude as number,
+			lng: result.longitude as number
+			// lat: 47.3769,
+			// lng: 8.5417
 		}))
 
 	const { isLoaded } = useJsApiLoader({
@@ -204,15 +204,15 @@ export const Map = ({
 					centerPosition
 						? centerPosition
 						: markersData.length > 0
-							? { lat: markersData[0].lat, lng: markersData[0].lng }
+							? { lat: 47.3769, lng: 8.5417 }
 							: defaultCenter
 				}
-				zoom={12}
+				zoom={9}
 				options={mapOptions}
 				onLoad={map => {
 					setMap(map)
 					mapRef.current = map
-					map.setZoom(12)
+					map.setZoom(9)
 				}}>
 				{currentLocation && (
 					<MarkerF
