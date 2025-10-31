@@ -6,12 +6,16 @@ export default function Footer() {
     <footer className="bg-gradient-to-b from-[#6E00B7] to-[#200333] text-white md:py-16 py-8">
       <div className="mx-auto">
         {/* Main Footer Content */}
-        <div className="mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 mb-16 px-7">
+        <div className="mx-auto grid grid-cols-1 md:grid-cols-4 gap-6 mb-16 px-7">
           {/* Logo Section */}
           <div className="col-span-1">
             <div className="mb-8">
-              <img src={AppointoWhiteIcon} alt="Styling Corner Logo" className="h-auto w-auto" />
+              <img src={AppointoWhiteIcon} alt="Styling Corner Logo" className="w-[220px] py-4" />
             </div>
+            {/* <div className="flex flex-col gap-4">
+              <img className='w-[220px] py-4' src={AppointoWhiteIcon} alt="Footer Logo" />
+
+            </div> */}
           </div>
 
           {/* Quick Links */}
@@ -108,10 +112,10 @@ export default function Footer() {
           {/* Copyright */}
           <div className="lg:mb-0 md:px-7 px-2">
             <p className="font-sans font-light md:text-[16px] text-[14px] text-white mx-auto text-center">
-              © 2025 Styling Corner |{' '}
-              <span className="text-white hover:text-purple-200 transition-colors font-bold italic">
+              © 2025 Styling Corner{' '}
+              {/* <span className="text-white hover:text-purple-200 transition-colors font-bold italic">
                 Customer-Login
-              </span>
+              </span> */}
             </p>
           </div>
 
