@@ -263,7 +263,7 @@ export const SearchSuggestion = ({
 	return (
 		<div
 			className={clsx(
-				'absolute z-200 w-[350px] left-0 rounded-[20px] translate-y-1 grid grid-cols-1 h-fit overflow-y-auto border border-[#CFD8DC] bg-white text-primary',
+				'absolute z-[9999999] w-[350px] left-0 rounded-[20px] translate-y-1 grid grid-cols-1 h-fit overflow-y-auto border border-[#CFD8DC] bg-white text-primary',
 				className
 			)}>
 			{content?.companyTypes.length > 0 && (
