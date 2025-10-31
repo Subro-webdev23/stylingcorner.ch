@@ -1,10 +1,12 @@
 import { Video } from "lucide-react";
 import { useTranslation } from 'react-i18next';
+import { useNavigate } from "react-router-dom";
 import { getTKey } from 'utils/language';
 
 function Hero() {
-	const { i18n, t } = useTranslation()
+  const { i18n, t } = useTranslation()
   const tKey = getTKey('business.hero')
+  const Navigate = useNavigate();
   return (
     <div className="hero relative sm:py-[98px] py-[90px] ">
       <div className="">
@@ -20,7 +22,7 @@ function Hero() {
           </p>
 
           <div className="flex justify-center gap-4 pb-10">
-            <button className="bg-primary text-white sm:w-[225px] w-[150px] text-[12px] sm:h-[54px]">
+            <button onClick={() => Navigate("/pro.stylingcorner.ch/join")} className="bg-primary text-white sm:w-[225px] w-[150px] text-[12px] sm:h-[54px]">
               {t(tKey('button1'))}
             </button>
             <button className="bg-white border-2 border-secondary px-1 sm:text-lg text-[12px] sm:w-[225px] w-[150px] h-[36px] sm:h-[54px] flex items-center justify-center gap-2">
@@ -35,13 +37,13 @@ function Hero() {
         <div className="relative z-[15]">
           <img src="/images/Group 50.png" alt="" className=" sm:w-full w-[90%]" />
         </div>
-          <div className="absolute z-[20] xl:top-24  lg:top-20 md:top-[10%] right-10">
-            <img
-              src="/images/Frame 36.png"
-              alt=""
-              className="object-cover xl:h-[500px] lg:h-[420px] md:h-[350px] sm:h-[260px] mobile-hero"
-            />
-          </div>
+        <div className="absolute z-[20] xl:top-24  lg:top-20 md:top-[10%] right-10">
+          <img
+            src="/images/Frame 36.png"
+            alt=""
+            className="object-cover xl:h-[500px] lg:h-[420px] md:h-[350px] sm:h-[260px] mobile-hero"
+          />
+        </div>
       </div>
 
       <div className="text-white flex flex-col sm:gap-20 gap-14">

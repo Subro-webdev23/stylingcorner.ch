@@ -29,7 +29,7 @@ export const Footer = ({ className }: FooterProps) => {
 			<div className="grid grid-cols-1 md:grid-cols-4 items-start gap-6">
 				<div className="flex flex-col gap-4">
 					<img className='w-[220px] py-4' src={appointoWhite} alt="Footer Logo" />
-					
+
 				</div>
 				<div className="flex flex-col gap-4">
 					<h3 className="font-medium md:text-lg leading-6">Styling Corner ®</h3>
@@ -83,9 +83,12 @@ export const Footer = ({ className }: FooterProps) => {
 
 				<div className="flex flex-col gap-4">
 					<h3 className="font-medium md:text-lg leading-6">Für Unternehmen</h3>
-					<p className="text-sm md:text-base leading-6 text-white/70">
+					{/* <p className="text-sm md:text-base leading-6 text-white/70">
 						Eintrag erstellen / ändern / löschen
-					</p>
+					</p> */}
+					<Link to="/for-business" className="text-sm md:text-base leading-6 text-white/70">
+						Eintrag erstellen / ändern / löschen
+					</Link>
 					<p className="text-sm md:text-base leading-6 text-white/70">Styling Corner Help Center</p>
 					<Link
 						target="_blank"

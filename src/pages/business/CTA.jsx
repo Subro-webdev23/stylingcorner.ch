@@ -1,5 +1,7 @@
+import { useNavigate } from "react-router-dom";
 
 const CTASection = () => {
+  const navigate = useNavigate();
   return (
     <div className="bg-gradient-to-r relative from-purple-600 via-purple-700 to-purple-800 flex items-center flex-col justify-center  py-20 px-8 h-[472px] font-sans">
       <div className="mx-auto text-center">
@@ -11,7 +13,7 @@ const CTASection = () => {
           level.
         </p>
 
-        <button className="bg-white font-sans py-4 px-20 rounded-xl hover:bg-gray-100 transition-colors duration-300 shadow-sm hover:shadow-xl transform hover:scale-105">
+        <button onClick={() => navigate("/pro.stylingcorner.ch/join")} className="bg-white relative z-20  cursor-pointer font-sans py-4 px-20 rounded-xl hover:bg-gray-100 transition-colors duration-300 shadow-sm hover:shadow-xl transform hover:scale-105">
           Start Now
         </button>
       </div>

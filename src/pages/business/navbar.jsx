@@ -41,15 +41,14 @@ function Navbar() {
 							className="border-0 text-md"
 						/>
 					</div>
-					<div
+					{/* <div
 						className="border-r-2 border-[#D2C7C7] w-[160px] h-[36px] flex items-center cursor-pointer"
 						onClick={() => navigate('/auth')}>
-						{/* <h2 className="">FOR COMPANIES</h2> */}
-						<h2 className="text-center">REGISTER</h2>
-					</div>
+						<h2 className="">FOR COMPANIES</h2>						
+					</div> */}
 
-					<div className="cursor-pointer" onClick={() => navigate('/auth')}>
-						<h2 className="">LOG IN</h2>
+					<div className="cursor-pointer bg-primary text-white py-3 px-4 rounded-md" onClick={() => navigate('/pro.stylingcorner.ch/join')}>
+						<h2 className="">LOG IN or REGISTER</h2>
 					</div>
 				</div>
 				<div className="sm:hidden">
@@ -66,14 +65,12 @@ function Navbar() {
 
 			{/* Mobile Menu - Only visible on small screens when open */}
 			<div
-				className={`sm:hidden overflow-hidden transition-all duration-300 ease-in-out ${
-					isMenuOpen ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'
-				}`}>
+				className={`sm:hidden overflow-hidden transition-all duration-300 ease-in-out ${isMenuOpen ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'
+					}`}>
 				<div className="bg-white border-t border-gray-200 shadow-lg">
 					<div
-						className={`px-4 py-4 space-y-4 transform transition-transform duration-300 ease-in-out ${
-							isMenuOpen ? 'translate-y-0' : '-translate-y-4'
-						}`}>
+						className={`px-4 py-4 space-y-4 transform transition-transform duration-300 ease-in-out ${isMenuOpen ? 'translate-y-0' : '-translate-y-4'
+							}`}>
 						{/* Language Selector */}
 						<div className="flex items-center gap-2 py-3 border-b border-gray-100 hover:bg-gray-50 rounded-md px-2 transition-colors duration-200">
 							<img src="/images/flagpack_gb-ukm (1).svg" alt="" />
