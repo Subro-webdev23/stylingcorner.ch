@@ -601,7 +601,7 @@
 			"done": "Bestätigen",
 			"thanksNote": "Vielen Dank, dass Sie Ihren Termin gebucht haben. Bringen Sie diesen QR-Code zum Termin mit.",
 			"bringQRCode": "Bringen Sie diesen QR-Code zum Termin mit.",
-			"makeAppointment": "Termin <i class='font-bold' style='color:#6E00B7;font-family:emoji;letter-spacing:-2px'>buchen</i>",
+			"makeAppointment": "Termin <i class='font-bold' style='color:#6E00B7;font-family:emoji;letter-spacing:0px'>buchen</i>",
 			"days": {
 				"monday": "Mo",
 				"tuesday": "Di",

@@ -887,7 +887,13 @@ export const CreateAppointment = () => {
 			<div className="relative flex justify-center items-center">
 				{/* <img src={FormBannerIcon} className="w-full max-lg:h-[70px]" /> */}
 				<h1 className="absolute font-domine lg:font-bold text-lg lg:text-[22px] text-black">
-					{t('companyDetails.makeAppointment')}
+					{/* {t('companyDetails.makeAppointment')} */}
+					<span
+						className=""
+						dangerouslySetInnerHTML={{
+							__html: `${t('companyDetails.makeAppointment')}`
+						}}
+					></span>
 				</h1>
 			</div>
 			<div className="md:hidden flex pt-10 px-2 items-center justify-between">
@@ -1718,7 +1724,13 @@ export const MakeBookingForm = ({
 				</div>
 			</div>
 			<h2 className="text-primary text-[20px] font-bold max-lg:hidden">
-				{t('companyDetails.makeAppointment')}
+				{/* {t('companyDetails.makeAppointment')} */}
+				<span
+					className=""
+					dangerouslySetInnerHTML={{
+						__html: `${t('companyDetails.makeAppointment')}`
+					}}
+				></span>
 			</h2>
 			<div className="pt-3 max-lg:px-0 flex flex-col gap-y-4 rounded-xl">
 				<div>

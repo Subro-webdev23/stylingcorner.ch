@@ -78,10 +78,15 @@ const AboutCompanySection: React.FC<AboutCompanySectionProps> = ({
     // if (schedule.type === '24') return t(tKey('open'));
     // if (schedule.type === 'Closed') return t(tKey('closed'));
 
-    const start = DateTime.fromObject(schedule.start).toFormat('hh:mm a');
-    const pauseStart = DateTime.fromObject(schedule.pause_start).toFormat('hh:mm a');
-    const pauseEnd = DateTime.fromObject(schedule.pause_end).toFormat('hh:mm a');
-    const end = DateTime.fromObject(schedule.end).toFormat('hh:mm a');
+    // const start = DateTime.fromObject(schedule.start).toFormat('hh:mm a');
+    // const pauseStart = DateTime.fromObject(schedule.pause_start).toFormat('hh:mm a');
+    // const pauseEnd = DateTime.fromObject(schedule.pause_end).toFormat('hh:mm a');
+    // const end = DateTime.fromObject(schedule.end).toFormat('hh:mm a');
+
+    const start = DateTime.fromObject(schedule.start).toFormat('HH:mm');
+    const pauseStart = DateTime.fromObject(schedule.pause_start).toFormat('HH:mm');
+    const pauseEnd = DateTime.fromObject(schedule.pause_end).toFormat('HH:mm');
+    const end = DateTime.fromObject(schedule.end).toFormat('HH:mm');
 
     const hasPause = !DateTime.fromObject(schedule.pause_start).equals(DateTime.fromObject(schedule.pause_end));
 
