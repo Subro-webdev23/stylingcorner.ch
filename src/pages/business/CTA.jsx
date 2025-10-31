@@ -1,4 +1,4 @@
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 
 const CTASection = () => {
   const navigate = useNavigate();
@@ -13,9 +13,11 @@ const CTASection = () => {
           level.
         </p>
 
-        <button onClick={() => navigate("/pro.stylingcorner.ch/join")} className="bg-white relative z-20  cursor-pointer font-sans py-4 px-20 rounded-xl hover:bg-gray-100 transition-colors duration-300 shadow-sm hover:shadow-xl transform hover:scale-105">
-          Start Now
-        </button>
+        <Link to="https://pro.stylingcorner.ch/join">
+          <button className="bg-white relative z-20 text-black cursor-pointer font-sans py-4 px-20 rounded-xl hover:bg-gray-100 transition-colors duration-300 shadow-sm hover:shadow-xl transform hover:scale-105">
+            Start Now
+          </button>
+        </Link>
       </div>
 
       <div className="absolute bottom-20 md:left-[15%] left-60  z-[12]">

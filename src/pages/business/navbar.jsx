@@ -3,7 +3,7 @@ import { LanguageMenu } from 'components/app/language-menu'
 import { ChevronDown, Menu, X } from 'lucide-react'
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { useNavigate } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
 function Navbar() {
 	const navigate = useNavigate()
 	const { i18n, t } = useTranslation()
@@ -47,9 +47,9 @@ function Navbar() {
 						<h2 className="">FOR COMPANIES</h2>						
 					</div> */}
 
-					<div className="cursor-pointer bg-primary text-white py-3 px-4 rounded-md" onClick={() => navigate('/pro.stylingcorner.ch/join')}>
-						<h2 className="">LOG IN or REGISTER</h2>
-					</div>
+					<Link className="cursor-pointer bg-primary text-white py-3 px-4 rounded-md" to='https://pro.stylingcorner.ch/join'>
+						<h2 className="text-white">LOGIN or REGISTER</h2>
+					</Link>
 				</div>
 				<div className="sm:hidden">
 					<button

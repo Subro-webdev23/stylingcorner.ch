@@ -1,6 +1,6 @@
 import { ArrowRight } from "lucide-react";
 import { useTranslation } from 'react-i18next';
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import { getTKey } from 'utils/language';
 
 function OnePlatform() {
@@ -85,9 +85,11 @@ function OnePlatform() {
             {t(tKey('subtitle'))}
           </p>
 
-          <button onClick={() => navigate("/pro.stylingcorner.ch/join")} className="bg-primary text-white sm:w-[225px] w-[180px] h-[54px] shadow-xl ">
-            {t(tKey('button'))}
-          </button>
+          <Link to="https://pro.stylingcorner.ch/join">
+            <button className="bg-primary text-white sm:w-[225px] w-[150px] sm:h-[54px] h-[36px] text-[12px]">
+              {t(tKey('button'))}
+            </button>
+          </Link>
         </div>
 
         <div className="pt-20">

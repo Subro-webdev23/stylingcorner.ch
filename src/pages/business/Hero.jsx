@@ -1,6 +1,6 @@
 import { Video } from "lucide-react";
 import { useTranslation } from 'react-i18next';
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import { getTKey } from 'utils/language';
 
 function Hero() {
@@ -22,9 +22,11 @@ function Hero() {
           </p>
 
           <div className="flex justify-center gap-4 pb-10">
-            <button onClick={() => Navigate("/pro.stylingcorner.ch/join")} className="bg-primary text-white sm:w-[225px] w-[150px] text-[12px] sm:h-[54px]">
-              {t(tKey('button1'))}
-            </button>
+            <Link to="https://pro.stylingcorner.ch/join">
+              <button className="bg-primary text-white sm:w-[225px] w-[150px] text-[12px] sm:h-[54px]">
+                {t(tKey('button1'))}
+              </button>
+            </Link>
             <button className="bg-white border-2 border-secondary px-1 sm:text-lg text-[12px] sm:w-[225px] w-[150px] h-[36px] sm:h-[54px] flex items-center justify-center gap-2">
               <Video size={16} className="h-3 w-3 sm:h-4 sm:w-4" />
               {t(tKey('button2'))}
