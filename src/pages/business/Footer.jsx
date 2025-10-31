@@ -4,7 +4,7 @@ import { FaInstagram, FaLinkedinIn, FaTiktok } from 'react-icons/fa'
 export default function Footer() {
   return (
     <footer className="bg-gradient-to-b from-[#6E00B7] to-[#200333] text-white md:py-16 py-8">
-      <div className="mx-auto">
+      <div className="mx-auto max-w-7xl">
         {/* Main Footer Content */}
         <div className="mx-auto grid grid-cols-1 md:grid-cols-4 gap-6 mb-16 px-7">
           {/* Logo Section */}
