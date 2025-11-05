@@ -116,6 +116,7 @@ export const CompanyDetails = () => {
 	const [reviewData, setReviewData] = useState<Omit<ReviewForm, 'id_company'>>()
 	const [showTabs, setShowTabs] = useState(false)
 	const [visibleServices, setVisibleServices] = useState(5)
+	const [expandedServices, setExpandedServices] = useState<{ [key: string]: boolean }>({})
 
 	const tabOptions = [
 		{ name: t(tKey('services')), value: servicesRef },
@@ -229,31 +230,31 @@ export const CompanyDetails = () => {
 	const socialIcons = [
 		company?.facebook
 			? {
-					icon: SocialFacebookIcon,
-					href: company.facebook,
-					name: 'Facebook'
-				}
+				icon: SocialFacebookIcon,
+				href: company.facebook,
+				name: 'Facebook'
+			}
 			: null,
 		company?.instagram
 			? {
-					icon: SocialInstagramIcon,
-					href: company.instagram,
-					name: 'Instagram'
-				}
+				icon: SocialInstagramIcon,
+				href: company.instagram,
+				name: 'Instagram'
+			}
 			: null,
 		company?.twitter
 			? {
-					icon: SocialTwitterIcon,
-					href: company.twitter,
-					name: 'Twitter'
-				}
+				icon: SocialTwitterIcon,
+				href: company.twitter,
+				name: 'Twitter'
+			}
 			: null,
 		company?.youtube
 			? {
-					icon: SocialYoutubeIcon,
-					href: company.youtube,
-					name: 'Youtube'
-				}
+				icon: SocialYoutubeIcon,
+				href: company.youtube,
+				name: 'Youtube'
+			}
 			: null
 	].filter(icon => icon !== null)
 
@@ -311,6 +312,13 @@ export const CompanyDetails = () => {
 	)
 
 	const servicesToDisplay = filteredServices.slice(0, visibleServices)
+
+	const toggleExpand = (id: string) => {
+		setExpandedServices(prev => ({
+			...prev,
+			[id]: !prev[id]
+		}))
+	}
 
 	if (isLoading) {
 		return (
@@ -676,7 +684,7 @@ export const CompanyDetails = () => {
 										{!isCompanyOpen ? (
 											t(tKey('closed'))
 										) : mappedSchedule[DateTime.now().weekday === 7 ? 0 : DateTime.now().weekday]
-												.type === '24' ? (
+											.type === '24' ? (
 											t(tKey('open'))
 										) : (
 											<>
@@ -950,8 +958,21 @@ export const CompanyDetails = () => {
 													</div>
 												)}
 											</div>
-											<p className="line-clamp-2 max-lg:hidden text-primary text-sm">
-												{service.description}
+											<p className="z-10 max-lg:hidden text-primary text-sm">
+												{
+													expandedServices[service._id]
+														? service.description
+														: service.description.slice(0, 140)
+												}
+
+												{service.description.length > 140 && (
+													<span
+														onClick={() => toggleExpand(service._id)}
+														className="text-[#6E00B7] italic underline font-semibold cursor-pointer ml-1"
+													>
+														{expandedServices[service._id] ? "See less" : "...See more"}
+													</span>
+												)}
 											</p>
 											<div className="flex items-center gap-3">
 												<p
@@ -987,7 +1008,7 @@ export const CompanyDetails = () => {
 															})
 														)
 													}}
-													className="border border-[#6E00B7] text-[#6E00B7] py-2 px-3 rounded-full font-semibold text-sm">
+													className="border z-10 border-[#6E00B7] text-[#6E00B7] py-2 px-3 rounded-full font-semibold text-sm">
 													{t(tKey('book'))}
 												</button>
 											)}
@@ -1063,7 +1084,7 @@ export const CompanyDetails = () => {
 									{!isCompanyOpen ? (
 										t(tKey('closed'))
 									) : mappedSchedule[DateTime.now().weekday === 7 ? 0 : DateTime.now().weekday]
-											.type === '24' ? (
+										.type === '24' ? (
 										t(tKey('open'))
 									) : (
 										<>
@@ -1296,8 +1317,8 @@ export const CompanyDetails = () => {
 																loading="lazy"
 																src={
 																	!review.id_client ||
-																	review.id_client === null ||
-																	review.id_client?.profile_url === 'crm'
+																		review.id_client === null ||
+																		review.id_client?.profile_url === 'crm'
 																		? ProfilePhotoIcon
 																		: review.id_client?.profile_url
 																}
@@ -1623,7 +1644,7 @@ export const CompanyDetails = () => {
 										{!isCompanyOpen ? (
 											t(tKey('closed'))
 										) : mappedSchedule[DateTime.now().weekday === 7 ? 0 : DateTime.now().weekday]
-												.type === '24' ? (
+											.type === '24' ? (
 											t(tKey('open'))
 										) : (
 											<>
