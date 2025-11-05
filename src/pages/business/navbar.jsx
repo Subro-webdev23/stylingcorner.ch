@@ -47,8 +47,16 @@ function Navbar() {
 						<h2 className="">FOR COMPANIES</h2>						
 					</div> */}
 
+					<Link
+						className="border-r-2 border-[#D2C7C7] w-[105px] flex items-center"
+						to='https://pro.stylingcorner.ch'>
+						<h2 className="text-white bg-primary py-3 px-4 rounded-md uppercase">{t(('navigations.labels.login'))}</h2>						
+					</Link>
+
+					{/* <div className='border-r-2 border-[#D2C7C7] w-[160px] h-[36px] flex items-center cursor-pointer'></div> */}
+
 					<Link className="cursor-pointer bg-primary text-white py-3 px-4 rounded-md" to='https://pro.stylingcorner.ch/join'>
-						<h2 className="text-white">LOGIN or REGISTER</h2>
+						<h2 className="text-white uppercase">{t(('navigations.labels.register'))}</h2>
 					</Link>
 				</div>
 				<div className="sm:hidden">

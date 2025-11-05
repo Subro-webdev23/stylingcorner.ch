@@ -131,7 +131,7 @@ const AboutCompanySection: React.FC<AboutCompanySectionProps> = ({
 										'flex items-center gap-1.5 rounded-full',
 										isToday ? 'bg-white' : ''
 									)}>
-									<span className="px-3 w-14 mr-10">{days[dayIdx]}</span>
+									<span className="px-3 w-14 mr-10 text-black">{days[dayIdx]}</span>
 									<div className="px-2 py-1.5">
 										<span className="text-sm text-[#6E00B7]">{formatSchedule(schedule)}</span>
 									</div>
