@@ -111,14 +111,19 @@ export const CompanyConfirmationOfTreatment = () => {
 					</div>
 				</div>
 
-				{company && (company as any).confirm_treatment && (
+				{company && (
 					<div className="flex flex-col gap-y-4 md:gap-y-8 pb-10">
 						<h1 className="text-xl md:text-3xl text-center font-bold font-domine">
 							{t(tKey('heading.confirmationOfTreatment'))}
 						</h1>
+
 						<div
 							className="faq max-md:text-sm max-md:px-3 text-justify"
-							dangerouslySetInnerHTML={{ __html: (company as any).confirm_treatment }}
+							dangerouslySetInnerHTML={{
+								__html: (company as any)?.confirm_treatment?.trim()
+									? (company as any).confirm_treatment
+									: '<p>This company does not provide confirmation of treatment</p>',
+							}}
 						/>
 					</div>
 				)}
