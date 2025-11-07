@@ -11,7 +11,7 @@ import Business from 'pages/business'
 import { ChangePassword } from 'pages/change-password'
 import { Chats } from 'pages/chats'
 import { CompanyDetails } from 'pages/company'
-import { CompanyAGB } from 'pages/company/agb'
+import { CompanyAGB, CompanyConfirmationOfTreatment } from 'pages/company/agb'
 import { Coupon } from 'pages/coupon'
 import { DataCenter } from 'pages/datacenter'
 import { DataCenterDetails } from 'pages/datacenter/details'
@@ -196,6 +196,7 @@ const Routing = () => {
 					<Route path="/geschenkgutschein" element={<Gift />} />
 					<Route path="/company-details/:id" element={<CompanyDetails />} />
 					<Route path="/company/:id/agb" element={<CompanyAGB />} />
+					<Route path="/company/:id/confirmationOfTreatment" element={<CompanyConfirmationOfTreatment />} />
 					<Route path="/support" element={<MobileSupport />} />
 					<Route
 						path="/company-partners"
