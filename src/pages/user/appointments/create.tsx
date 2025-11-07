@@ -352,13 +352,13 @@ export const CreateAppointment = () => {
 		resolver: yupResolver(schema as any),
 		defaultValues: isMobile
 			? {
-					country: appLanguage === Language.EN ? 'Switzerland' : 'Schweiz',
-					acceptAgb: false
-				}
+				country: appLanguage === Language.EN ? 'Switzerland' : 'Schweiz',
+				acceptAgb: false
+			}
 			: {
-					country: appLanguage === Language.EN ? 'Switzerland' : 'Schweiz',
-					acceptAgb: false
-				},
+				country: appLanguage === Language.EN ? 'Switzerland' : 'Schweiz',
+				acceptAgb: false
+			},
 		context: { step: steps },
 		mode: 'all'
 	})
@@ -644,8 +644,8 @@ export const CreateAppointment = () => {
 					: newRelatedPersonId
 						? newRelatedPersonId
 						: relations.find(
-								r => relatedPersonId?.includes(r.fname) && relatedPersonId?.includes(r.lname)
-							)?._id,
+							r => relatedPersonId?.includes(r.fname) && relatedPersonId?.includes(r.lname)
+						)?._id,
 			company_name: company?.company_name,
 			used_coupon: appliedCouponId,
 			payment_mode: selectedPaymentOption,
@@ -794,26 +794,26 @@ export const CreateAppointment = () => {
 
 	const stepNames = isLoggedIn
 		? [
-				t(tKey('progressBar.visitReason')),
-				t(tKey('progressBar.identityConfirm')),
-				t(tKey('progressBar.questions')),
-				t(tKey('progressBar.appointmentSummary')),
-				t(tKey('progressBar.confirmationAndPayment'))
-			]
+			t(tKey('progressBar.visitReason')),
+			t(tKey('progressBar.identityConfirm')),
+			t(tKey('progressBar.questions')),
+			t(tKey('progressBar.appointmentSummary')),
+			t(tKey('progressBar.confirmationAndPayment'))
+		]
 		: [
-				t(tKey('progressBar.visitReason')),
-				t(tKey('progressBar.userVerification')),
-				t(tKey('progressBar.identityConfirm')),
-				t(tKey('progressBar.questions')),
-				t(tKey('progressBar.appointmentSummary')),
-				t(tKey('progressBar.confirmationAndPayment'))
-			]
+			t(tKey('progressBar.visitReason')),
+			t(tKey('progressBar.userVerification')),
+			t(tKey('progressBar.identityConfirm')),
+			t(tKey('progressBar.questions')),
+			t(tKey('progressBar.appointmentSummary')),
+			t(tKey('progressBar.confirmationAndPayment'))
+		]
 
 	return (
 		<AppLayout
 			onLogoClick={() => navigate(`/company-details/${companyId}`)}
 			renderDashboardHeader={!!auth.accessToken}
-			renderHeader={!auth.accessToken}>
+			renderHomeHeader={!auth.accessToken}>
 			{showWarningModal && (
 				<Modal width={isMobile ? 'w-[344px]' : 'w-[512px]'} showCrossIcon={false}>
 					<div className="flex flex-col gap-y-4">
@@ -1040,7 +1040,7 @@ export const CreateAppointment = () => {
 												.plus({
 													minutes: Number(
 														services.find(ser => ser.name === appointmentData.services)?.duration ??
-															0
+														0
 													)
 												})
 												.toFormat('HH:mm')}
@@ -1170,45 +1170,45 @@ export const CreateAppointment = () => {
 					<div
 						className={clsx(
 							steps !== FormSteps.USERVERIFICATION &&
-								'max-lg:grid max-lg:grid-cols-1 gap-y-5 lg:ml-auto',
+							'max-lg:grid max-lg:grid-cols-1 gap-y-5 lg:ml-auto',
 							steps === FormSteps.APPOINTMENTSUMMARY || steps === FormSteps.CONFIRMATIONANDPAYMENT
 								? 'grid grid-cols-2 gap-x-5'
 								: 'gap-x-2.5 lg:ml-auto'
 						)}>
 						{(steps === FormSteps.APPOINTMENTSUMMARY ||
 							steps === FormSteps.CONFIRMATIONANDPAYMENT) && (
-							<>
-								<button
-									type="button"
-									onClick={() =>
-										isMobile ? setSteps(FormSteps.VISITREASON) : setSteps(FormSteps.IDENTITYCONFIRM)
-									}
-									className="bg-white w-full max-lg:-mt-2 border rounded border-primary py-3  text-primary max-lg:text-sm">
-									{isMobile
-										? t(tKey('buttons.newCancel'))
-										: t(tKey('buttons.newAppointmentCancel'))}
-								</button>
-								<Button
-									type="submit"
-									disabled={isBooking}
-									className="lg:w-fit w-full max-lg:-mt-2 px-11 py-3 border border-primary max-lg:text-sm">
-									{isBooking ? (
-										<div className="flex items-center justify-center gap-x-5">
-											<Spinner />
-											<span className="animate-pulse max-md:text-sm whitespace-nowrap">
-												{t(tKey('create.labels.pleaseWait'))}
+								<>
+									<button
+										type="button"
+										onClick={() =>
+											isMobile ? setSteps(FormSteps.VISITREASON) : setSteps(FormSteps.IDENTITYCONFIRM)
+										}
+										className="bg-white w-full max-lg:-mt-2 border rounded border-primary py-3  text-primary max-lg:text-sm">
+										{isMobile
+											? t(tKey('buttons.newCancel'))
+											: t(tKey('buttons.newAppointmentCancel'))}
+									</button>
+									<Button
+										type="submit"
+										disabled={isBooking}
+										className="lg:w-fit w-full max-lg:-mt-2 px-11 py-3 border border-primary max-lg:text-sm">
+										{isBooking ? (
+											<div className="flex items-center justify-center gap-x-5">
+												<Spinner />
+												<span className="animate-pulse max-md:text-sm whitespace-nowrap">
+													{t(tKey('create.labels.pleaseWait'))}
+												</span>
+											</div>
+										) : (
+											<span>
+												{isMobile
+													? t(tKey('buttons.confirm'))
+													: t(tKey('buttons.confirmAppointment'))}
 											</span>
-										</div>
-									) : (
-										<span>
-											{isMobile
-												? t(tKey('buttons.confirm'))
-												: t(tKey('buttons.confirmAppointment'))}
-										</span>
-									)}
-								</Button>
-							</>
-						)}
+										)}
+									</Button>
+								</>
+							)}
 						{steps === FormSteps.USERVERIFICATION && selectedTab !== 'selection' && (
 							<Button
 								type="submit"
@@ -1396,7 +1396,7 @@ const CompanyOverview = ({ company, services, discountedAmount }: CompanyOvervie
 					{t('companyDetails.contactDetails')}
 				</h4>
 				<div className="flex flex-col gap-y-4">
-					<div className="flex gap-x-2">
+					{/* <div className="flex gap-x-2">
 						<img src={OutlinePhoneIcon} />
 						<p className="text-primary">{company?.phone}</p>
 					</div>
@@ -1407,7 +1407,7 @@ const CompanyOverview = ({ company, services, discountedAmount }: CompanyOvervie
 					<div className="flex gap-x-2">
 						<img src={OutlineGlobeIcon} />
 						<p className="text-primary">{company?.website}</p>
-					</div>
+					</div> */}
 					<div className="flex gap-x-3.5">
 						<MapPinIcon className="h-4 ml-1.5 w-4 text-[#5964D3]" />
 						<p className="text-primary">{`${company?.address} ${company?.address_no}, ${company?.zip} ${company?.city}`}</p>
@@ -2569,7 +2569,7 @@ const ConfirmAppointmentForm = ({
 					{t('companyDetails.contactDetails')}
 				</h4>
 				<div className="flex flex-col gap-y-4">
-					<div className="flex gap-x-2 max-lg:items-center">
+					{/* <div className="flex gap-x-2 max-lg:items-center">
 						<img src={OutlinePhoneIcon} className="max-lg:h-6 max-lg:w-6" />
 						<p className="text-primary max-lg:text-sm">{company.phone}</p>
 					</div>
@@ -2580,7 +2580,7 @@ const ConfirmAppointmentForm = ({
 					<div className="flex gap-x-2 max-lg:items-center">
 						<img src={OutlineGlobeIcon} className="max-lg:h-6 max-lg:w-6" />
 						<p className="text-primary max-lg:text-sm">{company.website}</p>
-					</div>
+					</div> */}
 					<div className="flex gap-x-[11px] lg:gap-x-3.5 max-lg:items-center">
 						<img src={OutlineLocationIcon} className="max-lg:h-3.5 h-4 w-4 ml-1.5 max-lg:w-3.5" />
 						<p className="text-primary max-lg:text-sm">{`${company?.address} ${company?.address_no}, ${company?.zip} ${company?.city}`}</p>
@@ -2593,9 +2593,9 @@ const ConfirmAppointmentForm = ({
 					{services.find(s => s.name === appointmentData.services)?.is_discount_active
 						? `CHF ${Number(services.find(s => s.name === appointmentData.services)?.discountedPrice)?.toFixed(2)}`
 						: calculateServicePrice(
-								services.find(s => s.name === appointmentData.services)?.price.toFixed(2) as string,
-								services.find(s => s.name === appointmentData.services)?.health_insurance === '1'
-							)}
+							services.find(s => s.name === appointmentData.services)?.price.toFixed(2) as string,
+							services.find(s => s.name === appointmentData.services)?.health_insurance === '1'
+						)}
 				</span>
 			</div>
 			<div>
@@ -2660,27 +2660,27 @@ const PaymentOptionForm = ({
 					options={
 						company.payment_status
 							? [
-									{
-										label: t(tKey('labels.payOnVisit')),
-										helperText: t(tKey('labels.settlePayment')),
-										value: 'onsite',
-										icon: CashIcon
-									},
-									{
-										label: t(tKey('labels.payOnline')),
-										helperText: t(tKey('labels.secureBooking')),
-										value: 'online',
-										icon: OnlineIcon
-									}
-								]
+								{
+									label: t(tKey('labels.payOnVisit')),
+									helperText: t(tKey('labels.settlePayment')),
+									value: 'onsite',
+									icon: CashIcon
+								},
+								{
+									label: t(tKey('labels.payOnline')),
+									helperText: t(tKey('labels.secureBooking')),
+									value: 'online',
+									icon: OnlineIcon
+								}
+							]
 							: [
-									{
-										label: t(tKey('labels.payOnVisit')),
-										helperText: t(tKey('labels.settlePayment')),
-										value: 'onsite',
-										icon: CashIcon
-									}
-								]
+								{
+									label: t(tKey('labels.payOnVisit')),
+									helperText: t(tKey('labels.settlePayment')),
+									value: 'onsite',
+									icon: CashIcon
+								}
+							]
 					}
 					selectedOption={selectedPayment}
 					onChange={setSelectedPayment}

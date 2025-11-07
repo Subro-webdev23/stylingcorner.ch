@@ -15,7 +15,7 @@ export const DataCenter = () => {
 	const auth = useAppSelector(state => state.auth)
 
 	return (
-		<AppLayout renderHeader={!auth.accessToken} renderDashboardHeader={!!auth.accessToken}>
+		<AppLayout renderHomeHeader={!auth.accessToken} renderDashboardHeader={!!auth.accessToken}>
 			<div className="bg-datacenter bg-no-repeat bg-center bg-cover h-[193px] lg:h-[283px] w-full px-5 lg:px-[60px] py-[18px]">
 				<Breadcrumb
 					options={[{ name: 'Datenschutzzentrum', href: '/datenschutzzentrum', current: true }]}

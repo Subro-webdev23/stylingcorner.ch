@@ -1626,8 +1626,14 @@ export const CompanyDetails = () => {
 									</div>
 								</div>
 							</div>
-							<div className="py-5 max-lg:hidden border-y flex flex-col gap-2 border-[#FFFFFF80]">
-								<button className="text-white bg-[#6E00B7] cursor-pointer px-3 py-2.5 rounded-md text-md font-normal">
+							<div className="pb-5 max-lg:hidden border-y flex flex-col gap-2 border-[#FFFFFF80]">
+								<Link
+									to={`/company/${company?._id}/agb`}
+									className="cursor-pointer underline text-[#5964D3]"
+									target="_blank">
+									{t('auth.register.labels.terms')}
+								</Link>
+								<button onClick={() => navigate(`/create-appointment?id=${company?._id}`)} className="text-white bg-[#6E00B7] cursor-pointer px-3 py-2.5 rounded-md text-md font-normal">
 									Book Now
 								</button>
 							</div>

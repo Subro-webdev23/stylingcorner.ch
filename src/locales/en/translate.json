@@ -380,7 +380,8 @@
 		},
 		"agb": {
 			"heading": {
-				"termsAndConditions": "Terms and Conditions"
+				"termsAndConditions": "Terms and Conditions",
+				"confirmationOfTreatment": "Confirmation of Treatment"
 			}
 		},
 		"appointment": {
@@ -869,22 +870,22 @@
 			}
 		},
 		"business": {
-      "hero":{
-        "title" : "Smart Solutions for Modern",
-        "title2" : "Salons & Spas",
-        "subTitle" : "Simple, flexible and powerful booking software for your business.",
-        "button1" : "Get Started Now",
-        "button2" : "Watch the Tutorial",
-        "companiesCount": "Partner Companies",
-        "styleCount": "Stylish and professionals",
-        "countryCount": "Countries"
-      },
-      "onePlatform":{
-        "title1" : "One Platform",
-        "title2" : "Total Control",
-        "subtitle": "Unlock your business's full potential with Styling Corner. From boosting sales and managing appointments to keeping clients coming back—our powerful tools help you grow with ease, so you can focus on delivering exceptional service.",
-        "button": "Get Started Now"  
-      }
-    }
+			"hero": {
+				"title": "Smart Solutions for Modern",
+				"title2": "Salons & Spas",
+				"subTitle": "Simple, flexible and powerful booking software for your business.",
+				"button1": "Get Started Now",
+				"button2": "Watch the Tutorial",
+				"companiesCount": "Partner Companies",
+				"styleCount": "Stylish and professionals",
+				"countryCount": "Countries"
+			},
+			"onePlatform": {
+				"title1": "One Platform",
+				"title2": "Total Control",
+				"subtitle": "Unlock your business's full potential with Styling Corner. From boosting sales and managing appointments to keeping clients coming back—our powerful tools help you grow with ease, so you can focus on delivering exceptional service.",
+				"button": "Get Started Now"
+			}
+		}
 	}
 }

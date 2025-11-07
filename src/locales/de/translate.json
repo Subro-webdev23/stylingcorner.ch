@@ -117,7 +117,7 @@
 			"labels": {
 				"sorting": "Sortierung",
 				"closed": "Jetzt geschlossen",
-      	"opened": "Jetzt geöffnet",
+				"opened": "Jetzt geöffnet",
 				"industries": "Kategorien",
 				"companies": "Salon",
 				"services": "Treatments",
@@ -373,7 +373,8 @@
 		},
 		"agb": {
 			"heading": {
-				"termsAndConditions": "Allgemeine Geschäftsbedingungen"
+				"termsAndConditions": "Allgemeine Geschäftsbedingungen",
+				"confirmationOfTreatment": "Bekräftelse av behandling"
 			}
 		},
 		"chats": {
@@ -881,22 +882,22 @@
 			}
 		},
 		"business": {
-      "hero":{
-        "title" : "Smarte Lösungen für moderne",
-        "title2" : "Salons & Spas",
-        "subTitle" : "Einfache, flexible und leistungsstarke Buchungssoftware für Ihr Unternehmen.",
-        "button1" : "Jetzt starten",
-        "button2" : "Tutorial ansehen",
-        "companiesCount": "Partnerunternehmen",
-        "styleCount": "Stilvoll und professionell",
-        "countryCount": "Länder"
-      },
-      "onePlatform":{
-        "title1" : "Eine Plattform",
-        "title2" : "Totale Kontrolle",
-        "subtitle": "Mit Styling Corner holen Sie das Beste aus Ihrem Unternehmen heraus – mehr Umsatz, einfache Terminverwaltung und stärkere Kundenbindung, damit Sie sich ganz auf Ihre Leistungen konzentrieren können.",
-        "button": "Jetzt starten"  
-      }
-    }
+			"hero": {
+				"title": "Smarte Lösungen für moderne",
+				"title2": "Salons & Spas",
+				"subTitle": "Einfache, flexible und leistungsstarke Buchungssoftware für Ihr Unternehmen.",
+				"button1": "Jetzt starten",
+				"button2": "Tutorial ansehen",
+				"companiesCount": "Partnerunternehmen",
+				"styleCount": "Stilvoll und professionell",
+				"countryCount": "Länder"
+			},
+			"onePlatform": {
+				"title1": "Eine Plattform",
+				"title2": "Totale Kontrolle",
+				"subtitle": "Mit Styling Corner holen Sie das Beste aus Ihrem Unternehmen heraus – mehr Umsatz, einfache Terminverwaltung und stärkere Kundenbindung, damit Sie sich ganz auf Ihre Leistungen konzentrieren können.",
+				"button": "Jetzt starten"
+			}
+		}
 	}
 }
