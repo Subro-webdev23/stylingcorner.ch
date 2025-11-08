@@ -845,7 +845,7 @@ export const HomeHeader = () => {
 					{/* Second Card */}
 					<div className="bg-white rounded-xl p-6 mt-6">
 						<Link
-							to="https://www.stylingcorner.pro/"
+							to="/for-business"
 							target="_blank"
 							onClick={() => setMenuOpen(false)}
 							className="flex justify-between items-center text-[16px] font-semibold text-black">

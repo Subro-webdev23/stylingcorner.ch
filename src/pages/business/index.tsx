@@ -1,9 +1,9 @@
+import { Footer } from "components/app/footer";
 import AllInOne from "./all-in-one";
 import AppDownloadSection from "./App_Download_Section";
 import Brouchst from "./brouchst";
 import CTASection from "./CTA";
 import FAQSection from "./FAQ_section";
-import Footer from "./Footer";
 import Hero from "./Hero";
 import './home.css';
 import LeadPlat from "./lead-plat";

@@ -21,7 +21,11 @@ const SupportSection = () => {
         {/* Support Cards */}
         <div className="grid md:grid-cols-2 gap-8 max-w-6xl mx-auto">
           {/* Help Center Card */}
-          <div className="group relative overflow-hidden rounded-3xl cursor-pointer transition-all duration-500 hover:scale-105 border-gray-300 border z-50">
+          <div
+            onClick={
+              () => window.open('https://resoluttechnologies-assist.freshdesk.com/support/tickets/new', '_blank')
+            }
+            className="group relative overflow-hidden rounded-3xl cursor-pointer transition-all duration-500 hover:scale-105 border-gray-300 border z-50">
             {/* Default State - Light background */}
             <div className="absolute inset-0 bg-gradient-to-br from-gray-100 to-gray-200 opacity-100 group-hover:opacity-0 transition-opacity duration-500 "></div>
 

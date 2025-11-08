@@ -31,7 +31,7 @@ const StylecornerproSection = () => {
 				</p>
 
 				<div className="grid grid-cols-1 sm:grid-cols-3 gap-8 max-w-4xl mx-auto text-center">
-					
+
 					<div>
 						<h3 className="text-3xl font-bold">SWISS Made</h3>
 						<p className="text-gray-600">In der Schweiz entwickelt</p>
@@ -50,7 +50,7 @@ const StylecornerproSection = () => {
 
 
 
-		
+
 			{/* Second Card */}
 			<div className="flex flex-col md:flex-row w-full overflow-hidden">
 				{/* Left: Fixed width content starting from left edge */}
@@ -71,7 +71,7 @@ const StylecornerproSection = () => {
 
 						<button
 							onClick={() => {
-								window.location.href = 'https://stylingcorner.pro'
+								window.location.href = 'https://stylingcorner.ch/for-business'
 							}}
 							className="rounded-lg w-fit bg-[#6E00B7] py-4 px-6 text-base max-md:mx-auto text-white"
 						>

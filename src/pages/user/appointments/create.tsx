@@ -2612,7 +2612,13 @@ const ConfirmAppointmentForm = ({
 							to={`/company/${companyId}/agb`}
 							target="__blank">
 							{t('auth.register.labels.terms')}
-						</Link>{' '}
+						</Link>{' '}{t('auth.register.labels.and')}{' '}
+						<Link
+							className="cursor-pointer underline text-[#5964D3]"
+							to={`/company/${companyId}/confirmationOfTreatment`}
+							target="__blank">
+							{t('auth.register.labels.confirmationOfTreatment')}
+						</Link>
 						{t('auth.register.labels.of')} {company.company_name}
 					</label>
 				</div>
