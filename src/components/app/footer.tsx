@@ -27,28 +27,28 @@ export const Footer = ({ className }: FooterProps) => {
 
 	const [data, setData] = useState<DataProps | null>({} as DataProps); // start with an object so initial render doesn't crash
 
-  useEffect(() => {
-    const callApi = async () => {
-      try {
-        const res = await fetch('https://reports.publicvm.com/analysis');
-        if (!res.ok) {
-          setData(null);
-          return;
-        }
-        const json = await res.json();
-        if (!json || json.status === undefined || json.status === false) {
-          setData(null);
-          return;
-        }
-        setData(json as DataProps);
-      } catch (err) {
-        console.error('Unexpected application error:', err);
-        setData(null);
-      }
-    };
+	useEffect(() => {
+		const callApi = async () => {
+			try {
+				const res = await fetch('https://reports.publicvm.com/analysis');
+				if (!res.ok) {
+					setData(null);
+					return;
+				}
+				const json = await res.json();
+				if (!json || json.status === undefined || json.status === false) {
+					setData(null);
+					return;
+				}
+				setData(json as DataProps);
+			} catch (err) {
+				console.error('Unexpected application error:', err);
+				setData(null);
+			}
+		};
 
-    callApi();
-  }, []);
+		callApi();
+	}, []);
 
 	return (
 		<div

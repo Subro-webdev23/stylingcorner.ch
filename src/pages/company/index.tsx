@@ -1175,7 +1175,7 @@ export const CompanyDetails = () => {
 							</p>
 						</div>
 						<div className="lg:hidden w-full h-px bg-[#7F9AB233]" />
-						<div className="lg:hidden flex flex-col gap-2">
+						{/* <div className="lg:hidden flex flex-col gap-2">
 							<h3 className="text-primary font-domine font-bold">{t(tKey('contact'))}</h3>
 							{contactDetails.map((contact, index) => (
 								<div key={index} className="flex items-center gap-3">
@@ -1215,7 +1215,7 @@ export const CompanyDetails = () => {
 									</React.Fragment>
 								</div>
 							))}
-						</div>
+						</div> */}
 						<div className="relative lg:hidden flex items-end md:items-center justify-center md:justify-end">
 							<iframe
 								loading="lazy"

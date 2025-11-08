@@ -23,7 +23,7 @@ function Hero() {
 
           <div className="flex justify-center gap-4 pb-10">
             <Link to="https://pro.stylingcorner.ch/join">
-              <button className="bg-primary text-white sm:w-[225px] w-[150px] text-[12px] sm:h-[54px]">
+              <button className="bg-primary text-white px-1 py-2 sm:w-[225px] w-[150px] sm:text-lg text-[12px] h-[36px] sm:h-[54px]">
                 {t(tKey('button1'))}
               </button>
             </Link>

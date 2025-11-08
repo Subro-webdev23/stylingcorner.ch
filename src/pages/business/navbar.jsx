@@ -50,7 +50,7 @@ function Navbar() {
 					<Link
 						className="border-r-2 border-[#D2C7C7] w-[105px] flex items-center"
 						to='https://pro.stylingcorner.ch'>
-						<h2 className="text-white bg-primary py-3 px-4 rounded-md uppercase">{t(('navigations.labels.login'))}</h2>						
+						<h2 className="text-white bg-primary py-3 px-4 rounded-md uppercase">{t(('navigations.labels.login'))}</h2>
 					</Link>
 
 					{/* <div className='border-r-2 border-[#D2C7C7] w-[160px] h-[36px] flex items-center cursor-pointer'></div> */}
@@ -86,14 +86,22 @@ function Navbar() {
 							<ChevronDown size={12} />
 						</div>
 
-						{/* For Companies */}
-						<div className="py-3 border-b border-gray-100 hover:bg-gray-50 rounded-md px-2 transition-colors duration-200">
-							<h2 className="text-black font-medium">FOR COMPANIES</h2>
+						{/* Navigation Links */}
+						<div
+							onClick={
+								() => window.open('https://pro.stylingcorner.ch')
+							}
+							className="py-3 border-b border-gray-100 hover:bg-gray-50 rounded-md px-2 transition-colors duration-200">
+							<h2 className="text-black font-medium">{t(('navigations.labels.login'))}</h2>
 						</div>
 
-						{/* Log In */}
-						<div className="py-3 hover:bg-gray-50 rounded-md px-2 transition-colors duration-200">
-							<h2 className="text-black font-medium">LOG IN</h2>
+
+						<div
+							onClick={
+								() => window.open('https://pro.stylingcorner.ch/join')
+							}
+							className="py-3 hover:bg-gray-50 rounded-md px-2 transition-colors duration-200">
+							<h2 className="text-black font-medium">{t(('navigations.labels.register'))}</h2>
 						</div>
 					</div>
 				</div>
