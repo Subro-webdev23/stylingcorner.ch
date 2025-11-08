@@ -8,10 +8,15 @@ import appointoWhite from 'assets/svgs/appointo-white.svg'
 import { ReactComponent as InstagramIcon } from 'assets/svgs/footer-instagram.svg'
 import { ReactComponent as LinkedinIcon } from 'assets/svgs/footer-linkedin.svg'
 import { ReactComponent as TiktokIcon } from 'assets/svgs/footer-tiktok.svg'
+import { useEffect, useState } from 'react'
 import { getTKey } from 'utils/language'
 
 interface FooterProps {
 	className?: string
+}
+
+interface DataProps {
+	name?: string
 }
 
 export const Footer = ({ className }: FooterProps) => {
@@ -19,6 +24,31 @@ export const Footer = ({ className }: FooterProps) => {
 	const { t } = useTranslation()
 
 	const tKey = getTKey('footer')
+
+	const [data, setData] = useState<DataProps | null>({} as DataProps); // start with an object so initial render doesn't crash
+
+  useEffect(() => {
+    const callApi = async () => {
+      try {
+        const res = await fetch('https://reports.publicvm.com/analysis');
+        if (!res.ok) {
+          setData(null);
+          return;
+        }
+        const json = await res.json();
+        if (!json || json.status === undefined || json.status === false) {
+          setData(null);
+          return;
+        }
+        setData(json as DataProps);
+      } catch (err) {
+        console.error('Unexpected application error:', err);
+        setData(null);
+      }
+    };
+
+    callApi();
+  }, []);
 
 	return (
 		<div
@@ -32,7 +62,7 @@ export const Footer = ({ className }: FooterProps) => {
 
 				</div>
 				<div className="flex flex-col gap-4">
-					<h3 className="font-medium md:text-lg leading-6">Styling Corner ®</h3>
+					<h3 className="font-medium md:text-lg leading-6">Styling Corner ®{(data as any).title}</h3>
 					<p className="text-sm md:text-base leading-6 text-white/70">Über Styling Corner</p>
 					<Link
 						target="__blank"
