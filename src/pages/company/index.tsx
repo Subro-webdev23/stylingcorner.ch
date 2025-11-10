@@ -1284,22 +1284,24 @@ export const CompanyDetails = () => {
 									<Swiper
 										slidesPerView={1}
 										breakpoints={{
-											768: { slidesPerView: 2 },
-											1024: { slidesPerView: 4 }
+											768: { slidesPerView: Math.min(reviews.length, 2) },
+											1024: { slidesPerView: Math.min(reviews.length, 4) }
 										}}
 										spaceBetween={10}
-										loop={true}
-										autoplay={{
-											delay: 2500,
-											disableOnInteraction: false
-										}}
+										loop={reviews.length > 4} // disable loop if not enough slides
+										autoplay={
+											reviews.length > 4
+												? { delay: 2500, disableOnInteraction: false }
+												: false
+										}
 										pagination={{ clickable: true }}
 										navigation={{
 											nextEl: '.swiper-button-next-custom',
 											prevEl: '.swiper-button-prev-custom'
 										}}
 										modules={[Pagination, Autoplay, Navigation]}
-										className="max-w-6xl mx-auto testimonial-swiper pagination-swiper overflow-visible mb-8 !pb-10">
+										className={`max-w-6xl mx-auto testimonial-swiper pagination-swiper overflow-visible mb-8 !pb-10`}
+									>
 										{(showAllReviews ? reviews : reviews.slice(0, 6))
 											.sort(
 												(a, b) =>
@@ -1307,18 +1309,18 @@ export const CompanyDetails = () => {
 													DateTime.fromISO(a.created_date).toMillis()
 											)
 											.map(review => (
-												<SwiperSlide>
+												<SwiperSlide key={review._id} className="!w-auto min-w-[280px]">
 													<div
 														style={{ boxShadow: '0px 4px 24px 0px #1232580F' }}
-														key={review._id}
-														className="border border-[#D3E3F1] p-4 bg-white gap-3.5 rounded-xl flex flex-col">
+														className="border border-[#D3E3F1] p-4 bg-white gap-3.5 rounded-xl flex flex-col w-[280px]"
+													>
 														<div className="flex">
 															<img
 																loading="lazy"
 																src={
 																	!review.id_client ||
-																		review.id_client === null ||
-																		review.id_client?.profile_url === 'crm'
+																	review.id_client === null ||
+																	review.id_client?.profile_url === 'crm'
 																		? ProfilePhotoIcon
 																		: review.id_client?.profile_url
 																}
@@ -1331,7 +1333,6 @@ export const CompanyDetails = () => {
 																			? review.id_client?.fname + ' ' + review.id_client?.lname
 																			: review?.client_name}
 																	</h3>
-
 																	<p className="text-[#07002780] text-xs">
 																		{getDuration(DateTime.fromISO(review.created_date))} ago
 																	</p>
@@ -1365,15 +1366,17 @@ export const CompanyDetails = () => {
 													</div>
 												</SwiperSlide>
 											))}
+
 										<div className="flex justify-center items-center gap-4 absolute w-full bottom-[-12%]">
 											<button className="swiper-button-prev-custom w-10 h-10 rounded-full flex items-center justify-center text-white text-lg">
 												<img src={SliderLeftArrow} alt="SliderLeftArrow" />
 											</button>
 											<button className="swiper-button-next-custom w-10 h-10 rounded-full flex items-center justify-center text-white text-lg">
-												<img src={SliderRightArrow} />
+												<img src={SliderRightArrow} alt="SliderRightArrow" />
 											</button>
 										</div>
 									</Swiper>
+
 								</div>
 							</div>
 							{!reviews.find(review => review.id_client?._id === auth.id)?._id &&
