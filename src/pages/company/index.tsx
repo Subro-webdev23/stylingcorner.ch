@@ -1280,104 +1280,99 @@ export const CompanyDetails = () => {
 								</p>
 							</div> */}
 							<div className="flex flex-col gap-4">
-								<div className="grid grid-cols-1 lg:grid-cols-2 items-start gap-4">
+								<div className="items-start gap-4">
 									<Swiper
-										slidesPerView={1}
+										slidesPerView="auto"
 										breakpoints={{
-											768: { slidesPerView: Math.min(reviews.length, 2) },
-											1024: { slidesPerView: Math.min(reviews.length, 4) }
+											768: { slidesPerView: 2 },
+											1024: { slidesPerView: 4 }
 										}}
 										spaceBetween={10}
-										loop={reviews.length > 4} // disable loop if not enough slides
-										autoplay={
-											reviews.length > 4
-												? { delay: 2500, disableOnInteraction: false }
-												: false
-										}
+										loop={true}
+										autoplay={{
+											delay: 2500,
+											disableOnInteraction: false,
+										}}
 										pagination={{ clickable: true }}
 										navigation={{
 											nextEl: '.swiper-button-next-custom',
-											prevEl: '.swiper-button-prev-custom'
+											prevEl: '.swiper-button-prev-custom',
 										}}
 										modules={[Pagination, Autoplay, Navigation]}
-										className={`max-w-6xl mx-auto testimonial-swiper pagination-swiper overflow-visible mb-8 !pb-10`}
+										className="max-w-6xl mx-auto testimonial-swiper pagination-swiper overflow-visible mb-8 !pb-10"
 									>
-										{(showAllReviews ? reviews : reviews.slice(0, 6))
-											.sort(
-												(a, b) =>
-													DateTime.fromISO(b.created_date).toMillis() -
-													DateTime.fromISO(a.created_date).toMillis()
-											)
-											.map(review => (
-												<SwiperSlide key={review._id} className="!w-auto min-w-[280px]">
-													<div
-														style={{ boxShadow: '0px 4px 24px 0px #1232580F' }}
-														className="border border-[#D3E3F1] p-4 bg-white gap-3.5 rounded-xl flex flex-col w-[280px]"
-													>
-														<div className="flex">
-															<img
-																loading="lazy"
-																src={
-																	!review.id_client ||
-																	review.id_client === null ||
-																	review.id_client?.profile_url === 'crm'
-																		? ProfilePhotoIcon
-																		: review.id_client?.profile_url
-																}
-																className="lg:size-14 size-8 rounded-full shrink-0 border border-[#CFD8DC] object-cover object-center"
-															/>
-															<div className="flex w-full flex-col gap-3 justify-center px-3.5">
-																<div className="items-start flex flex-col w-full justify-between">
-																	<h3 className="text-primary font-bold text-sm">
-																		{review.id_client
-																			? review.id_client?.fname + ' ' + review.id_client?.lname
-																			: review?.client_name}
-																	</h3>
-																	<p className="text-[#07002780] text-xs">
-																		{getDuration(DateTime.fromISO(review.created_date))} ago
-																	</p>
-																</div>
-															</div>
-														</div>
-														<div className="flex w-full flex-col gap-3">
-															<div className="flex items-center w-full justify-between">
-																<div className="flex items-center gap-1">
-																	{[1, 2, 3, 4, 5].map(star => (
-																		<StarIcon
-																			key={star}
-																			className={clsx(
-																				review.stars >= star
-																					? 'text-[#FFB400] stroke-[#FFB400]'
-																					: 'text-white stroke-[#FFB400]',
-																				'h-4 w-4 flex-shrink-0'
-																			)}
-																			aria-hidden="true"
-																		/>
-																	))}
-																	<span className="font-semibold px-2">
-																		{Number(review.stars).toFixed(1)}
-																	</span>
-																</div>
-															</div>
-															<p className="text-primary text-sm min-h-40">
-																{review.review.slice(0, 300)}
+									{(showAllReviews ? reviews : reviews.slice(0, 6))
+										.sort(
+											(a, b) =>
+												DateTime.fromISO(b.created_date).toMillis() -
+												DateTime.fromISO(a.created_date).toMillis()
+										)
+										.map(review => (
+											<SwiperSlide className="!w-[280px]">
+											<div
+												style={{ boxShadow: '0px 4px 24px 0px #1232580F' }}
+												key={review._id}
+												className="border border-[#D3E3F1] p-4 bg-white gap-3.5 rounded-xl flex flex-col">
+												<div className='flex'>
+													<img
+														loading="lazy"
+														src={
+															!review.id_client ||
+															review.id_client === null ||
+															review.id_client?.profile_url === 'crm'
+																? ProfilePhotoIcon
+																: review.id_client?.profile_url
+														}
+														className="lg:size-14 size-8 rounded-full shrink-0 border border-[#CFD8DC] object-cover object-center"
+													/>
+													<div className="flex w-full flex-col gap-3 justify-center px-3.5">
+														<div className="items-start flex flex-col w-full justify-between">
+															<h3 className="text-primary font-bold text-sm">
+																{review.id_client
+																	? review.id_client?.fname + ' ' + review.id_client?.lname
+																	: review?.client_name}
+															</h3>
+															
+															<p className="text-[#07002780] text-xs">
+																{getDuration(DateTime.fromISO(review.created_date))} ago
 															</p>
 														</div>
 													</div>
-												</SwiperSlide>
-											))}
-
+												</div>
+												<div className="flex w-full flex-col gap-3">
+													<div className="flex items-center w-full justify-between">
+														<div className="flex items-center gap-1">
+															{[1, 2, 3, 4, 5].map(star => (
+																<StarIcon
+																	key={star}
+																	className={clsx(
+																		review.stars >= star
+																			? 'text-[#FFB400] stroke-[#FFB400]'
+																			: 'text-white stroke-[#FFB400]',
+																		'h-4 w-4 flex-shrink-0'
+																	)}
+																	aria-hidden="true"
+																/>
+															))} 
+															<span className='font-semibold px-2'>{Number(review.stars).toFixed(1)}</span>
+														</div>
+													</div>
+													<p className="text-primary text-sm min-h-40">{review.review.slice(0,300)}</p>
+												</div>
+											</div>
+											</SwiperSlide>
+										))}
 										<div className="flex justify-center items-center gap-4 absolute w-full bottom-[-12%]">
-											<button className="swiper-button-prev-custom w-10 h-10 rounded-full flex items-center justify-center text-white text-lg">
-												<img src={SliderLeftArrow} alt="SliderLeftArrow" />
-											</button>
-											<button className="swiper-button-next-custom w-10 h-10 rounded-full flex items-center justify-center text-white text-lg">
-												<img src={SliderRightArrow} alt="SliderRightArrow" />
-											</button>
+												<button className="swiper-button-prev-custom w-10 h-10 rounded-full flex items-center justify-center text-white text-lg">
+													<img src={SliderLeftArrow} alt="SliderLeftArrow" />
+												</button>
+												<button className="swiper-button-next-custom w-10 h-10 rounded-full flex items-center justify-center text-white text-lg">
+													<img src={SliderRightArrow} />
+												</button>
 										</div>
 									</Swiper>
-
 								</div>
+								
 							</div>
 							{!reviews.find(review => review.id_client?._id === auth.id)?._id &&
 								auth.accessToken && (
