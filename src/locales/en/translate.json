@@ -954,6 +954,28 @@
 					}
 				}
 			},
+			"reviews": {
+				"review1": {
+					"headline": "Book quickly and stress-free!",
+					"text": "I love how easy and quick it is to find and book my hairdresser via Styling Corner. No calling, no waiting – simply book online and you're done! The reminder function is also super practical."
+				},
+				"review2": {
+					"headline": "My beauty compass for new studios",
+					"text": "Finally a platform where I can compare different beauty studios and book directly! I've discovered so many great new providers – Styling Corner is my personal beauty guide."
+				},
+				"review3": {
+					"headline": "Everything in one app – I'm thrilled",
+					"text": "I now only book my manicures, massages, and facial treatments via Styling Corner. Everything is fast, clear, and I know that the studios are top-rated."
+				},
+				"review4": {
+					"headline": "Never forget appointments again",
+					"text": "I used to constantly forget my appointments – now I get a reminder directly on my phone. Super organized, stylish design, and I can still spontaneously find a free slot."
+				},
+				"review5": {
+					"headline": "Find the perfect salon even when you're traveling",
+					"text": "I travel a lot – thanks to Styling Corner, I can immediately find good salons in other cities too. This saves me a ton of time and stress. Absolute recommendation!"
+				}
+			},
 			"trustedPlatform": {
 				"hero": {
 					"headline": "The <i class='font-semibold' style='color:#6E00B7;font-family:emoji;'>Trusted Platform</i> For Beauty Professionals",
@@ -1012,7 +1034,7 @@
 					},
 					"section6": {
 						"title": "Expert Advice",
-						"description": "Get guidance from industry experts to grow smarter and faster."
+						"description": "Receive professional advice from our knowledgeable product specialists"
 					}
 				}
 			},
