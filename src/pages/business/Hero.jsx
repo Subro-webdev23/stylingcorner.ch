@@ -52,16 +52,16 @@ function Hero() {
         <p className="text-center font-sans text-[14px] pt-10 px-4 sm:text-[18px]">
           {t(tKey('ratingText'))}
         </p>
+        <div className="">
+          <h2 className="xl:text-[38px] text-[32px] text-center font-sans font-semibold">
+            130,000+
+          </h2>
+          <p className="xl:text-[18px] text-[14px] text-center  font-sans">
+            {t(tKey('companiesCount'))}
+          </p>
+        </div>
+        <div className="max-w-[1100px] z-[20] mx-auto px-2 grid lg:grid-cols-3 sm:grid-cols-2 grid-cols-1 justify-center xl:gap-36 gap-26">
 
-        <div className="max-w-[1100px] z-[20] mx-auto px-2 grid lg:grid-cols-4 sm:grid-cols-2 grid-cols-1 justify-center xl:gap-36 gap-26">
-          <div className="">
-            <h2 className="xl:text-[38px] text-[32px] text-center font-sans font-semibold">
-              130,000+
-            </h2>
-            <p className="xl:text-[18px] text-[14px] text-center  font-sans">
-              {t(tKey('companiesCount'))}
-            </p>
-          </div>
           <div className="">
             <h2 className="xl:text-[38px] text-[32px] text-center font-sans font-semibold">
               450,000+
