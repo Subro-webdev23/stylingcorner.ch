@@ -1,41 +1,47 @@
 import { useRef, useState } from "react";
+import { useTranslation } from "react-i18next";
+import { getTKey } from "utils/language";
 
-const stats = [
-  {
-    id: 1,
-    percentage: "26%",
-    title: "Increase In New Clients",
-    description:
-      "Reach more customers and turn first-time visitors into loyal clients through the largest beauty and wellness platform.",
-  },
-  {
-    id: 2,
-    percentage: "89%",
-    title: "Fewer No-Shows",
-    description:
-      "Secure bookings with advanced payments or deposits, reducing last-minute cancellations.",
-  },
-  {
-    id: 3,
-    percentage: "20%",
-    title: "Boost In Sales",
-    description:
-      "Upsell effortlessly by offering add-on services during the online booking process.",
-  },
-  {
-    id: 4,
-    percentage: "290%",
-    title: "More Tips",
-    description:
-      "Receive higher tips through Fresha's integrated payment system and customer satisfaction.",
-  },
-];
+
 
 export default function StatsSlider() {
   const [isDragging, setIsDragging] = useState(false);
   const [startX, setStartX] = useState(0);
   const [scrollLeft, setScrollLeft] = useState(0);
   const sliderRef = useRef(null);
+  const { i18n, t } = useTranslation()
+  const tKey = getTKey('business.provenResults')
+
+  const stats = [
+    {
+      id: 1,
+      percentage: "26%",
+      title: t(tKey('sliders.slider1.title')),
+      description:
+        t(tKey('sliders.slider1.description')),
+    },
+    {
+      id: 2,
+      percentage: "89%",
+      title: t(tKey('sliders.slider2.title')),
+      description:
+        t(tKey('sliders.slider2.description')),
+    },
+    {
+      id: 3,
+      percentage: "20%",
+      title: t(tKey('sliders.slider3.title')),
+      description:
+        t(tKey('sliders.slider3.description')),
+    },
+    {
+      id: 4,
+      percentage: "290%",
+      title: t(tKey('sliders.slider4.title')),
+      description:
+        t(tKey('sliders.slider4.description')),
+    },
+  ];
 
   const handleMouseDown = (e) => {
     setIsDragging(true);
@@ -77,15 +83,15 @@ export default function StatsSlider() {
       <div className="max-w-7xl mx-auto px-6">
         {/* Header */}
         <div className="text-center mb-12">
-          <h1 className="text-4xl lg:text-5xl font-bold font-sans text-black mb-4">
-            Smarter Business.{" "}
-            <span className="text-purple-600 italic font-serif">
-              Proven Results
-            </span>
+          <h1 className="text-4xl lg:text-5xl font-bold font-sans text-black mb-4"
+            dangerouslySetInnerHTML={{
+              __html: `${t(tKey('hero.headline'))}`
+            }}
+          >
+
           </h1>
           <p className="text-gray-600 text-lg max-w-3xl mx-auto leading-relaxed">
-            Styling Corner empowers you to grow faster, serve better, and earn
-            more. Here's what our partners are experiencing:
+            {t(tKey('hero.subheadline'))}
           </p>
         </div>
 

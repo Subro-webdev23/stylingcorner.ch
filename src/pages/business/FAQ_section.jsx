@@ -1,29 +1,33 @@
 import { ChevronDown } from 'lucide-react'
 import { useState } from 'react'
+import { useTranslation } from 'react-i18next'
+import { getTKey } from 'utils/language'
 
 const FAQSection = () => {
 	const [openItem, setOpenItem] = useState(0) // First item is open by default
+	const { i18n, t } = useTranslation()
+	const tKey = getTKey('business.faq_section')
 
 	const faqData = [
 		{
-			question: 'Was Ist Die Styling Corner Plattform?',
+			question: t(tKey('q1.question')),
 			answer:
-				'Unsere Plattform bietet dir Zugang zu echten Erfahrungsberichten, die dir helfen, die Qualität und den Service der verschiedenen Salons besser einzuschätzen. Genieße Sicherheit, dass dein Termin zu einem positiven Erlebnis wird!'
+				t(tKey('q1.answer')),
 		},
 		{
-			question: 'Wie Funktioniert Die Buchung Auf Der Plattform?',
+			question: t(tKey('q2.question')),
 			answer:
-				'Die Buchung erfolgt über unser benutzerfreundliches Interface. Sie können Termine auswählen, Services buchen und Zahlungen sicher abwickeln. Unser System führt Sie durch jeden Schritt des Buchungsprozesses.'
+				t(tKey('q2.answer')),
 		},
 		{
-			question: 'Kann Ich Meinen Termin Ändern Oder Stornieren?',
+			question: t(tKey('q3.question')),
 			answer:
-				'Ja, Sie können Ihre Termine bis zu 24 Stunden vor dem geplanten Termin kostenlos ändern oder stornieren. Über Ihr Kundenkonto haben Sie jederzeit Zugriff auf Ihre Buchungen und können diese verwalten.'
+				t(tKey('q3.answer')),
 		},
 		{
-			question: 'Gibt Es Exklusive Angebote Für App-Nutzer?',
+			question: t(tKey('q4.question')),
 			answer:
-				'Absolut! App-Nutzer erhalten Zugang zu exklusiven Angeboten, frühen Buchungsmöglichkeiten und speziellen Rabatten. Laden Sie unsere App herunter, um von diesen Vorteilen zu profitieren.'
+				t(tKey('q4.answer')),
 		}
 	]
 
@@ -47,8 +51,12 @@ const FAQSection = () => {
 			<div className="max-w-4xl mx-auto relative z-10">
 				{/* Header */}
 				<div className="text-center mb-12 md:text-[58px] text-[28px] leading-[32px] md:leading-[67px]">
-					<h2 className="font-bold text-gray-900 mb-4">
-						Frequently Asked <span className="text-[#6E00B7] italic font-serif">Questions</span>
+					<h2 className="font-bold text-gray-900 mb-4"
+						dangerouslySetInnerHTML={{
+							__html: `${t(tKey('main_heading'))}`
+						}}
+					>
+
 					</h2>
 				</div>
 
@@ -57,9 +65,8 @@ const FAQSection = () => {
 					{faqData.map((item, index) => (
 						<div
 							key={index}
-							className={`md:rounded-full rounded-2xl flex shadow-sm border border-gray-100 overflow-hidden transition-all duration-300 hover:shadow-xl ${
-								openItem === index ? 'bg-white relative z-20' : 'bg-background relative z-10'
-							}`}>
+							className={`md:rounded-full rounded-2xl flex shadow-sm border border-gray-100 overflow-hidden transition-all duration-300 hover:shadow-xl ${openItem === index ? 'bg-white relative z-20' : 'bg-background relative z-10'
+								}`}>
 							{/* Question Header */}
 							<button
 								onClick={() => toggleItem(index)}
@@ -74,9 +81,8 @@ const FAQSection = () => {
 
 									{/* Answer Content */}
 									<div
-										className={`overflow-hidden transition-all duration-300 ease-in-out ${
-											openItem === index ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'
-										}`}>
+										className={`overflow-hidden transition-all duration-300 ease-in-out ${openItem === index ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'
+											}`}>
 										<div className="md:px-8 px-0 ">
 											<div className=" pl-0 mt-3">
 												<p className="text-sm text-gray-500 pl-[6px] text-left">

@@ -965,6 +965,119 @@
 						"description": "Entlasten Sie Ihren Zeitplan, während Ihre Kunden rund um die Uhr selbst Termine buchen – 24/7."
 					}
 				}
+			},
+			"trustedPlatform": {
+				"hero": {
+					"headline": "<i class='font-semibold' style='color:#6E00B7;font-family:emoji;'>Die  vertrauenswürdige Plattform</i> für Beauty-Profis",
+					"description": "Die Spitzenposition in der Branche zu erreichen, erfordert mehr als nur grossartige Software – es erfordert ein Engagement für Exzellenz. Unsere leistungsstarken Buchungstools und die nahtlose Benutzererfahrung haben uns zur bevorzugten Wahl für Salons und Spas weltweit gemacht. Entdecken Sie einige unserer großartigen Partner und sehen Sie, warum sie uns vertrauen, ihr Geschäft zu unterstützen."
+				}
+			},
+			"provenResults": {
+				"hero": {
+					"headline": "Intelligenteres Business. <i class='font-semibold' style='color:#6E00B7;font-family:emoji;'>Bewährte Ergebnisse</i>",
+					"subheadline": "Styling Corner ermöglicht es Ihnen, schneller zu wachsen, besser zu bedienen und mehr zu verdienen. Das berichten unsere Partner:"
+				},
+				"sliders": {
+					"slider1": {
+						"title": "Zunahme der Neukunden",
+						"description": "Erreichen Sie mehr Kunden und verwandeln Sie Erstbesucher in treue Stammkunden über die größte Beauty- und Wellness-Plattform."
+					},
+					"slider2": {
+						"title": "Weniger Terminausfälle",
+						"description": "Sichern Sie Buchungen mit Vorauszahlungen oder Anzahlungen, um Last-Minute-Stornierungen zu reduzieren."
+					},
+					"slider3": {
+						"title": "Umsatzsteigerung",
+						"description": "Einfaches Upselling durch das Angebot von Zusatzleistungen direkt während des Online-Buchungsprozesses."
+					},
+					"slider4": {
+						"title": "Mehr Trinkgeld",
+						"description": "Höhere Trinkgelder durch das integrierte Fresha Zahlungssystem und hohe Kundenzufriedenheit erhalten."
+					}
+				}
+			},
+			"support": {
+				"hero": {
+					"headline": "Engagiert für Ihren <i class='font-semibold' style='color:#6E00B7;font-family:emoji;'> Erfolg</i>",
+					"subheadline": "Jedes Unternehmen ist einzigartig – ebenso wie unsere Unterstützung. Wir sind hier, um Ihnen auf jedem Schritt Ihres Weges zum Erfolg zu helfen."
+				},
+				"sections": {
+					"section1": {
+						"title": "Persönlicher Support-Manager",
+						"description": "Arbeiten Sie eng mit einem persönlichen Success-Manager zusammen, um Ihr volles Potenzial auf der Plattform zu entfalten."
+					},
+					"section2": {
+						"title": "Markenunterstützung",
+						"description": "Ihr Account-Manager hilft Ihnen, Ihre Marke im bestmöglichen Licht zu präsentieren."
+					},
+					"section3": {
+						"title": "24/7 Prioritäts-Support",
+						"description": "Brauchen Sie Hilfe? Unser Support-Team steht Ihnen rund um die Uhr zur Verfügung – Tag und Nacht."
+					},
+					"section4": {
+						"title": "Einfache Datenmigration",
+						"description": "Plattformwechsel? Wir übernehmen die Übertragung Ihrer Daten schnell und sorgfältig."
+					},
+					"section5": {
+						"title": "Individuelle Lösungen",
+						"description": "Sie haben eine spezielle Anfrage oder Herausforderung? Lassen Sie uns das gemeinsam lösen."
+					},
+					"section6": {
+						"title": "Expertenberatung",
+						"description": "Erhalten Sie fachkundige Beratung, um intelligenter und schneller zu wachsen."
+					}
+				}
+			},
+			"supportSection": {
+				"mainHeading": "Immer für Sie da – <i class='font-semibold' style='color:#6E00B7;font-family:emoji;'>jederzeit und überall</i>",
+				"subtext": "Unser preisgekröntes Support-Team ist rund um die Uhr für Sie da, damit Ihr Unternehmen reibungslos läuft.",
+				"section1": {
+					"title": "Hilfe-Center",
+					"description": "Durchstöbern Sie unsere Wissensdatenbank für Expertentipps, Anleitungen und hilfreiche Einblicke.",
+					"button": "Zum Hilfe-Center"
+				},
+				"section2": {
+					"title": "Support erhalten",
+					"description": "Kontaktieren Sie uns per Telefon oder E-Mail — unser Team steht Ihnen jederzeit zur Verfügung.",
+					"button": "Kontaktieren Sie uns"
+				}
+			},
+			"faq_section": {
+				"main_heading": "Häufig gestellte <i class='font-semibold' style='color:#6E00B7;font-family:emoji;'>Fragen</i>",
+				"q1": {
+					"question": "Was ist die Styling Corner Plattform?",
+					"answer": "Unsere Plattform bietet dir Zugang zu echten Erfahrungsberichten, die dir helfen, die Qualität und den Service der verschiedenen Salons besser einzuschätzen. Genieße Sicherheit, dass dein Termin zu einem positiven Erlebnis wird!"
+				},
+				"q2": {
+					"question": "Wie funktioniert die Buchung auf der Plattform?",
+					"answer": "Die Buchung erfolgt über unser benutzerfreundliches Interface. Sie können Termine auswählen, Services buchen und Zahlungen sicher abwickeln. Unser System führt Sie durch jeden Schritt des Buchungsprozesses."
+				},
+				"q3": {
+					"question": "Kann ich meinen Termin ändern oder stornieren?",
+					"answer": "Ja, Sie können Ihre Termine bis zu 24 Stunden vor dem geplanten Termin kostenlos ändern oder stornieren. Über Ihr Kundenkonto haben Sie jederzeit Zugriff auf Ihre Buchungen und können diese verwalten."
+				},
+				"q4": {
+					"question": "Gibt Es Exklusive Angebote Für App-Nutzer?",
+					"answer": "Absolut! App-Nutzer erhalten Zugang zu exklusiven Angeboten, frühen Buchungsmöglichkeiten und speziellen Rabatten. Laden Sie unsere App herunter, um von diesen Vorteilen zu profitieren."
+				}
+			},
+			"everyonePlatform": {
+				"heading": "Eine Plattform für <i class='font-semibold' style='color:#6E00B7;font-family:emoji;'>alle</i>"
+			},
+			"cta_section": {
+				"heading": "Bereit zu <i class='font-semibold' style='color:#6E00B7;font-family:emoji;'>wachsen?</i>",
+				"subheading": "Schliessen Sie sich dem Styling Corner Netzwerk an und bringen Sie Ihr Unternehmen auf die nächste Stufe.",
+				"button": "Jetzt starten"
+			},
+			"app_section": {
+				"heading": "Hol dir die <i class='font-semibold' style='color:#6E00B7;font-family:emoji;'>Styling Corner App</i>",
+				"subheading": "Entdecke und buche Beauty- und Wellness-Erlebnisse in deiner Nähe – jederzeit und überall.",
+				"customer_app_title": "Buchungs-App für Kunden",
+				"customer_app_description": "Buche Beauty- und Wellness-Erlebnisse in deiner Nähe",
+				"business_app_title": "Business-App für Unternehmen",
+				"business_app_description": "Einfache, flexible und leistungsstarke Software zur Verwaltung deines Unternehmens – auch unterwegs",
+				"app_store": "Erhältlich im App Store",
+				"play_store": "Erhältlich im Play Store"
 			}
 		}
 	}

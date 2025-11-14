@@ -4,10 +4,12 @@ import LaraClientImage from 'assets/jpgs/lara.jpg'
 import LiamClientImage from 'assets/jpgs/liam.jpg'
 import SelinaClientImage from 'assets/jpgs/selina.jpg'
 import YasminClientImage from 'assets/jpgs/yasmin.jpg'
+import { useTranslation } from 'react-i18next'
 import 'swiper/css'
 import 'swiper/css/pagination'
 import { Autoplay, Navigation, Pagination } from 'swiper/modules'
 import { Swiper, SwiperSlide } from 'swiper/react'
+import { getTKey } from 'utils/language'
 
 const testimonials = [
   {
@@ -55,28 +57,24 @@ const testimonials = [
 ]
 
 const TrustPlat = () => {
+  const { i18n, t } = useTranslation()
+  const tKey = getTKey('business.trustedPlatform')
 
   return (
     <section>
       <div className="py-[92px]">
         <div className="flex flex-col gap-8">
-          <h1 className="font-bold font-sans xl:text-[58px] md:text-[45px] sm:text-[40px] text-[30px]  text-secondary">
-            The{" "}
-            <span className="text-primary font-serif italic">
-              Trusted Platform
-            </span> {" "}
-            For Beauty Professionals
+          <h1 className="font-bold font-sans xl:text-[58px] md:text-[45px] sm:text-[40px] text-[30px]  text-secondary"
+            dangerouslySetInnerHTML={{
+              __html: `${t(tKey('hero.headline'))}`
+            }}
+          >
           </h1>
 
           <div className="flex gap-6 md:items-center">
             <img src="/images/Line 1.png" alt="" className="sm:h-2 h-[6px] sm:mt-0 mt-6" />
             <span className=" text-para font-sans sm:text-[16px] text-[12px] w-[80%] ">
-              Earning the top spot in the industry takes more than just great
-              software—it takes a commitment to excellence. Our powerful
-              booking tools and seamless user experience have made us the
-              preferred choice for salons and spas worldwide. Explore
-              some of our amazing partners and see why they trust us to power
-              their business.
+              {t(tKey('hero.description'))}
             </span>
           </div>
         </div>
