@@ -875,6 +875,7 @@
 				"title": "Smart Solutions for Modern",
 				"title2": "Salons & Spas",
 				"subTitle": "Simple, flexible and powerful booking software for your business.",
+				"ratingText": "Rated 5 Stars ★★★★★ Trusted and loved by users on Capterra",
 				"button1": "Get Started Now",
 				"button2": "Watch the Tutorial",
 				"companiesCount": "Partner Companies",
@@ -886,6 +887,72 @@
 				"title2": "Total Control",
 				"subtitle": "Unlock your business's full potential with Styling Corner. From boosting sales and managing appointments to keeping clients coming back—our powerful tools help you grow with ease, so you can focus on delivering exceptional service.",
 				"button": "Get Started Now"
+			},
+			"businessName": {
+				"name": "Salon",
+				"name1": "Medizinisches Spa",
+				"name2": "Spa & Sauna",
+				"name3": "Massage",
+				"name4": "Fitness and relaxation",
+				"name5": "Physiotherapy",
+				"name6": "healthcare facility",
+				"name7": "Tattoos and piercings",
+				"name8": "tanning salon",
+				"name9": "Pet care",
+				"name10": "Barber",
+				"name11": "Nails"
+			},
+			"management": {
+				"title": "Everything You Need for <i class='font-semibold' style='color:#6E00B7;font-family:emoji;'>Successful</i> Business Management",
+				"description": "Styling Corner makes the user experience easier, smoother, and more efficient for your team and your customers—thanks to modern features."
+			},
+			"info": {
+				"title": "Plan",
+				"description": "Manage appointments, staff, and locations effortlessly – all in one smart calendar."
+			},
+			"info1": {
+				"title": "Control",
+				"description": "Stay on top of bookings, finances, and customer data – with clear insights for smart decisions."
+			},
+			"info2": {
+				"title": "Grow",
+				"description": "Automate processes, attract new clients, and scale your business efficiently – stress-free."
+			},
+			"allInOne": {
+				"hero": {
+					"headline": "<i class='font-semibold' style='color:#6E00B7;font-family:emoji;'>All-in-One</i>  System To Power Your Business",
+					"subheadline": "The go-to choice for salons, spas, and wellness professionals—trusted and top-rated by the industry"
+				},
+				"points": {
+					"point1": {
+						"title": "Effortless scheduling with no limits",
+						"description": "Easily manage endless appointments, clients, and locations using a smart and intuitive calendar."
+					},
+					"point2": {
+						"title": "Deeper customer insights at your fingertips",
+						"description": "View detailed client profiles including visit trends, service preferences, payment choices, favorite channels, and total value over time."
+					}
+				}
+			},
+			"leadPlatform": {
+				"hero": {
+					"headline": "<i class='font-semibold' style='color:#6E00B7;font-family:emoji;'>The Leading Platform</i> To Grow Your Beauty Business",
+					"subheadline": "Showcase your services and connect with new clients through the most trusted beauty and wellness marketplace."
+				},
+				"points": {
+					"point1": {
+						"title": "Get Discovered Online",
+						"description": "List your business on Styling Corner to boost your visibility and attract more bookings."
+					},
+					"point2": {
+						"title": "Reach Thousands Daily",
+						"description": "Connect with people actively searching for their next salon, spa, or wellness appointment."
+					},
+					"point3": {
+						"title": "Let Clients Book Anytime",
+						"description": "Free up your schedule while your clients book appointments on their own — 24/7."
+					}
+				}
 			}
 		}
 	}

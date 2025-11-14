@@ -50,7 +50,7 @@ function Hero() {
 
       <div className="text-white flex flex-col sm:gap-20 gap-14">
         <p className="text-center font-sans text-[14px] pt-10 px-4 sm:text-[18px]">
-          Rated 5 Stars ★★★★★ Trusted and loved by users on Capterra
+          {t(tKey('ratingText'))}
         </p>
 
         <div className="max-w-[1100px] z-[20] mx-auto px-2 grid lg:grid-cols-4 sm:grid-cols-2 grid-cols-1 justify-center xl:gap-36 gap-26">

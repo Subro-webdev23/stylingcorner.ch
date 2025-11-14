@@ -49,7 +49,7 @@
 				"bookingAndRegistration": "Erhalten Sie Antworten auf alle Ihre Buchungs- und Registrierungsfragen mit unseren umfassenden FAQs.",
 				"trusted": "Kunden vertrauen darauf",
 				"new": "NEU",
-				"registerBusiness": "Dein Salon. Dein Erfolg. Deine Software. Styling Corner PRO – die erste kostenlose Schweizer Lösung, die dein Business auf das nächste Level bringt",
+				"registerBusiness": "Dein Salon. Dein Erfolg. Deine Software. Styling Corner PRO – die erste Schweizer Lösung, die dein Business auf das nächste Level bringt.",
 				"discoverAppointo": "Einfach und unkompliziert – die grösste Schweizer Buchungsplattform für Coiffeur, Beauty, Kosmetik, Wellness und Spa. Buche deine Termine schnell und mühelos. Profitiere von Best-Deals und unserem Treueprogramm. Geniesse den Komfort, deine Wunschtermine jederzeit und von überall aus zu buchen!",
 				"bestBusinesses": "Verbinden Sie sich mit den besten Unternehmen und genießen Sie eine nahtlose Terminbuchung.",
 				"topProviders": "Top-Anbieter, einfache Buchung, aussergewöhnlicher Service.",
@@ -887,6 +887,7 @@
 				"title": "Smarte Lösungen für moderne",
 				"title2": "Salons & Spas",
 				"subTitle": "Einfache, flexible und leistungsstarke Buchungssoftware für Ihr Unternehmen.",
+				"ratingText": "Bewertet mit 5 Sternen ★★★★★ Von den Nutzern auf Capterra geschätzt und geliebt",
 				"button1": "Jetzt starten",
 				"button2": "Tutorial ansehen",
 				"companiesCount": "Partnerunternehmen",
@@ -898,6 +899,72 @@
 				"title2": "Totale Kontrolle",
 				"subtitle": "Mit Styling Corner holen Sie das Beste aus Ihrem Unternehmen heraus – mehr Umsatz, einfache Terminverwaltung und stärkere Kundenbindung, damit Sie sich ganz auf Ihre Leistungen konzentrieren können.",
 				"button": "Jetzt starten"
+			},
+			"businessName": {
+				"name": "Salon",
+				"name1": "Medizinisches Spa",
+				"name2": "Spa & Sauna",
+				"name3": "Massage",
+				"name4": "Fitness & Entspannung",
+				"name5": "Physiotherapie",
+				"name6": "Gesundheitseinrichtung",
+				"name7": "Tätowierungen & Piercings",
+				"name8": "Sonnenstudio",
+				"name9": "Haustierpflege",
+				"name10": "Friseur",
+				"name11": "Nägel"
+			},
+			"management": {
+				"title": "Alles, Was Du Für Eine Erfolgreiche <i class='font-semibold' style='color:#6E00B7;font-family:emoji;'>Unternehmensführung</i> Brauchst",
+				"description": "Mit Styling Corner wird die Benutzererfahrung für dein Team und deine Kunden einfacher, reibungsloser und effizienter – dank moderner Funktionen."
+			},
+			"info": {
+				"title": "Planen",
+				"description": "Verwalte Termine, Mitarbeiter und Standorte mühelos – alles in einem intelligenten Kalender."
+			},
+			"info1": {
+				"title": "Steuern",
+				"description": "Behalte den Überblick über Buchungen, Finanzen und Kundendaten – mit klaren Auswertungen für smarte Entscheidungen."
+			},
+			"info2": {
+				"title": "Wachsen",
+				"description": "Automatisiere Abläufe, gewinne neue Kunden und skaliere dein Business effizient – ganz ohne Stress."
+			},
+			"allInOne": {
+				"hero": {
+					"headline": "<i class='font-semibold' style='color:#6E00B7;font-family:emoji;'>All-in-One</i>  System, um dein Business zu stärken",
+					"subheadline": "Die erste Wahl für Salons, Spas und Wellness-Profis – vertraut und top-bewertet in der Branche."
+				},
+				"points": {
+					"point1": {
+						"title": "Mühelose Terminplanung ohne Grenzen",
+						"description": "Verwalte mühelos unbegrenzt viele Termine, Kunden und Standorte mit einem intelligenten und intuitiven Kalender."
+					},
+					"point2": {
+						"title": "Tiefergehende Kundeneinblicke jederzeit griffbereit",
+						"description": "Detaillierte Kundenprofile anzeigen, einschließlich Besuchstrends, Servicepräferenzen, Zahlungsoptionen, bevorzugter Kanäle und Gesamtwert über die Zeit."
+					}
+				}
+			},
+			"leadPlatform": {
+				"hero": {
+					"headline": "<i class='font-semibold' style='color:#6E00B7;font-family:emoji;'>Die führende Plattform,</i> um Ihr Beauty-Business zu wachsen",
+					"subheadline": "Präsentieren Sie Ihre Dienstleistungen und knüpfen Sie neue Kundenkontakte über den vertrauenswürdigsten Marktplatz für Beauty und Wellness."
+				},
+				"points": {
+					"point1": {
+						"title": "Online gefunden werden",
+						"description": "Listen Sie Ihr Unternehmen auf Styling Corner, um Ihre Sichtbarkeit zu erhöhen und mehr Buchungen zu erhalten."
+					},
+					"point2": {
+						"title": "Täglich Tausende erreichen",
+						"description": "Mit Personen in Kontakt treten, die aktiv nach ihrem nächsten Salon-, Spa- oder Wellness-Termin suchen."
+					},
+					"point3": {
+						"title": "Lassen Sie Kunden jederzeit buchen",
+						"description": "Entlasten Sie Ihren Zeitplan, während Ihre Kunden rund um die Uhr selbst Termine buchen – 24/7."
+					}
+				}
 			}
 		}
 	}
