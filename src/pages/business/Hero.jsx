@@ -48,7 +48,7 @@ function Hero() {
         </div>
       </div>
 
-      <div className="text-white flex flex-col sm:gap-20 gap-14">
+      {/* <div className="text-white flex flex-col sm:gap-20 gap-14">
         <p className="text-center font-sans text-[14px] pt-10 px-4 sm:text-[18px]">
           {t(tKey('ratingText'))}
         </p>
@@ -87,7 +87,7 @@ function Hero() {
             </p>
           </div>
         </div>
-      </div>
+      </div> */}
 
       <div className="absolute bottom-90  z-[10]">
         <img src="/images/Ellipse 24.png" alt="" className="opacity-20 blur-xl " />

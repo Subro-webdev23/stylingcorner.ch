@@ -28,15 +28,15 @@ const AppointmentSteps = () => {
 
 			<div className="relative flex flex-col items-center space-y-10 justify-center px-5 md:px-0">
 				<div className="w-full max-w-6xl mx-auto p-2 rounded-[45px] md:rounded-full shadow-lg bg-white flex flex-col md:flex-row items-center space-x-4">
-			{/* Left side text */}
+					{/* Left side text */}
 					<div className="flex flex-col text-left md:pr-10">
-						<div className="text-xl font-bold"><span className='px-3 ml-2'>01 </span><span className="text-2xl font-semibold px-1.5">{t(tKey('appointmentSteps.headings.customFind'))}</span></div>
-						
+						<div className="text-xl font-bold text-gray-600"><span className='px-3 ml-2'>01 </span><span className="text-2xl font-semibold px-1.5">{t(tKey('appointmentSteps.headings.customFind'))}</span></div>
+
 						<p className="text-sm text-gray-500 ps-16">
 							{t(tKey('appointmentSteps.labels.customFind'))}
 						</p>
 					</div>
-					
+
 					{/* Right side (with icon and text) */}
 					<div className="flex items-center space-x-2 text-white p-3 pt-8 md:pt-3 rounded-full w-full md:w-auto">
 						{/* <div className="bg-purple-500 p-2 rounded-full">
@@ -50,13 +50,13 @@ const AppointmentSteps = () => {
 				</div>
 
 				<div className="w-full max-w-6xl mx-auto p-2 rounded-[45px] md:rounded-full shadow-lg bg-white flex flex-col md:flex-row items-center space-x-4">
-					
+
 					<div className="flex items-center space-x-2 text-white p-3 rounded-full hidden md:block">
 						<img src={Step2} alt="Step 2" className="object-contain" />
 					</div>
 					<div className="flex flex-col text-right md:pl-10">
-						<div className="text-xl font-bold"><span className="text-2xl font-semibold">{t(tKey('appointmentSteps.headings.searchBusiness'))}</span><span className='px-3 mr-2'>02 </span></div>
-						
+						<div className="text-xl text-gray-600 font-bold"><span className="text-2xl font-semibold">{t(tKey('appointmentSteps.headings.searchBusiness'))}</span><span className='px-3 mr-2'>02 </span></div>
+
 						<p className="text-sm text-gray-500 pe-12">
 							{t(tKey('appointmentSteps.labels.searchBusiness'))}
 						</p>
@@ -68,19 +68,19 @@ const AppointmentSteps = () => {
 
 				<div className="w-full max-w-6xl mx-auto p-2 rounded-[45px] md:rounded-full shadow-lg bg-white flex flex-col md:flex-row items-center space-x-4">
 					<div className="flex flex-col md:pr-48 text-left">
-						<div className="text-xl font-bold"><span className='px-3 ml-2'>03 </span><span className="text-2xl font-semibold">{t(tKey('appointmentSteps.headings.bookAppointment'))}</span></div>
-						
+						<div className="text-xl text-gray-600 font-bold"><span className='px-3 ml-2'>03 </span><span className="text-2xl font-semibold">{t(tKey('appointmentSteps.headings.bookAppointment'))}</span></div>
+
 						<p className="text-sm text-gray-500 ps-16">
 							{t(tKey('appointmentSteps.labels.bookAppointment'))}
 						</p>
 					</div>
-					
+
 					<div className="flex items-center space-x-2 text-white p-3 pt-8 md:pt-3 rounded-full w-full md:w-auto">
 						<img src={Step3} alt="Step 3" className="md:object-contain h-[95px] md:h-full w-full md:w-auto" />
 					</div>
 				</div>
 
-				
+
 				{/* <div className="flex flex-col items-center text-center w-full md:w-64">
 					<img src={Step1} alt="Step 1" className="w-48 h-32 md:w-64 md:h-48 object-contain" />
 					<h3 className="text-lg md:text-xl font-bold">
