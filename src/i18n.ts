@@ -5,6 +5,8 @@ import { initReactI18next } from 'react-i18next'
 import { Language } from 'constants/constants'
 import deTranslations from 'locales/de/translate.json'
 import enTranslations from 'locales/en/translate.json'
+import frTranslations from 'locales/fr/translate.json'
+import itTranslations from 'locales/it/translate.json'
 
 i18next
 	.use(initReactI18next)
@@ -16,7 +18,9 @@ i18next
 		ns: ['translation'],
 		resources: {
 			en: enTranslations,
-			de: deTranslations
+			de: deTranslations,
+			fr: frTranslations,
+			it: itTranslations
 		},
 		keySeparator: '.',
 		interpolation: {
