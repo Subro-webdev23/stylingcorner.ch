@@ -3,7 +3,7 @@
 		"appName": "Styling Corner - Client",
 		"home": {
 			"headings": {
-				"easyBooking": "Réservez maintenant vos <i style='color:#6E00B7;font-family:emoji; letter-spacing:-4px'>rendez-vous</i> en ligne",
+				"easyBooking": "<span style='font-size:90px; letter-spacing:-2px'> Réservez maintenant vos <i style='color:#6E00B7;font-family:emoji; letter-spacing:-2px'>rendez-vous</i> en ligne </span>",
 				"easyBookingMobile": "Réservez maintenant vos<br />rendez-vous en ligne",
 				"easyBookingSubtitle": "Votre chemin vers la Beauté, la Cosmétique, le Coiffeur, les Massages et le<br /> Bien-être – simple, rapide et flexible !",
 				"easyBookingMobileSubtitle": "Votre chemin vers la Beauté, la Cosmétique, le Coiffeur, les Massages et le Bien-être – simple, rapide et flexible !",

@@ -78,29 +78,29 @@ export const Home = () => {
 										<h1 className="text-primary font-bold text-[105px] leading-none">
 											{/* {t(tKey('headings.easyBooking'))} */}
 											<span
-											className=""
-											dangerouslySetInnerHTML={{
-												__html: `${t(tKey('headings.easyBooking'))}`
-											}}
-										></span>
+												className=""
+												dangerouslySetInnerHTML={{
+													__html: `${t(tKey('headings.easyBooking'))}`
+												}}
+											></span>
 										</h1>
-										
+
 										<h5 className="text-primary my-5 text-lg flex items-center">
 											{/* SVG Right Arrow before the text */}
 											<img src={RightArrow} alt="Right Arrow" width={70} height={20} className="ms-20 me-10" />
 											<span
-											className="text-primary text-lg"
-											dangerouslySetInnerHTML={{
-												__html: `${t(tKey('headings.easyBookingSubtitle'))}`
-											}}
-										></span>
+												className="text-primary text-lg"
+												dangerouslySetInnerHTML={{
+													__html: `${t(tKey('headings.easyBookingSubtitle'))}`
+												}}
+											></span>
 										</h5>
 
 									</div>
 									<SearchBox />
 								</div>
 							</div>
-							<SemiBlueEllipseIcon className="absolute top-[-40%] 2xl:left-[-20%] left-[-30%]" style={{width:1450, height:1050}}/>
+							<SemiBlueEllipseIcon className="absolute top-[-40%] 2xl:left-[-20%] left-[-30%]" style={{ width: 1450, height: 1050 }} />
 							{/* <BlueEllipseIcon className="absolute translate-x-40 -translate-y-20" /> */}
 
 							{/* <div className="absolute bottom-6 inset-x-0 left-1/2 w-1/2 flex justify-center items-center gap-2.5">
@@ -163,7 +163,7 @@ export const Home = () => {
 										<img src={HomeCarousel4} className="object-cover h-full w-full" />
 									</SwiperSlide>
 								</Swiper> */}
-								<img src={HomepageDesktop}  className="object-cover h-full w-[700px]" />
+								<img src={HomepageDesktop} className="object-cover h-full w-[700px]" />
 							</div>
 						</div>
 					)}
@@ -175,21 +175,21 @@ export const Home = () => {
 									<div className="flex flex-col relative z-20 gap-3 w-full max-w-5xl">
 										<h1 className="text-primary font-bold text-[45px] leading-none">
 											<span
-											className=""
-											dangerouslySetInnerHTML={{
-												__html: `${t(tKey('headings.easyBooking'))}`
-											}}
-										></span>
+												className=""
+												dangerouslySetInnerHTML={{
+													__html: `${t(tKey('headings.easyBooking'))}`
+												}}
+											></span>
 										</h1>
-										
+
 										<h5 className="text-primary my-5 text-lg flex items-center">
 											<img src={RightArrow} alt="Right Arrow" width={50} height={20} className="ms-5 me-5" />
 											<span
-											className="text-primary text-xs"
-											dangerouslySetInnerHTML={{
-												__html: `${t(tKey('headings.easyBookingMobileSubtitle'))}`
-											}}
-										></span>
+												className="text-primary text-xs"
+												dangerouslySetInnerHTML={{
+													__html: `${t(tKey('headings.easyBookingMobileSubtitle'))}`
+												}}
+											></span>
 										</h5>
 
 									</div>
@@ -258,7 +258,7 @@ export const Home = () => {
 										<img src={HomeCarousel4} />
 									</SwiperSlide>
 								</Swiper> */}
-								<img src={HomepageMobile}  className="object-cover h-full w-full px-5" />
+								<img src={HomepageMobile} className="object-cover h-full w-full px-5" />
 							</div>
 						</div>
 					)}
@@ -281,13 +281,13 @@ export const Home = () => {
 						))}
 					</div> */}
 
-				{/* <AdvertisementSection/> */}
+					{/* <AdvertisementSection/> */}
 
 
 					<div className="mb-8 relative">
 
-						<SemiBlueEllipseIcon className="absolute top-[-45%] right-[-15%] 2xl:w-[1500px] w-[1050px] " style={{ height:1250}}/>
-						<PinkEllipseIcon className="absolute bottom-[-40%] left-[-15%] w-[1250px] 2xl:w-[1500px] " style={{ height:1050}}/>
+						<SemiBlueEllipseIcon className="absolute top-[-45%] right-[-15%] 2xl:w-[1500px] w-[1050px] " style={{ height: 1250 }} />
+						<PinkEllipseIcon className="absolute bottom-[-40%] left-[-15%] w-[1250px] 2xl:w-[1500px] " style={{ height: 1050 }} />
 						<AppointmentSteps />
 					</div>
 
@@ -305,7 +305,7 @@ export const Home = () => {
 					</div>
 
 					<div className="mb-8 relative md:mx-40">
-						<SemiBlueEllipseIcon className="absolute top-[-60%] 2xl:top-[-80%] right-[-30%] 2xl:right-[-40%] w-[950px] 2xl:w-[1400px] h-[950px] 2xl:h-[1200px]"/>
+						<SemiBlueEllipseIcon className="absolute top-[-60%] 2xl:top-[-80%] right-[-30%] 2xl:right-[-40%] w-[950px] 2xl:w-[1400px] h-[950px] 2xl:h-[1200px]" />
 						<PromotionSection />
 					</div>
 
@@ -325,12 +325,12 @@ export const Home = () => {
 					</div> */}
 
 					<div className="mb-8 relative">
-						<SemiBlueEllipseIcon className="absolute top-[-55%] 2xl:top-[-80%] right-[-25%] w-[1250px] 2xl:w-[1600px] h-[950px] 2xl:h-[1200px]"/>
+						<SemiBlueEllipseIcon className="absolute top-[-55%] 2xl:top-[-80%] right-[-25%] w-[1250px] 2xl:w-[1600px] h-[950px] 2xl:h-[1200px]" />
 						<FAQ />
 					</div>
 
 					<div className="mb-8 relative px-5 md:px-0">
-						<PinkEllipseIcon className="absolute bottom-[-70%] left-[-5px] w-[750px] 2xl:w-[1200px] h-[950px] 2xl:h-[1100px]"/>
+						<PinkEllipseIcon className="absolute bottom-[-70%] left-[-5px] w-[750px] 2xl:w-[1200px] h-[950px] 2xl:h-[1100px]" />
 						<SubscriptionBox />
 					</div>
 				</div>
