@@ -1,19 +1,22 @@
+import { useTranslation } from "react-i18next";
+import { getTKey } from "utils/language";
 
 export default function AppDownloadSection() {
+  const { i18n, t } = useTranslation()
+  const tKey = getTKey('business.app_section')
   return (
     <div className="w-full bg-white py-16 px-4 min-h-screen flex items-center justify-center">
       <div className="max-w-6xl mx-auto">
         {/* Header */}
         <div className="text-center mb-20">
-          <h1 className="md:text-[58px] text-[34px] leading-[40px] font-sans font-bold text-gray-900 mb-4 mx-10 md:mx-0">
-            Get The{" "}
-            <span className="font-serif italic text-[#6E00B7]">
-              Styling Corner App
-            </span>
+          <h1 className="md:text-[58px] text-[34px] leading-[40px] font-sans font-bold text-gray-900 mb-4 mx-10 md:mx-0"
+            dangerouslySetInnerHTML={{
+              __html: `${t(tKey('heading'))}`
+            }}
+          >
           </h1>
           <p className="text-gray-700 font-sans md:block hidden">
-            Discover and book beauty and wellness experiences near you –
-            anytime, anywhere.
+            {t(tKey('subheading'))}
           </p>
         </div>
 
@@ -32,10 +35,10 @@ export default function AppDownloadSection() {
             </div>
             <div className="max-w-sm ">
               <h2 className="md:text-[38px] text-[28px] text-left leading-[100%] font-sans font-[900] text-gray-900 mb-4">
-                Booking App For Customers
+                {t(tKey('customer_app_title'))}
               </h2>
               <p className="text-gray-700 font-sans mb-6 leading-relaxed text-left mr-20 md:mr-0">
-                Book beauty and wellness experiences near you
+                {t(tKey('customer_app_description'))}
               </p>
               <div className="flex flex-row gap-3 lg:justify-start mb-10">
                 <img
@@ -65,11 +68,10 @@ export default function AppDownloadSection() {
             </div>
             <div className="max-w-sm">
               <h2 className="md:text-[38px] text-[28px] text-left leading-[100%] font-sans font-[900] text-gray-900 mb-4">
-                Business App For Companies
+                {t(tKey('business_app_title'))}
               </h2>
               <p className="text-gray-700 font-sans mb-6 leading-relaxed text-left mr-20 md:mr-0">
-                Simple, flexible and powerful software for managing your
-                business – even on the go
+                {t(tKey('business_app_description'))}
               </p>
               <div className="flex flex-row gap-3 lg:justify-start mb-10">
                 <img

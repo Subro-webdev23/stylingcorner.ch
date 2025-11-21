@@ -11,6 +11,7 @@
 
   /* aur bhi variables */
 }
+
 .home {
   --font-sans: "DM Sans", sans-serif !important;
   --color-primary: #6e00b7 !important;
@@ -39,20 +40,25 @@
 .scroll::-webkit-scrollbar {
   display: none;
 }
-.home .font-sans{
+
+.home .font-sans {
   font-family: "DM Sans", sans-serif !important;
 }
-.home .font-serif{
+
+.home .font-serif {
   font-family: "DM Serif Display", serif !important;
 }
-.home .text-primary{
+
+.home .text-primary {
   color: #6e00b7 !important;
 }
-.home .bg-primary{
+
+.home .bg-primary {
   background-color: #6e00b7 !important;
 }
-.home .text-secondary{
-  color:  black !important;
+
+.home .text-secondary {
+  color: black !important;
 }
 
 /* .home h1 {
@@ -75,31 +81,36 @@
 @media only screen and (max-width:650px) {
 
   .mobile-hero {
-     height: 200px !important;
+    height: 200px !important;
   }
 }
+
 @media only screen and (max-width:460px) {
 
   .mobile-hero {
-     height: 130px !important;
+    height: 130px !important;
   }
 }
+
 @media only screen and (max-width:500px) {
 
   .one-box {
-     height: 180px !important;
+    height: 180px !important;
   }
+
   .one-img {
-     height: 180px !important;
+    height: 180px !important;
   }
 }
+
 @media only screen and (max-width:400px) {
 
   .one-box {
-     height: 150px;
+    height: 150px;
   }
+
   .one-img {
-     height: 150px;
+    height: 150px;
   }
 }
 
@@ -116,11 +127,11 @@
     linear-gradient(to bottom, #ffffff 0%, #f8e7ff 30%, #b36cf6 60%, #6414e9 100%);
 } */
 
-.home a {
+/* .home a {
   font-weight: 500 !important;
   color: #646cff !important;
   text-decoration: inherit !important;
-}
+} */
 
 .home a:hover {
   color: #535bf2 !important;
@@ -148,9 +159,11 @@
   }
 
 }
+
 .home .from-cuspurple-100 {
   background-color: oklch(94.6% 0.033 307.174) !important;
 }
+
 .home .to-cuspurple-200 {
   background-color: oklch(90.2% 0.063 306.703) !important;
 }

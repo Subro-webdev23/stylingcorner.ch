@@ -1,7 +1,8 @@
 import { useTranslation } from 'react-i18next'
 
 import {
-	Business2Image
+	Business2Image,
+	capterraLogo
 } from 'assets/icons'
 import useIsMobile from 'hooks/useIsMobile'
 import { getTKey } from 'utils/language'
@@ -88,6 +89,7 @@ const StylecornerproSection = () => {
 										<span key={i}>★</span>
 									))}
 							</div>
+							<img className='w-40' src={capterraLogo} alt="" />
 						</div>
 					</div>
 				</div>

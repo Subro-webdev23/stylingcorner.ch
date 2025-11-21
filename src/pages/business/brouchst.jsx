@@ -1,30 +1,37 @@
 import { Calendar, TrendingUp, Wallet } from "lucide-react";
 import { useState } from "react";
+import { useTranslation } from "react-i18next";
+import { getTKey } from "utils/language";
 
 function Brouchst() {
   const [activeCard, setActiveCard] = useState(1); // Middle card active by default
+  const { i18n, t } = useTranslation()
+  const tKey = getTKey('business.management')
+  const tKey2 = getTKey('business.info')
+  const tKey3 = getTKey('business.info1')
+  const tKey4 = getTKey('business.info2')
 
   const cards = [
     {
       id: 0,
       icon: <TrendingUp className="h-8 w-8" />,
-      title: "Wachsen",
+      title: t(tKey2('title')),
       description:
-        "Behalte den Überblick über Buchungen, Einnahmen, Kundendaten, Standorte und Teammitglieder. Nutze umfassende Auswertungen um fundierte Entscheidungen.",
+        t(tKey2('description')),
     },
     {
       id: 1,
       icon: <Calendar className="h-8 w-8" />,
-      title: "Steuern",
+      title: t(tKey3('title')),
       description:
-        "Behalte den Überblick über Buchungen, Einnahmen, Kundendaten, Standorte und Teammitglieder. Nutze umfassende Auswertungen um fundierte Entscheidungenn.",
+        t(tKey3('description')),
     },
     {
       id: 2,
       icon: <Wallet className="h-8 w-8" />,
-      title: "Bezahlt Werden",
+      title: t(tKey4('title')),
       description:
-        "Erhalte deine Zahlungen schnell und unkompliziert dank moderner Zahlungsabwicklung. Nutze Anzeigen, um Ausfälle zu vermeiden, und gestalte den.",
+        t(tKey4('description')),
     },
   ];
 
@@ -33,17 +40,14 @@ function Brouchst() {
       <section className="max-w-4xl mx-auto sm:px-6 relative">
         {/* Header */}
         <div className="text-center mb-10 lg:mb-16">
-          <h1 className="font-bold font-sans pb-6 text-center text-secondary xl:text-[58px] md:text-[45px] sm:text-[38px] text-[30px]">
-            Alles, Was Du Für Eine Erfolgreiche{" "}
-            <span className="text-[#6E00B7] italic font-serif">
-              Unternehmensführung
-            </span>{" "}
-            Brauchst
+          <h1 className="font-bold font-sans pb-6 text-center text-secondary xl:text-[58px] md:text-[45px] sm:text-[38px] text-[30px]"
+            dangerouslySetInnerHTML={{
+              __html: `${t(tKey('title'))}`
+            }}
+          >
           </h1>
           <p className="text-gray-600 text-[16px] sm:text-base lg:text-lg max-w-2xl mx-auto leading-relaxed px-2">
-            Mit Styling Corner wird die Benutzererfahrung für dein Team und
-            deine Kunden einfacher, reibungsloser und effizienter – dank
-            moderner Funktionen.
+            {t(tKey('description'))}
           </p>
         </div>
 
@@ -112,8 +116,8 @@ function Card({
           window.innerWidth >= 1024
             ? `${position * 120}px`
             : window.innerWidth >= 640
-            ? `${position * 100}px`
-            : `${position * 80}px`,
+              ? `${position * 100}px`
+              : `${position * 80}px`,
       }}
     >
       <div className="px-2 py-3 sm:px-4 sm:py-4">
@@ -137,16 +141,14 @@ function Card({
           {/* Content */}
           <div className="flex-1 min-w-0">
             <h3
-              className={`font-bold  sm:text-xl lg:text-2xl mb-2 lg:mb-3 transition-colors duration-300 ${
-                isActive ? "text-white" : "text-gray-800"
-              }`}
+              className={`font-bold  sm:text-xl lg:text-2xl mb-2 lg:mb-3 transition-colors duration-300 ${isActive ? "text-white" : "text-gray-800"
+                }`}
             >
               {title}
             </h3>
             <p
-              className={`text-xs sm:text-base font-light leading-tight transition-colors duration-300 ${
-                isActive ? "text-white/95" : "text-gray-600"
-              }`}
+              className={`text-xs sm:text-base font-light leading-tight transition-colors duration-300 ${isActive ? "text-white/95" : "text-gray-600"
+                }`}
             >
               {description}
             </p>

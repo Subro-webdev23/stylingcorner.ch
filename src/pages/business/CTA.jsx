@@ -1,21 +1,27 @@
+import { useTranslation } from "react-i18next";
 import { Link, useNavigate } from "react-router-dom";
+import { getTKey } from "utils/language";
 
 const CTASection = () => {
   const navigate = useNavigate();
+  const { i18n, t } = useTranslation()
+  const tKey = getTKey('business.cta_section')
   return (
     <div className="bg-gradient-to-r relative from-purple-600 via-purple-700 to-purple-800 flex items-center flex-col justify-center  py-20 px-8 h-[472px] font-sans">
       <div className="mx-auto text-center">
-        <h2 className="md:text-[58px] text-[34px] leading-[40px] font-bold font-sans text-white mb-4">
-          Ready To <span className="font-serif">Grow?</span>
+        <h2 className="md:text-[58px] text-[34px] leading-[40px] font-bold font-sans text-white mb-4"
+          dangerouslySetInnerHTML={{
+            __html: `${t(tKey('heading'))}`
+          }}
+        >
         </h2>
         <p className="text-[14px] text-white mb-8 max-w-2xl mx-auto">
-          Join the Styling Corner network and take your business to the next
-          level.
+          {t(tKey('subheading'))}
         </p>
 
         <Link to="https://pro.stylingcorner.ch/join">
           <button className="bg-white relative z-20 text-black cursor-pointer font-sans py-4 px-20 rounded-xl hover:bg-gray-100 transition-colors duration-300 shadow-sm hover:shadow-xl transform hover:scale-105">
-            Start Now
+            {t(tKey('button'))}
           </button>
         </Link>
       </div>

@@ -116,14 +116,14 @@ export const Footer = ({ className }: FooterProps) => {
 					{/* <p className="text-sm md:text-base leading-6 text-white/70">
 						Eintrag erstellen / ändern / löschen
 					</p> */}
-					<Link to="/for-business" className="text-sm md:text-base leading-6 text-white/70">
+					<Link to="/for-business" className="text-sm md:text-base leading-6 !text-white/70">
 						Eintrag erstellen / ändern / löschen
 					</Link>
 					<p className="text-sm md:text-base leading-6 text-white/70">Styling Corner Help Center</p>
 					<Link
 						target="_blank"
-						to="https://stylingcorner.pro"
-						className="text-sm md:text-base leading-6 text-white/70">
+						to={"https://stylingcorner.pro"}
+						className="text-sm md:text-base leading-6 !text-white/70">
 						Styling Corner PRO Software
 					</Link>
 					<p className="text-sm md:text-base leading-6 text-white/70">Fachrichtungen / Branches</p>

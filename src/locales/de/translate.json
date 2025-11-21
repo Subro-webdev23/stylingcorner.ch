@@ -49,10 +49,10 @@
 				"bookingAndRegistration": "Erhalten Sie Antworten auf alle Ihre Buchungs- und Registrierungsfragen mit unseren umfassenden FAQs.",
 				"trusted": "Kunden vertrauen darauf",
 				"new": "NEU",
-				"registerBusiness": "Dein Salon. Dein Erfolg. Deine Software. Styling Corner PRO – die erste kostenlose Schweizer Lösung, die dein Business auf das nächste Level bringt",
+				"registerBusiness": "Dein Salon. Dein Erfolg. Deine Software. Styling Corner PRO – die erste Schweizer Lösung, die dein Business auf das nächste Level bringt.",
 				"discoverAppointo": "Einfach und unkompliziert – die grösste Schweizer Buchungsplattform für Coiffeur, Beauty, Kosmetik, Wellness und Spa. Buche deine Termine schnell und mühelos. Profitiere von Best-Deals und unserem Treueprogramm. Geniesse den Komfort, deine Wunschtermine jederzeit und von überall aus zu buchen!",
 				"bestBusinesses": "Verbinden Sie sich mit den besten Unternehmen und genießen Sie eine nahtlose Terminbuchung.",
-				"topProviders": "Top-Anbieter, einfache Buchung, aussergewöhnlicher Service",
+				"topProviders": "Top-Anbieter, einfache Buchung, aussergewöhnlicher Service.",
 				"newArrival": "Hoch bewertete Fachkräfte, mühelose Buchung und aussergewöhnliche Erlebnisse – alles an einem Ort.",
 				"easeOfBooking": "Mit vielen einzigartigen Blöcken können Sie ganz einfach und problemlos Termine buchen.",
 				"copyright": "Styling Corner, Inc. Alle Rechte vorbehalten.",
@@ -887,6 +887,7 @@
 				"title": "Smarte Lösungen für moderne",
 				"title2": "Salons & Spas",
 				"subTitle": "Einfache, flexible und leistungsstarke Buchungssoftware für Ihr Unternehmen.",
+				"ratingText": "Bewertet mit 5 Sternen ★★★★★ Von den Nutzern auf Capterra geschätzt und geliebt",
 				"button1": "Jetzt starten",
 				"button2": "Tutorial ansehen",
 				"companiesCount": "Partnerunternehmen",
@@ -898,6 +899,207 @@
 				"title2": "Totale Kontrolle",
 				"subtitle": "Mit Styling Corner holen Sie das Beste aus Ihrem Unternehmen heraus – mehr Umsatz, einfache Terminverwaltung und stärkere Kundenbindung, damit Sie sich ganz auf Ihre Leistungen konzentrieren können.",
 				"button": "Jetzt starten"
+			},
+			"businessName": {
+				"name": "Salon",
+				"name1": "Medizinisches Spa",
+				"name2": "Spa & Sauna",
+				"name3": "Massage",
+				"name4": "Fitness & Entspannung",
+				"name5": "Physiotherapie",
+				"name6": "Gesundheitseinrichtung",
+				"name7": "Tätowierungen & Piercings",
+				"name8": "Sonnenstudio",
+				"name9": "Haustierpflege",
+				"name10": "Friseur",
+				"name11": "Nägel"
+			},
+			"management": {
+				"title": "Alles, Was Du Für Eine Erfolgreiche <i class='font-semibold' style='color:#6E00B7;font-family:emoji;'>Unternehmensführung</i> Brauchst",
+				"description": "Mit Styling Corner wird die Benutzererfahrung für dein Team und deine Kunden einfacher, reibungsloser und effizienter – dank moderner Funktionen."
+			},
+			"info": {
+				"title": "Planen",
+				"description": "Verwalte Termine, Mitarbeiter und Standorte mühelos – alles in einem intelligenten Kalender."
+			},
+			"info1": {
+				"title": "Steuern",
+				"description": "Behalte den Überblick über Buchungen, Finanzen und Kundendaten – mit klaren Auswertungen für smarte Entscheidungen."
+			},
+			"info2": {
+				"title": "Wachsen",
+				"description": "Automatisiere Abläufe, gewinne neue Kunden und skaliere dein Business effizient – ganz ohne Stress."
+			},
+			"allInOne": {
+				"hero": {
+					"headline": "<i class='font-semibold' style='color:#6E00B7;font-family:emoji;'>All-in-One</i>  System, um dein Business zu stärken",
+					"subheadline": "Die erste Wahl für Salons, Spas und Wellness-Profis – vertraut und top-bewertet in der Branche."
+				},
+				"points": {
+					"point1": {
+						"title": "Mühelose Terminplanung ohne Grenzen",
+						"description": "Verwalte mühelos unbegrenzt viele Termine, Kunden und Standorte mit einem intelligenten und intuitiven Kalender."
+					},
+					"point2": {
+						"title": "Tiefergehende Kundeneinblicke jederzeit griffbereit",
+						"description": "Detaillierte Kundenprofile anzeigen, einschließlich Besuchstrends, Servicepräferenzen, Zahlungsoptionen, bevorzugter Kanäle und Gesamtwert über die Zeit."
+					}
+				}
+			},
+			"leadPlatform": {
+				"hero": {
+					"headline": "<i class='font-semibold' style='color:#6E00B7;font-family:emoji;'>Die führende Plattform,</i> um Ihr Beauty-Business zu wachsen",
+					"subheadline": "Präsentieren Sie Ihre Dienstleistungen und knüpfen Sie neue Kundenkontakte über den vertrauenswürdigsten Marktplatz für Beauty und Wellness."
+				},
+				"points": {
+					"point1": {
+						"title": "Online gefunden werden",
+						"description": "Listen Sie Ihr Unternehmen auf Styling Corner, um Ihre Sichtbarkeit zu erhöhen und mehr Buchungen zu erhalten."
+					},
+					"point2": {
+						"title": "Täglich Tausende erreichen",
+						"description": "Mit Personen in Kontakt treten, die aktiv nach ihrem nächsten Salon-, Spa- oder Wellness-Termin suchen."
+					},
+					"point3": {
+						"title": "Lassen Sie Kunden jederzeit buchen",
+						"description": "Entlasten Sie Ihren Zeitplan, während Ihre Kunden rund um die Uhr selbst Termine buchen – 24/7."
+					}
+				}
+			},
+			"reviews": {
+				"review1": {
+					"headline": "Schnell & stressfrei buchen!",
+					"text": "Ich liebe es, wie einfach und schnell ich über Styling Corner meinen Coiffeur-Termin finde. Kein Anrufen, kein Warten – einfach online buchen und fertig! Die Erinnerungsfunktion ist auch super praktisch."
+				},
+				"review2": {
+					"headline": "Mein Beauty-Kompass für neue Studios",
+					"text": "Endlich eine Plattform, auf der ich verschiedene Beauty-Studios vergleichen und direkt buchen kann! Ich habe schon so viele tolle neue Anbieter entdeckt – Styling Corner ist mein persönlicher Beauty-Guide."
+				},
+				"review3": {
+					"headline": "Alles in einer App – ich bin begeistert",
+					"text": "Ich buche meine Maniküre, Massage und Gesichtsbehandlung inzwischen nur noch über Styling Corner. Alles geht schnell, übersichtlich und ich weiß, dass die Studios top bewertet sind."
+				},
+				"review4": {
+					"headline": "Nie wieder Termine vergessen",
+					"text": "Früher habe ich meine Termine ständig vergessen – jetzt bekomme ich eine Erinnerung direkt aufs Handy. Super organisiert, stylisches Design, und ich finde immer spontan noch einen freien Termin."
+				},
+				"review5": {
+					"headline": "Auch unterwegs den perfekten Salon finden",
+					"text": "Ich bin viel unterwegs – dank Styling Corner finde ich auch in anderen Städten sofort gute Salons. Das spart mir mega viel Zeit und Stress. Absolute Empfehlung!"
+				}
+			},
+			"trustedPlatform": {
+				"hero": {
+					"headline": "<i class='font-semibold' style='color:#6E00B7;font-family:emoji;'>Die  vertrauenswürdige Plattform</i> für Beauty-Profis",
+					"description": "Die Spitzenposition in der Branche zu erreichen, erfordert mehr als nur grossartige Software – es erfordert ein Engagement für Exzellenz. Unsere leistungsstarken Buchungstools und die nahtlose Benutzererfahrung haben uns zur bevorzugten Wahl für Salons und Spas weltweit gemacht. Entdecken Sie einige unserer großartigen Partner und sehen Sie, warum sie uns vertrauen, ihr Geschäft zu unterstützen."
+				}
+			},
+			"provenResults": {
+				"hero": {
+					"headline": "Intelligenteres Business. <i class='font-semibold' style='color:#6E00B7;font-family:emoji;'>Bewährte Ergebnisse</i>",
+					"subheadline": "Styling Corner ermöglicht es Ihnen, schneller zu wachsen, besser zu bedienen und mehr zu verdienen. Das berichten unsere Partner:"
+				},
+				"sliders": {
+					"slider1": {
+						"title": "Zunahme der Neukunden",
+						"description": "Erreichen Sie mehr Kunden und verwandeln Sie Erstbesucher in treue Stammkunden über die größte Beauty- und Wellness-Plattform."
+					},
+					"slider2": {
+						"title": "Weniger Terminausfälle",
+						"description": "Sichern Sie Buchungen mit Vorauszahlungen oder Anzahlungen, um Last-Minute-Stornierungen zu reduzieren."
+					},
+					"slider3": {
+						"title": "Umsatzsteigerung",
+						"description": "Einfaches Upselling durch das Angebot von Zusatzleistungen direkt während des Online-Buchungsprozesses."
+					},
+					"slider4": {
+						"title": "Mehr Trinkgeld",
+						"description": "Höhere Trinkgelder durch das integrierte Fresha Zahlungssystem und hohe Kundenzufriedenheit erhalten."
+					}
+				}
+			},
+			"support": {
+				"hero": {
+					"headline": "Engagiert für Ihren <i class='font-semibold' style='color:#6E00B7;font-family:emoji;'> Erfolg</i>",
+					"subheadline": "Jedes Unternehmen ist einzigartig – ebenso wie unsere Unterstützung. Wir sind hier, um Ihnen auf jedem Schritt Ihres Weges zum Erfolg zu helfen."
+				},
+				"sections": {
+					"section1": {
+						"title": "Persönlicher Support-Manager",
+						"description": "Arbeiten Sie eng mit einem persönlichen Success-Manager zusammen, um Ihr volles Potenzial auf der Plattform zu entfalten."
+					},
+					"section2": {
+						"title": "Markenunterstützung",
+						"description": "Ihr Account-Manager hilft Ihnen, Ihre Marke im bestmöglichen Licht zu präsentieren."
+					},
+					"section3": {
+						"title": "24/7 Prioritäts-Support",
+						"description": "Brauchen Sie Hilfe? Unser Support-Team steht Ihnen rund um die Uhr zur Verfügung – Tag und Nacht."
+					},
+					"section4": {
+						"title": "Einfache Datenmigration",
+						"description": "Plattformwechsel? Wir übernehmen die Übertragung Ihrer Daten schnell und sorgfältig."
+					},
+					"section5": {
+						"title": "Individuelle Lösungen",
+						"description": "Sie haben eine spezielle Anfrage oder Herausforderung? Lassen Sie uns das gemeinsam lösen."
+					},
+					"section6": {
+						"title": "Expertenberatung",
+						"description": "Erhalten Sie professionelle Beratung von unseren sachkundigen Produktspezialisten."
+					}
+				}
+			},
+			"supportSection": {
+				"mainHeading": "Immer für Sie da – <i class='font-semibold' style='color:#6E00B7;font-family:emoji;'>jederzeit und überall</i>",
+				"subtext": "Unser preisgekröntes Support-Team ist rund um die Uhr für Sie da, damit Ihr Unternehmen reibungslos läuft.",
+				"section1": {
+					"title": "Hilfe-Center",
+					"description": "Durchstöbern Sie unsere Wissensdatenbank für Expertentipps, Anleitungen und hilfreiche Einblicke.",
+					"button": "Zum Hilfe-Center"
+				},
+				"section2": {
+					"title": "Support erhalten",
+					"description": "Kontaktieren Sie uns per Telefon oder E-Mail — unser Team steht Ihnen jederzeit zur Verfügung.",
+					"button": "Kontaktieren Sie uns"
+				}
+			},
+			"faq_section": {
+				"main_heading": "Häufig gestellte <i class='font-semibold' style='color:#6E00B7;font-family:emoji;'>Fragen</i>",
+				"q1": {
+					"question": "Was ist die Styling Corner Plattform?",
+					"answer": "Unsere Plattform bietet dir Zugang zu echten Erfahrungsberichten, die dir helfen, die Qualität und den Service der verschiedenen Salons besser einzuschätzen. Genieße Sicherheit, dass dein Termin zu einem positiven Erlebnis wird!"
+				},
+				"q2": {
+					"question": "Wie funktioniert die Buchung auf der Plattform?",
+					"answer": "Die Buchung erfolgt über unser benutzerfreundliches Interface. Sie können Termine auswählen, Services buchen und Zahlungen sicher abwickeln. Unser System führt Sie durch jeden Schritt des Buchungsprozesses."
+				},
+				"q3": {
+					"question": "Kann ich meinen Termin ändern oder stornieren?",
+					"answer": "Ja, Sie können Ihre Termine bis zu 24 Stunden vor dem geplanten Termin kostenlos ändern oder stornieren. Über Ihr Kundenkonto haben Sie jederzeit Zugriff auf Ihre Buchungen und können diese verwalten."
+				},
+				"q4": {
+					"question": "Gibt Es Exklusive Angebote Für App-Nutzer?",
+					"answer": "Absolut! App-Nutzer erhalten Zugang zu exklusiven Angeboten, frühen Buchungsmöglichkeiten und speziellen Rabatten. Laden Sie unsere App herunter, um von diesen Vorteilen zu profitieren."
+				}
+			},
+			"everyonePlatform": {
+				"heading": "Eine Plattform für <i class='font-semibold' style='color:#6E00B7;font-family:emoji;'>alle</i>"
+			},
+			"cta_section": {
+				"heading": "Bereit zu <i class='font-semibold' style='color:#6E00B7;font-family:emoji;'>wachsen?</i>",
+				"subheading": "Schliessen Sie sich dem Styling Corner Netzwerk an und bringen Sie Ihr Unternehmen auf die nächste Stufe.",
+				"button": "Jetzt starten"
+			},
+			"app_section": {
+				"heading": "Hol dir die <i class='font-semibold' style='color:#6E00B7;font-family:emoji;'>Styling Corner App</i>",
+				"subheading": "Entdecke und buche Beauty- und Wellness-Erlebnisse in deiner Nähe – jederzeit und überall.",
+				"customer_app_title": "Buchungs-App für Kunden",
+				"customer_app_description": "Buche Beauty- und Wellness-Erlebnisse in deiner Nähe",
+				"business_app_title": "Business-App für Unternehmen",
+				"business_app_description": "Einfache, flexible und leistungsstarke Software zur Verwaltung deines Unternehmens – auch unterwegs",
+				"app_store": "Erhältlich im App Store",
+				"play_store": "Erhältlich im Play Store"
 			}
 		}
 	}

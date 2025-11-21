@@ -33,10 +33,7 @@ import {
 	ExclamationMarkIcon,
 	InputCalendarIcon,
 	OnlineIcon,
-	OutlineGlobeIcon,
 	OutlineLocationIcon,
-	OutlineMailIcon,
-	OutlinePhoneIcon,
 	ProfilePhotoIcon
 } from 'assets/icons'
 import { ReactComponent as CouponIcon } from 'assets/svgs/coupon.svg'
@@ -1131,7 +1128,7 @@ export const CreateAppointment = () => {
 											{t('companyDetails.contactDetails')}
 										</h4>
 										<div className="flex flex-col gap-y-4">
-											<div className="flex gap-x-2 max-lg:items-center">
+											{/* <div className="flex gap-x-2 max-lg:items-center">
 												<img src={OutlinePhoneIcon} className="max-lg:h-6 max-lg:w-6" />
 												<p className="text-primary max-lg:text-sm">{company?.phone}</p>
 											</div>
@@ -1142,7 +1139,7 @@ export const CreateAppointment = () => {
 											<div className="flex gap-x-2 max-lg:items-center">
 												<img src={OutlineGlobeIcon} className="max-lg:h-6 max-lg:w-6" />
 												<p className="text-primary max-lg:text-sm">{company?.website}</p>
-											</div>
+											</div> */}
 											<div className="flex gap-x-2 max-lg:items-center">
 												<MapPinIcon className="h-4 ml-1.5 w-4 text-[#5964D3]" />
 												<p className="text-primary max-lg:text-sm">{`${company?.address} ${company?.address_no}, ${company?.zip} ${company?.city}`}</p>

@@ -1,4 +1,6 @@
 import { ArrowRight } from "lucide-react";
+import { useTranslation } from "react-i18next";
+import { getTKey } from "utils/language";
 
 interface CardProps {
   image: string
@@ -44,6 +46,7 @@ const AutoScrollRow: React.FC<AutoScrollRowProps> = ({
   direction = "left",
   speed = 30,
 }) => {
+
   return (
     <div className="relative overflow-hidden md:h-full h-[131px]">
       <div
@@ -105,14 +108,19 @@ const PlatformGallerySection: React.FC = () => {
     { image: "/images/gallery-3.jpg", label: "Spa & Sauna" },
     { image: "/images/gallery-4.jpg", label: "Massage" },
   ];
-
+  const { i18n, t } = useTranslation()
+  const tKey = getTKey('business.everyonePlatform')
   return (
     <div className="md:py-20 py-20 md:mb-10 md:px-8">
       <div className=" mx-auto">
         <div className="text-left mb-12">
-          <h2 className="text-[30px] md:text-5xl lg:text-6xl font-[700] text-gray-900 md:leading-[90px] text-center md:text-left">
-            A Platform For{" "}
-            <span className="text-purple-600 font-serif italic">Everyone</span>
+          <h2 className="text-[30px] md:text-5xl lg:text-6xl font-[700] text-gray-900 md:leading-[90px] text-center md:text-left"
+            dangerouslySetInnerHTML={{
+              __html: `${t(tKey('heading'))}`
+            }}
+
+          >
+
           </h2>
         </div>
         <div className="rounded-2xl overflow-hidden">

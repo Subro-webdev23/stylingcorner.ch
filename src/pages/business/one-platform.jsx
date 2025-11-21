@@ -4,72 +4,72 @@ import { Link, useNavigate } from "react-router-dom";
 import { getTKey } from 'utils/language';
 
 function OnePlatform() {
+  const { i18n, t } = useTranslation()
+  const tKey = getTKey('business.onePlatform')
+  const tKey2 = getTKey('business.businessName')
+  const navigate = useNavigate();
   const Images = [
     {
       src: "/images/p1.jpg",
-      name: "Salon",
+      name: t(tKey2('name')),
       href: "/search-results",
     },
     {
       src: "/images/p2.jpg",
-      name: "Medizinisches Spa",
+      name: t(tKey2('name1')),
       href: "/search-results",
     },
     {
       src: "/images/p3.jpg",
-      name: "Spa & Sauna",
+      name: t(tKey2('name2')),
       href: "/search-results",
     },
     {
       src: "/images/p4.jpg",
-      name: "Massage",
+      name: t(tKey2('name3')),
       href: "/search-results",
     },
     {
       src: "/images/p5.jpg",
-      name: "Fitness and relaxation",
+      name: t(tKey2('name4')),
       href: "/search-results",
     },
     {
       src: "/images/p6.jpg",
-      name: "Physiotherapy",
+      name: t(tKey2('name5')),
       href: "/search-results",
     },
     {
       src: "/images/p7.jpg",
-      name: "healthcare facility",
+      name: t(tKey2('name6')),
       href: "/search-results",
     },
     {
       src: "/images/p8.jpg",
-      name: "Tattoos and piercings",
+      name: t(tKey2('name7')),
       href: "/search-results",
     },
     {
       src: "/images/p9.jpg",
-      name: "tanning salon",
+      name: t(tKey2('name8')),
       href: "/search-results",
     },
     {
       src: "/images/p10.jpg",
-      name: "Pet care",
+      name: t(tKey2('name9')),
       href: "/search-results",
     },
     {
       src: "/images/p11.jpg",
-      name: "Barber",
+      name: t(tKey2('name10')),
       href: "/search-results",
     },
     {
       src: "/images/p12.jpg",
-      name: "Nails",
+      name: t(tKey2('name11')),
       href: "/search-results",
     },
   ];
-
-  const { i18n, t } = useTranslation()
-  const tKey = getTKey('business.onePlatform')
-  const navigate = useNavigate();
   return (
     <section>
       <div className="py-[98px]">

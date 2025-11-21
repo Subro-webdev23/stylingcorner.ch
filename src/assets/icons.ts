@@ -172,6 +172,8 @@ import homeCarousel3 from 'assets/jpgs/home-carousel-3.jpg'
 import homeCarousel4 from 'assets/jpgs/home-carousel-4.jpg'
 import homeCarousel5 from 'assets/jpgs/home-carousel-5.jpg'
 
+import capterra from 'assets/webp/capterra.webp'
+
 export const AdvertisingCompany = advertisingCompany
 export const AdvertisingLogo = advertisingLogo
 export const AdvertisingTwo = advertisingTwo
@@ -190,6 +192,7 @@ export const CouponImage = couponImage
 export const CouponBannerImage = couponBanner
 export const ConvenienceAtYourFingertips = convenienceAtFingertips
 export const CustomerSupport = customerSupport
+export const capterraLogo = capterra
 export const FlexiblePaymentMethod = flexiblePaymentMethod
 export const GiftImage = giftImage
 export const GiftSecondImage = giftSecondImage

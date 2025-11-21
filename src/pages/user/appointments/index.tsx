@@ -350,7 +350,7 @@ export const UserAppointments = () => {
 								</td>
 							)}
 							{isUpcomingAppointment(appointment.from, appointment.status) &&
-							isWithinUpdateTime(appointment.from, appointment.status) ? (
+								isWithinUpdateTime(appointment.from, appointment.status) ? (
 								<td className="tw-table-td pl-0 border-r border-[#26B6A64D] rounded-r-lg">
 									<div className="px-4 py-[11px]">
 										<div
@@ -770,28 +770,28 @@ export const UserAppointments = () => {
 							headers={
 								searchParams.get('appointment') === AppointmentTabs.PAST
 									? [
-											t(tKey('company')),
-											'',
-											t(tKey('appointmentNumber')),
-											t(tKey('service')),
-											t(tKey('date')),
-											t(tKey('time')),
-											t(tKey('price')),
-											t(tKey('status')),
-											''
-										]
+										t(tKey('company')),
+										'',
+										t(tKey('appointmentNumber')),
+										t(tKey('service')),
+										t(tKey('date')),
+										t(tKey('time')),
+										t(tKey('price')),
+										t(tKey('status')),
+										''
+									]
 									: [
-											t(tKey('company')),
-											'',
-											t(tKey('service')),
-											t(tKey('date')),
-											t(tKey('time')),
-											t(tKey('price')),
-											t(tKey('status')),
-											'',
-											'',
-											''
-										]
+										t(tKey('company')),
+										'',
+										t(tKey('service')),
+										t(tKey('date')),
+										t(tKey('time')),
+										t(tKey('price')),
+										t(tKey('status')),
+										'',
+										'',
+										''
+									]
 							}
 							items={
 								searchParams.get('appointment') === AppointmentTabs.UPCOMING

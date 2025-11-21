@@ -9,6 +9,7 @@ import './home.css';
 import LeadPlat from "./lead-plat";
 import Navbar from "./navbar";
 import OnePlatform from "./one-platform";
+import PartnerCompanies from "./PartnerCompanies";
 import PlatformGallerySection from "./PlatForm_Gallery_Section";
 import StatsSlider from "./stats-slide";
 import SuccessServicesSection from "./Success_Service";
@@ -21,6 +22,7 @@ function Business() {
     <div className="bg-white h-full  text-black home">
       <Navbar />
       <Hero />
+      <PartnerCompanies />
       <OnePlatform />
       <Brouchst />
       <AllInOne />

@@ -1,20 +1,24 @@
 import { ArrowRight } from "lucide-react";
+import { useTranslation } from "react-i18next";
+import { getTKey } from "utils/language";
 
 const SupportSection = () => {
+  const { i18n, t } = useTranslation()
+  const tKey = getTKey('business.supportSection')
   return (
     <div className="mt-10 md:mt-0 py-20 md:px-8 px-3 font-sans">
       <div className="max-w-6xl mx-auto">
         {/* Header */}
         <div className="text-center mb-16 md:text-[58px] text-[34px]">
-          <h2 className=" font-bold text-gray-900 md:leading-[67px] leading-[40px]">
-            Always Here For You -
+          <h2 className=" font-bold text-gray-900 md:leading-[67px] leading-[40px]"
+            dangerouslySetInnerHTML={{
+              __html: `${t(tKey('mainHeading'))}`
+            }}
+          >
           </h2>
-          <h3 className=" font-bold text-[#6E00B7] italic mb-6 font-serif md:leading-[67px] leading-[40px]">
-            Anytime, Anywhere
-          </h3>
+
           <p className="text-gray-600 text-[16px] max-w-2xl mx-auto">
-            Our award-winning support team is available 24/7 to keep your
-            business running smoothly.
+            {t(tKey('subtext'))}
           </p>
         </div>
 
@@ -36,11 +40,10 @@ const SupportSection = () => {
             <div className="relative z-[10] p-10 h-full flex flex-col justify-between min-h-[280px]">
               <div>
                 <h3 className="text-2xl z-[20] font-bold mb-4 text-white transition-colors duration-500">
-                  Help Center
+                  {t(tKey('section1.title'))}
                 </h3>
                 <p className="text-white/90 relative z-[12] transition-colors duration-500 leading-relaxed mb-8">
-                  Browse our knowledge base for expert tips, how-to guides, and
-                  useful insights.
+                  {t(tKey('section1.description'))}
                 </p>
               </div>
 
@@ -82,7 +85,7 @@ const SupportSection = () => {
 
               <div className="flex z-[12] items-center">
                 <span className=" text-white font-medium transition-colors duration-500">
-                  Go to Help Center
+                  {t(tKey('section1.button'))}
                 </span>
                 <ArrowRight
                   className="ml-2 text-white transition-colors duration-500"
@@ -99,17 +102,16 @@ const SupportSection = () => {
             <div className="relative z-10 p-10 h-full flex flex-col justify-between min-h-[280px]">
               <div>
                 <h3 className="text-2xl font-bold mb-4 text-gray-900 duration-500">
-                  Get Support
+                  {t(tKey('section1.title'))}
                 </h3>
                 <p className="text-gray-600  duration-500 leading-relaxed mb-8">
-                  Reach out to us by phone or email — our team is ready to help
-                  whenever you need it.
+                  {t(tKey('section1.description'))}
                 </p>
               </div>
 
               <div className="flex items-center">
                 <span className=" font-medium text-black duration-500">
-                  Contact Us
+                  {t(tKey('section1.button'))}
                 </span>
                 <ArrowRight
                   className="ml-2  transition-colors duration-500"
