@@ -1,0 +1,1094 @@
+{
+	"translation": {
+		"appName": "Styling Corner - Client",
+		"home": {
+			"headings": {
+				"easyBooking": "Book your \n <i style='color:#6E00B7;font-family:emoji; letter-spacing:-4px'>appointments </i> online now",
+				"easyBookingMobile": "Book Your Perfect<br /> Salon Now",
+				"easyBookingSubtitle": "Your path to beauty, cosmetics, hairdressing, massages and<br /> wellness –  simple, fast and flexible",
+				"easyBookingMobileSubtitle": "Your path to beauty, cosmetics, hairdressing, massages and wellness – simple, fast and flexible",
+				"latestArticles": "Our Latest Articles",
+				"bookAppointment": "Three steps to your desired appointment <i class='font-bold' style='color:#6E00B7;font-family:emoji;'>date </i>",
+				"popularProviders": "Most Popular <i class='font-bold' style='color:#6E00B7;font-family:emoji;'>Providers</i>",
+				"nearbyProviders": "Providers <i class='font-bold' style='color:#6E00B7;font-family:emoji;'>Near You</i>",
+				"newArrival": "New At <i style='color:#6E00B7;font-family:emoji'>Styling Corner</i>",
+				"bookingExperience": "Upgrade Your Booking Experience!",
+				"chooseAppointo": "Why Choose",
+				"customerSaying": "What Our Customers Are Saying",
+				"downloadAndDiscover": "<i style='color:#6E00B7;font-family:emoji;'>Download the Styling Corner app</i>",
+				"growBusiness": "<i style='color:#6E00B7; font-family:emoji;'>Styling Corner</br> PRO</i> for your salon",
+				"backup": "General <i style='color:#6E00B7;font-family:emoji;'>FAQs</i>",
+				"getLatestUpdates": "<i class='font-bold' style='color:#6E00B7;font-family:emoji;'>Don't miss</i> any more beauty trends!",
+				"testimonial": "Customer reviews",
+				"articles": "Our Latest Articles"
+			},
+			"placeholders": {
+				"enterEmail": "Enter your email"
+			},
+			"labels": {
+				"anytime": "Anytime, Anywhere",
+				"subscribedToNewsletter": "Subscribed to newsletter",
+				"errorSubscribing": "Something went wrong. Please try again",
+				"advertising": "Advertising",
+				"save": "Save <span>20% OFF</span> this holiday season using our Mobile App.",
+				"new": "NEW",
+				"mustVisit": "Must Visit",
+				"meetBeauty": "Meet the beauty you love",
+				"industry": "Industry",
+				"service": "Service",
+				"country": "Country",
+				"appointmentsBookedToday": "Appointments booked today",
+				"partnerBusiness": "Partner Businesses",
+				"stylists": "Stylists and Salons",
+				"appointmentsBooked": "<b>200 +</b> Appointments booked today",
+				"mobileApp": "Book unforgettable beauty and wellness experiences with the Styling Corner app",
+				"location": "Where? (city, zip code, address)",
+				"shareDetails": "Sign up now for our <b>Styling Corner Newsletter</b> and receive exclusive updates straight to your inbox",
+				"companyName": "Company Name",
+				"uniqueArticles": "Book your next treatment quickly and easily with Styling Corner.",
+				"trusted": "Trusted by Thousands",
+				"bookingAndRegistration": "Get answers to all your booking and registration questions with our comprehensive FAQs.",
+				"discoverAppointo": "Search & Simple and uncomplicated - the largest Swiss booking platform for hairdressers, beauty, cosmetics, wellness and spas. Book your appointments quickly and effortlessly. Benefit from top offers, best deals and our loyalty program. Enjoy the convenience of booking your desired appointments at any time and from anywhere!book now",
+				"bestBusinesses": "Connect with the best businesses and enjoy seamless appointment booking.",
+				"topProviders": "Top providers, easy booking, exceptional service.",
+				"newArrival": "Top-rated professionals, effortless booking, and exceptional experiences — all in one place.",
+				"registerBusiness": "Your salon. Your success. Your software. Styling Corner PRO—the first Swiss solution that takes your business to the next level.",
+				"easeOfBooking": "With lots of unique blocks, you can easily book appointments without any hassle.",
+				"copyright": "Styling Corner, Inc. All rights reserved.",
+				"articles": "Book your next treatment quickly and easily with Styling Corner."
+			},
+			"buttons": {
+				"growBusiness": "Try it now",
+				"registerBusiness": "FOR COMPANIES",
+				"login": "LOG IN",
+				"search": "Search",
+				"register": "Register",
+				"bookNow": "Search & book now",
+				"learnMore": "Learn more",
+				"seeMoreArticles": "See More Articles",
+				"subscribe": "Subscribe"
+			},
+			"faqs": {
+				"headings": {
+					"rescheduleAppointment": "What is Styling Corner platform?",
+					"contactBusiness": "How does booking on the platform work?",
+					"bookAppointment": "Can I change or cancel my appointment?",
+					"securePayment": "Are there exclusive offers for app users?"
+				},
+				"labels": {
+					"ourPlatform": "The Styling Corner platform is an all-in-one solution for beauty and wellness services, allowing customers to conveniently book appointments with hairdressers, beauticians, spa providers, and more.",
+					"bookingAssist": "You simply search for a service provider, select the service you want and book your appointment directly via the app or website – in just a few clicks.",
+					"findBusiness": "Yes, you can change or cancel appointments directly in the app, as long as you do so within the cancellation period set by the provider.",
+					"securePayment": "Yes, users get access to special promotions, discounts and exclusive services only available through the Styling Corner app."
+				}
+			},
+			"appointmentSteps": {
+				"headings": {
+					"customFind": "Search",
+					"searchBusiness": "Find",
+					"bookAppointment": "Book"
+				},
+				"labels": {
+					"customFind": "Enter what you are looking for, whether it's a treatment, category, or salon, and get relevant results instantly.",
+					"searchBusiness": "Discover the best salons and offers in your area, tailored to your needs and preferences.",
+					"bookAppointment": "Book your desired dates easily online, anytime and from anywhere."
+				}
+			},
+			"chooseAppointo": {
+				"headings": {
+					"flexiblePayment": "Book easily & quickly",
+					"customerSupport": "TOP Deals & Offers",
+					"onlineBooking": "Customer reviews",
+					"secureAndReliable": "Styling Corner App"
+				},
+				"labels": {
+					"flexiblePayment": "Book your beauty appointments online anytime—quick, flexible, and easy!",
+					"customerSupport": "Take advantage of the best deals and discounts and collect Style Points with every booking!",
+					"onlineBooking": "Genuine reviews help you better assess quality and service—for a safe, positive experience!",
+					"secureAndReliable": "All information, photos, and bookings always at your fingertips—for easy and convenient beauty planning!"
+				}
+			}
+		},
+		"search": {
+			"titles": {
+				"filters": "Filters"
+			},
+			"labels": {
+				"sorting": "Sorting",
+				"closed": "Closed now",
+				"opened": "Opened now",
+				"industries": "Categories",
+				"companies": "Salons",
+				"services": "Treatments",
+				"filterBy": "Filter By",
+				"recommended": "Recommended",
+				"favorites": "Favorites",
+				"newest": "Newest",
+				"discounted": "Discounted",
+				"topRated": "Top Rated",
+				"resultsFound": "Results Found",
+				"locateOnMap": "Locate on map",
+				"allServices": "All services",
+				"upto": "UPTO",
+				"off": "OFF",
+				"price": "Price",
+				"clear": "Clear",
+				"apply": "Apply"
+			},
+			"toasts": {
+				"favouriteSuccess": "Company marked as favourite",
+				"favouriteRemove": "Company removed from favourite",
+				"favouriteError": "Please login to use this feature"
+			},
+			"placeholders": {
+				"name": "Treatment, Salon Name, Speciality...",
+				"location": "Where? (city, zip code, address)",
+				"currentLocation": "Current Location"
+			}
+		},
+		"tabs": {
+			"labels": {
+				"about": "About",
+				"services": "Services",
+				"makeBooking": "Make Booking",
+				"login": "Login",
+				"signup": "Sign Up"
+			}
+		},
+		"header": {
+			"login": "Login",
+			"support": "Get Support",
+			"practitioner": "I'm Healthcare Company / Professional",
+			"signout": "Sign out",
+			"helpAndSupport": "Help & Support",
+			"settings": "Settings",
+			"personalInfo": "Personal Information",
+			"hamburger": {
+				"helpAndSupport": "Help & Support",
+				"FAQs": "FAQ's",
+				"privacyPolicy": "Privacy Policy"
+			}
+		},
+		"footer": {
+			"customerHelpCenter": "Customer Help Center",
+			"newsCenter": "Newscenter",
+			"stylingCornerPoints": "Styling Corner Incentives",
+			"bestDeals": "Best Deals"
+		},
+		"links": {
+			"register": "Register",
+			"community": "these"
+		},
+		"navigations": {
+			"labels": {
+				"dashboard": "Dashboard",
+				"myAppointments": "My Appointments",
+				"relatedPersons": "Related Persons",
+				"documents": "Documents",
+				"chats": "Chats",
+				"coupons": "Coupons",
+				"home": "Home",
+				"login": "Login",
+				"register": "Register"
+			}
+		},
+		"articles": {
+			"headings": {
+				"articles": "Articles",
+				"trendingArticles": "Trending Articles",
+				"latestArticles": "Latest Articles"
+			},
+			"labels": {
+				"read": "Read the latest and greatest about Styling Corner",
+				"share": "Share",
+				"pleaseWait": "Please Wait..."
+			}
+		},
+		"userDashboard": {
+			"labels": {
+				"pleaseWait": "Please Wait...",
+				"recentAppointments": "Recent Appointments",
+				"bookingFor": "Booking For",
+				"categories": "Categories",
+				"viewAll": "View All",
+				"topRatedCompanies": "Top Rated Companies"
+			},
+			"appointmentCard": {
+				"services": "Services",
+				"description": "Description",
+				"qrCodeAppointment": "Bring this QR code at the time of appointment.",
+				"contactDetails": "Contact Details",
+				"details": "Details"
+			},
+			"companyCard": {
+				"appointment": "Appointment"
+			},
+			"pastAppointmentCard": {
+				"services": "Services",
+				"description": "Description",
+				"qrCodeAppointment": "Bring this QR code at the time of appointment.",
+				"contactDetails": "Contact Details",
+				"liveReview": "Live Review",
+				"details": "Details"
+			},
+			"upcomingAppointmentCard": {
+				"cancel": "Cancel",
+				"update": "Update"
+			},
+			"appointments": {
+				"totalAppointments": "Total Appointments",
+				"successFulAppointments": "Successful Appointments",
+				"cancelledAppointments": "Cancelled Appointments",
+				"at": "at"
+			}
+		},
+		"editUser": {
+			"headings": {
+				"personalInfo": "Personal Information",
+				"basicInfo": "Basic Information",
+				"locationInfo": "Location Information"
+			},
+			"labels": {
+				"male": "Male",
+				"female": "Female",
+				"firstName": "First Name",
+				"lastName": "Last Name",
+				"relation": "Relation",
+				"dob": "Date of Birth",
+				"insuranceNo": "Insurance No.",
+				"pID": "ID or Passport",
+				"location": "Location",
+				"streetNo": "Street No",
+				"country": "Country",
+				"city": "City",
+				"zipCode": "Zip Code",
+				"save": "Save"
+			},
+			"toast": {
+				"updateSuccess": "User updated Successfully",
+				"updateError": "Error occured while updating profile"
+			}
+		},
+		"coupons": {
+			"headings": {
+				"overview": "Overview",
+				"howToEarnPoints": "How to Earn Points?",
+				"createCoupon": "Create Coupon",
+				"couponsHistory": "Coupons History"
+			},
+			"tables": {
+				"couponId": "Coupon Id",
+				"code": "Code",
+				"discount": "Discount",
+				"createdDate": "Created Date",
+				"redeemedPoints": "Redeemed Points",
+				"status": "Status"
+			},
+			"labels": {
+				"points": "Points",
+				"used": "Used",
+				"available": "Available",
+				"noRecordsFound": "No Records Found",
+				"unlockedCoupons": "Unlocked Coupons",
+				"totalEarnedPoints": "Total Earned Points",
+				"almostThere": "You’re almost there",
+				"yourPoints": "Your points",
+				"bookAppointment": "Book Appointment",
+				"bookSpot": "<span>Book your spot</span> directly to your favourite salon.",
+				"collectPoints": "Collect Points",
+				"onsitePayment": "Onsite Payment",
+				"onlinePayment": "Online Payment",
+				"discountCoupons": "Get Discount Coupons",
+				"redeemPoints": "Redeem points to unlock",
+				"exchangePoints": "Exchange your points for a <span>discount coupon worth 10 CHF to 20 CHF.</span>"
+			},
+			"toasts": {
+				"couponCreationSuccess": "Coupon unlocked successfully",
+				"enoughPoints": "You do not have enough points to unlock this coupon",
+				"couponCreationError": "Error occured while unlocking coupon"
+			}
+		},
+		"documents": {
+			"tabs": {
+				"documents": "Documents",
+				"notes": "Notes"
+			},
+			"documentName": "Document Name",
+			"appointmentId": "Appointment Id",
+			"companyName": "Company Name",
+			"date": "Date",
+			"document": "Document",
+			"allDocuments": "All Documents",
+			"generalDocuments": "General Documents",
+			"appointmentDocuments": "Appointment Documents",
+			"myDocuments": "My Documents",
+			"allNotes": "All Notes",
+			"generalNotes": "General Notes",
+			"appointmentNotes": "Appointment Notes",
+			"addedBy": "Added by",
+			"upload": "Upload",
+			"filters": "Filters",
+			"notes": "Notes",
+			"by": "by",
+			"reset": "Reset",
+			"apply": "Apply",
+			"uploadModal": {
+				"browse": "Browse",
+				"dragAndDrop": "or drag and drop",
+				"sizeExceed": "exceeds the file size limit of 5000KB.",
+				"uploadDocuments": "Upload your documents",
+				"cancel": "Cancel",
+				"upload": "Upload",
+				"validFileToast": "Please upload a valid file type",
+				"fileUploadToast": "Please upload a file",
+				"uploadSuccess": "Document added successfully",
+				"uploadError": "Failed to add document"
+			}
+		},
+		"support": {
+			"title": "Help & Support",
+			"welcome": "Hi there,",
+			"message": "Welcome to our website.",
+			"support": "Ask us anything",
+			"maximum": "Maximum",
+			"allowed": "are allowed to be attached",
+			"email": "Email",
+			"subject": "Subject",
+			"content": "Enter your message...",
+			"send": "Send",
+			"toast": {
+				"requestSent": "Your request has been sent successfully!",
+				"requestError": "Error occured while sending request. Please try again"
+			}
+		},
+		"chats": {
+			"noMessagesYet": "No Messages Yet",
+			"noMessageInbox": "No messages in your inbox yet!",
+			"ago": "ago",
+			"notification": "You will be notified once you receive any message from any company.",
+			"placeholders": {
+				"keyword": "Search Keyword..."
+			},
+			"labels": {
+				"client": "Client",
+				"staff": "Staff",
+				"noInboxYet": "No messages in your inbox yet!",
+				"noMessagesYet": "No Messages Yet",
+				"startChat": "Start your chat",
+				"noInboxMessage": "No messages in your inbox yet!<br />Start chat with your client or peers"
+			}
+		},
+		"agb": {
+			"heading": {
+				"termsAndConditions": "Terms and Conditions",
+				"confirmationOfTreatment": "Confirmation of Treatment"
+			}
+		},
+		"appointment": {
+			"company": "Company",
+			"service": "Service",
+			"questions": "Questions",
+			"answers": "Answers",
+			"generateInvoice": "Generate Invoice",
+			"noAdditionalInformation": "No notifications",
+			"noQuestions": "No Questions",
+			"additionalInformation": "Further notifications",
+			"date": "Date",
+			"time": "Time",
+			"price": "Price(CHF)",
+			"bookingFor": "Booking For",
+			"paymentMethod": "Payment Method",
+			"online": "Online",
+			"onsite": "Onsite",
+			"extraPayment": "You'll have to pay extra if you cancel appointment now",
+			"cancelAppointment": "Cancel Appointment",
+			"updateAppointment": "Update Appointment",
+			"status": "Status",
+			"cancel": "Cancel",
+			"update": "Update",
+			"confirm": "Confirm",
+			"male": "Male",
+			"female": "Female",
+			"details": "Details",
+			"appointmentNumber": "Appointment No.",
+			"pastAppointments": "Past Appointments",
+			"treatmentBy": "Treatment by:",
+			"contactDetails:": "Contact Details",
+			"patientInformation": "Client Information",
+			"medicationDispensing": "Medication Dispensing",
+			"bookingFailed": "Appointment Booking Failed",
+			"failPayment": "Something went wrong while booking your appointment. Please try again",
+			"documents": "Documents",
+			"quantity": "Qty",
+			"duration": "Duration",
+			"comment": "Comment",
+			"noMedication": "No medication",
+			"noDocuments": "No documents",
+			"days": "days",
+			"insuranceNo": "Insurance No. :",
+			"birthday": "Birthday",
+			"gender": "Gender",
+			"notes": "Notes",
+			"noNotes": "No notes",
+			"companyPage": "Company Page",
+			"profile": "Profile",
+			"statuses": {
+				"completed": "Completed",
+				"confirm": "Comfirmed",
+				"pending": "Pending",
+				"cancelled": "Cancelled",
+				"checkin": "Checkin"
+			},
+			"tabs": {
+				"upcoming": "Upcoming Appointments",
+				"past": "Past Appointments"
+			},
+			"progressBar": {
+				"visitReason": "Visit Reason",
+				"userVerification": "User Verification",
+				"identityConfirm": "Identity Confirmation",
+				"questions": "Questions",
+				"appointmentSummary": "Appointment Summary",
+				"confirmationAndPayment": "Confirmation & Payment",
+				"confirmAppointment": "Confirm Appointment"
+			},
+			"buttons": {
+				"details": "Details",
+				"next": "Next",
+				"signIn": "Sign In",
+				"signup": "Sign Up",
+				"confirm": "Confirm",
+				"confirmAppointment": "Confirm Appointment",
+				"newCancel": "New / Cancel",
+				"newAppointmentCancel": "New Appointment / Cancel"
+			},
+			"create": {
+				"headings": {
+					"basicInfo": "Basic Information",
+					"createAppointment": "Create Appointment",
+					"company": "Company",
+					"bookingDetails": "Booking details",
+					"address": "Address",
+					"symptoms": "Symptoms",
+					"healthQuestions": "Questions",
+					"additionalInformation": "Additional Information",
+					"signIn": "Sign in with your account",
+					"welcomeBack": "Welcome Back!",
+					"login": "Log In",
+					"newToHealthCorner": "New to Styling Corner?",
+					"getStarted": "Create your account to get started.",
+					"signUp": "Sign Up",
+					"patientAddress": "Client Address",
+					"created": "Your appointment has been created!",
+					"details": "You can check your appointments to see the details.",
+					"appointmentNotAllowed": "Appointment not allowed",
+					"paymentMethods": "Payment Methods"
+				},
+				"labels": {
+					"yes": "Yes",
+					"no": "No",
+					"patient": "Who is the appointment for?",
+					"category": "Category",
+					"services": "Services",
+					"acceptAgb": "Accept Terms and Conditions",
+					"createAccount": "For 18 plus users, please create a separate account",
+					"employee": "Employee",
+					"myself": "For myself",
+					"others": "For someone else",
+					"male": "Male",
+					"female": "Female",
+					"firstName": "First Name",
+					"lastName": "Last Name",
+					"insuranceNo": "Insurance No. (only for health related companies)",
+					"dob": "Date of Birth",
+					"pID": "ID or Passport",
+					"street": "Street",
+					"streetNo": "Street No",
+					"country": "Country",
+					"city": "City",
+					"zipCode": "Zip Code",
+					"furtherInfo": "Any further information (Optional)",
+					"additionalMessage": "Additional Message",
+					"selectMethod": "Select your preferred payment method.",
+					"payOnVisit": "Pay at the salon.",
+					"settlePayment": "Pay when you visit the salon.",
+					"payOnline": "Pay online now.",
+					"secureBooking": "Pay now and earn 3x more points.",
+					"payOnlineAlert": "Pay online now and earn 3x more points.",
+					"haveCoupon": "Do you have a voucher?",
+					"enterCoupon": "Enter the voucher code.",
+					"totalAmount": "The total amount will be updated after applying the code.",
+					"pleaseWait": "Please Wait..."
+				},
+				"buttons": {
+					"cancel": "Cancel",
+					"apply": "Redeem",
+					"goBack": "Go Back",
+					"createAccount": "Create Account"
+				},
+				"errors": {
+					"category": "Category is missing",
+					"services": "Services is missing",
+					"employee": "Employee is missing",
+					"appointmentDate": "Appointment date is missing",
+					"timeSlot": "Please select a time slot",
+					"acceptAgb": "Please accept terms and conditions"
+				},
+				"toast": {
+					"cancelConfirm": "Are you sure you want to cancel this appointment?",
+					"couponApplied": "Coupon applied successfully",
+					"couponFailed": "Failed to apply coupon",
+					"updateSuccess": "Appointment updated successfully",
+					"updateError": "Error occured while updating appointment",
+					"appointmentError": "Error occured while creating appointment",
+					"appointmentCancel": "Appointment cancelled successfully"
+				}
+			}
+		},
+		"companyDetails": {
+			"services": "Services",
+			"pleaseWait": "Please Wait...",
+			"ourTeam": "More information",
+			"landmarks": "Important instructions",
+			"24Hours": "24 hours",
+			"off": "OFF",
+			"gallery": "Gallery",
+			"details": "Details",
+			"aboutMe": "About Me",
+			"aboutUs": "About <i class='font-semibold' style='color:#6E00B7;font-family:emoji;'>Us</i>",
+			"location": "Where we are",
+			"readMore": "read more",
+			"collapse": "collapse",
+			"book": "Book",
+			"photos": "Photos",
+			"contact": "Contact",
+			"general": "General",
+			"duration": "Duration",
+			"about": "About",
+			"serviceDetails": "Service Details",
+			"seeAllReviews": "See All Reviews",
+			"noServices": "No service found for this category",
+			"categories": "Categories",
+			"reviews": "Reviews",
+			"review": "Review",
+			"rating": "Rating",
+			"addReview": "Add Review",
+			"leaveReview": "Share your thoughts...",
+			"selectRating": "Please select a star rating",
+			"createReviewSuccess": "Review added successfully!",
+			"addReviewDescription": "How would you rate your overall experience with our service?",
+			"description": "Description",
+			"overview": "Overview",
+			"showMore": "Show More",
+			"employee": "Employee",
+			"contactDetails": "Contact Details",
+			"openingHours": "Opening Hours",
+			"shareThisPlace": "Share This Place",
+			"copyLink": "Copy Link",
+			"showAllWeek": "Show all week",
+			"showLess": "Show less",
+			"done": "Done",
+			"textCopied": "Company Url Copied Successfully!",
+			"thanksNote": "Thanks for booking your appointment. Bring this QR code at the time of appointment.",
+			"bringQRCode": "Bring this QR code at the time of appointment.",
+			"makeAppointment": "Make An <i class='font-bold' style='color:#6E00B7;font-family:emoji; letter-spacing:0px'>Appointment</i>",
+			"days": {
+				"monday": "Mon",
+				"tuesday": "Tue",
+				"wednesday": "Wed",
+				"thursday": "Thu",
+				"friday": "Fri",
+				"saturday": "Sat",
+				"sunday": "Sun"
+			},
+			"directions": "Directions",
+			"closed": "Closed",
+			"open": "24 Hours"
+		},
+		"relatedPersons": {
+			"labels": {
+				"pleaseWait": "Please Wait...",
+				"relatedPersons": "Related Persons",
+				"addNew": "Add New",
+				"relation": "Relationship:",
+				"dob": "Date of Birth"
+			},
+			"form": {
+				"titles": {
+					"basicInformation": "Personal details"
+				},
+				"headings": {
+					"addRelatedPerson": "Add Related Person",
+					"editRelatedPerson": "Edit Related Person",
+					"patientAddress": "Your address"
+				},
+				"labels": {
+					"male": "Male",
+					"female": "Female",
+					"firstName": "First Name",
+					"lastName": "Last Name",
+					"relation": "Relation",
+					"dob": "Date of Birth",
+					"insuranceNo": "Insurance No.",
+					"location": "Location",
+					"streetNo": "Street No",
+					"country": "Country",
+					"city": "City",
+					"zipCode": "Postcode"
+				},
+				"buttons": {
+					"save": "Save",
+					"add": "Add"
+				}
+			},
+			"toast": {
+				"relationDeleted": "Relation deleted successfully",
+				"errorRelationDeleted": "An error occured while deleting",
+				"relationCreated": "Relation created successfully",
+				"errorRelationCreated": "An error occurred while creating relation",
+				"relationUpdated": "Relation updated successfully",
+				"errorRelationUpdated": "'An error occurred while updating relation'"
+			},
+			"modal": {
+				"titles": {
+					"deletePatient": "Delete Client"
+				},
+				"labels": {
+					"deletePatientProfile": "Are you sure you want to delete this client's profile?"
+				},
+				"buttons": {
+					"cancel": "Cancel",
+					"delete": "Delete"
+				}
+			}
+		},
+		"encyclopedia": {
+			"titles": {
+				"specialitiesList": "Specialities List"
+			}
+		},
+		"coupon": {
+			"titles": {
+				"howItWorks": "How it Works",
+				"welcome": "Welcome to the Reward Program",
+				"bookTreatments": "Book Your Favorite Treatments",
+				"earnPoints": "Earn Points Automatically",
+				"redeemDiscounts": "Redeem for Exclusive Discounts",
+				"rewardDashboard": "Your Rewards Dashboard",
+				"styleMore": "Style More, Earn More!"
+			},
+			"labels": {
+				"sayHello": "Say hello to effortless bookings, exclusive rewards, and unbeatable discounts on your favorite salon treatments—all with Styling Corner.",
+				"rewardingVisit": "Make every salon visit rewarding with Styling Corner.",
+				"trackPoints": "Track your points and rewards with ease. Access your balance directly from your profile—our app makes it simple to manage your loyalty perks anytime, anywhere.",
+				"everyBooking": "Every booking gets you closer to amazing discounts. Here’s how quickly you can earn:",
+				"logIn": "Log in to your account, browse the best salons, and book your treatment using our website or app.",
+				"payOnline": "Whether you pay online or at the venue, points are automatically added to your account.",
+				"hitReward": "Hit reward milestones to unlock vouchers for €10 or €25 off your next salon appointment. Treat yourself while saving big!"
+			},
+			"buttons": {
+				"bookAppointment": "Book Appointment",
+				"getStarted": "Get Started"
+			}
+		},
+		"auth": {
+			"backToHome": "Back to home",
+			"headings": {
+				"cancelled": "Your appointment has been cancelled!",
+				"details": "You can check your appointments to see the details.",
+				"cancelledError": "Error occured while cancelling appointment",
+				"detailsError": "Please refresh the page to try again"
+			},
+			"login": {
+				"title": "Login",
+				"welcome": "Welcome back!",
+				"tooltip": "Enter your phone number without (0)",
+				"labels": {
+					"email": "Email / Mobile",
+					"password": "Password",
+					"rememberMe": "Remember me",
+					"forgotPassword": "Forgot Password?",
+					"signIn": "Sign In",
+					"Dont_have_an_account": "Don't have an account?",
+					"signUp": "Sign Up",
+					"pleaseWait": "Please Wait..."
+				}
+			},
+			"register": {
+				"title": {
+					"signUp": "Sign Up",
+					"createYourAccount": "Create your account to get started."
+				},
+				"labels": {
+					"firstName": "First Name",
+					"lastName": "Last Name",
+					"email": "Email",
+					"gender": "Gender",
+					"male": "Male",
+					"female": "Female",
+					"dob": "Date of Birth",
+					"password": "Password",
+					"confirmPassword": "Confirm Password",
+					"agree": "Accept the",
+					"terms": "Terms and Conditions (patient / private customer)",
+					"confirmationOfTreatment": "Confirmation of Treatment",
+					"and": "and",
+					"of": "of",
+					"privacyPolicy": "Privacy Policy",
+					"signUp": "Sign Up",
+					"pleaseWait": "Please Wait...",
+					"alreadyHaveAnAccount": "Already have an account?",
+					"signIn": "Sign In"
+				},
+				"placeholder": {
+					"labels": {
+						"enterYourPhone": "Enter your Phone"
+					}
+				}
+			},
+			"forgotPassword": {
+				"title": {
+					"forgotPassword": "Forgot Password",
+					"forgetEmailText": "Enter the email address associated with your account and we'll send you a link to reset your password.",
+					"forgetPhoneText": "Enter the phone number associated with your account and we'll send you an otp to reset your password."
+				},
+				"labels": {
+					"if": "If",
+					"verifyUsingPhone": "Verify using phone",
+					"verifyUsingEmail": "Verify using email",
+					"message": " matches an email we have on file, you will receive an email shortly with further instructions on how to reset your password.",
+					"resend": "Resend",
+					"tryDifferentEmail": "Try a different email",
+					"thanks": "Thanks!",
+					"email": "Email",
+					"pleaseWait": "Please Wait...",
+					"send": "Send",
+					"DontHaveAnAccount": "Don't have an account?",
+					"signUp": "Sign Up",
+					"emailReceived": "If you haven't received an email in 5 minutes, check your spam."
+				}
+			},
+			"resetPassword": {
+				"title": {
+					"resetPassword": "Reset Password",
+					"resetYourPassword": "Enter your new password."
+				},
+				"labels": {
+					"Password": "Password",
+					"ConfirmPassword": "Confirm Password",
+					"DontHaveAnAccountSignUp": "Don't have an account? Sign up",
+					"ChangePassword": "Change Password",
+					"pleaseWait": "Please Wait..."
+				}
+			},
+			"otp": {
+				"labels": {
+					"otpVerification": "OTP Verification",
+					"enterTheOTPWeJustSentToYourNumber": "Enter the OTP we just sent to your number",
+					"dontReceiveTheOTP": "Don't receive the OTP?",
+					"resendOTP": "Resend OTP",
+					"send": "Send",
+					"pleaseWait": "Please Wait..."
+				}
+			},
+			"tabs": {
+				"login": "Log In",
+				"register": "Register"
+			},
+			"errors": {
+				"firstname": "First Name is missing",
+				"lastname": "Last Name is missing",
+				"username": "Email/number is missing",
+				"validPassword": "Password must be at least 8 characters long and contain at least one capital letter and one special character or number",
+				"loginPassword": "Password is missing",
+				"registerPassword": "Password is missing",
+				"insuranceNumber": "Insurance number is missing",
+				"validInsuranceNumber": "Insurance number must start with 80756 and be 20 digits long",
+				"streetNumber": "Street number is missing",
+				"relation": "Relation is missing",
+				"street": "Street is missing",
+				"country": "Country is missing",
+				"address": "Address is missing",
+				"city": "City is missing",
+				"zip": "Zip code is missing",
+				"minPassword": "Password should be minimum of 8 characters",
+				"matchPassword": "Password must match",
+				"maxPhone": "Phone number should not be greater than 13 digits",
+				"gender": "Gender is missing",
+				"termsAgree": "Please agree to the terms and conditions",
+				"confirmPassword": "Confirm Password is missing",
+				"oldPassword": "Old Password is missing",
+				"newPassword": "New Password is missing",
+				"phonenumber": "Phone Number  is missing",
+				"pID": "ID or passport number is required",
+				"dob": "Date of Birth is missing",
+				"email": "Email/number is missing",
+				"userNotFound": "UserNotfound",
+				"validEmail": "Enter a valid email address",
+				"dobAge": "Age should be atleast 18"
+			},
+			"forgetPassword": {
+				"if": "If",
+				"message": " matches an email we have on file, you will receive an email shortly with further instructions on how to reset your password.",
+				"resend": "Resend",
+				"tryDifferentEmail": "Try a different email",
+				"thanks": "Thanks!"
+			},
+			"changePassword": {
+				"privacySettings": "Privacy Settings",
+				"title": "Change Password",
+				"enterPassword": "Enter your password",
+				"deactivateAccount": "Deactivate Account",
+				"labels": {
+					"oldPassword": "Old Password",
+					"newPassword": "New Password",
+					"password": "Password",
+					"reEnterPassword": "Re-enter New Password",
+					"save": "Save"
+				}
+			},
+			"highlights": {
+				"smsReminder": "Deine Anlaufstelle für Coiffeur",
+				"dashboard": "Kosmetik, Nail",
+				"bookingAppointments": "Massage uvm.",
+				"healthlexion": "Entdecke Salons in Deiner Umgebung und buche Deinen Termin ganz unkompliziert online!"
+			},
+			"toast": {
+				"verificationSent": "Verification sent successfully",
+				"passwordReset": "Password reset successfully",
+				"validPin": "Please enter a valid pin",
+				"emailSent": "Email sent",
+				"cancelAppointment": "Error occured while cancelling appointment. Please try again",
+				"verificationSuccess": "Verification successfull",
+				"loginSuccess": "Login successful",
+				"registrationSuccess": "Registered successfully",
+				"passwordSuccess": "Password updated successfully",
+				"invalidCredentials": "Username or password is incorrect",
+				"invalidPassword": "Invalid Password",
+				"registrationError": "Error occured while registering",
+				"validationError": "Error occured while validating",
+				"error": "Something went wrong. Please try again"
+			}
+		},
+		"business": {
+			"hero": {
+				"title": "Smart Solutions for Modern",
+				"title2": "Salons & Spas",
+				"subTitle": "Simple, flexible and powerful booking software for your business.",
+				"ratingText": "Rated 5 Stars ★★★★★ Trusted and loved by users on Capterra",
+				"button1": "Get Started Now",
+				"button2": "Watch the Tutorial",
+				"companiesCount": "Partner Companies",
+				"styleCount": "Stylish and professionals",
+				"countryCount": "Countries"
+			},
+			"onePlatform": {
+				"title1": "One Platform",
+				"title2": "Total Control",
+				"subtitle": "Unlock your business's full potential with Styling Corner. From boosting sales and managing appointments to keeping clients coming back—our powerful tools help you grow with ease, so you can focus on delivering exceptional service.",
+				"button": "Get Started Now"
+			},
+			"businessName": {
+				"name": "Salon",
+				"name1": "Medizinisches Spa",
+				"name2": "Spa & Sauna",
+				"name3": "Massage",
+				"name4": "Fitness and relaxation",
+				"name5": "Physiotherapy",
+				"name6": "healthcare facility",
+				"name7": "Tattoos and piercings",
+				"name8": "tanning salon",
+				"name9": "Pet care",
+				"name10": "Barber",
+				"name11": "Nails"
+			},
+			"management": {
+				"title": "Everything You Need for <i class='font-semibold' style='color:#6E00B7;font-family:emoji;'>Successful</i> Business Management",
+				"description": "Styling Corner makes the user experience easier, smoother, and more efficient for your team and your customers—thanks to modern features."
+			},
+			"info": {
+				"title": "Plan",
+				"description": "Manage appointments, staff, and locations effortlessly – all in one smart calendar."
+			},
+			"info1": {
+				"title": "Control",
+				"description": "Stay on top of bookings, finances, and customer data – with clear insights for smart decisions."
+			},
+			"info2": {
+				"title": "Grow",
+				"description": "Automate processes, attract new clients, and scale your business efficiently – stress-free."
+			},
+			"allInOne": {
+				"hero": {
+					"headline": "<i class='font-semibold' style='color:#6E00B7;font-family:emoji;'>All-in-One</i>  System To Power Your Business",
+					"subheadline": "The go-to choice for salons, spas, and wellness professionals—trusted and top-rated by the industry"
+				},
+				"points": {
+					"point1": {
+						"title": "Effortless scheduling with no limits",
+						"description": "Easily manage endless appointments, clients, and locations using a smart and intuitive calendar."
+					},
+					"point2": {
+						"title": "Deeper customer insights at your fingertips",
+						"description": "View detailed client profiles including visit trends, service preferences, payment choices, favorite channels, and total value over time."
+					}
+				}
+			},
+			"leadPlatform": {
+				"hero": {
+					"headline": "<i class='font-semibold' style='color:#6E00B7;font-family:emoji;'>The Leading Platform</i> To Grow Your Beauty Business",
+					"subheadline": "Showcase your services and connect with new clients through the most trusted beauty and wellness marketplace."
+				},
+				"points": {
+					"point1": {
+						"title": "Get Discovered Online",
+						"description": "List your business on Styling Corner to boost your visibility and attract more bookings."
+					},
+					"point2": {
+						"title": "Reach Thousands Daily",
+						"description": "Connect with people actively searching for their next salon, spa, or wellness appointment."
+					},
+					"point3": {
+						"title": "Let Clients Book Anytime",
+						"description": "Free up your schedule while your clients book appointments on their own — 24/7."
+					}
+				}
+			},
+			"reviews": {
+				"review1": {
+					"headline": "Book quickly and stress-free!",
+					"text": "I love how easy and quick it is to find and book my hairdresser via Styling Corner. No calling, no waiting – simply book online and you're done! The reminder function is also super practical."
+				},
+				"review2": {
+					"headline": "My beauty compass for new studios",
+					"text": "Finally a platform where I can compare different beauty studios and book directly! I've discovered so many great new providers – Styling Corner is my personal beauty guide."
+				},
+				"review3": {
+					"headline": "Everything in one app – I'm thrilled",
+					"text": "I now only book my manicures, massages, and facial treatments via Styling Corner. Everything is fast, clear, and I know that the studios are top-rated."
+				},
+				"review4": {
+					"headline": "Never forget appointments again",
+					"text": "I used to constantly forget my appointments – now I get a reminder directly on my phone. Super organized, stylish design, and I can still spontaneously find a free slot."
+				},
+				"review5": {
+					"headline": "Find the perfect salon even when you're traveling",
+					"text": "I travel a lot – thanks to Styling Corner, I can immediately find good salons in other cities too. This saves me a ton of time and stress. Absolute recommendation!"
+				}
+			},
+			"trustedPlatform": {
+				"hero": {
+					"headline": "The <i class='font-semibold' style='color:#6E00B7;font-family:emoji;'>Trusted Platform</i> For Beauty Professionals",
+					"description": "Earning the top spot in the industry takes more than just great software—it takes a commitment to excellence. Our powerful booking tools and seamless user experience have made us the preferred choice for salons and spas worldwide. Explore some of our amazing partners and see why they trust us to power their business."
+				}
+			},
+			"provenResults": {
+				"hero": {
+					"headline": "Smarter Business. <i class='font-semibold' style='color:#6E00B7;font-family:emoji;'>Proven Results</i> ",
+					"subheadline": "Styling Corner empowers you to grow faster, serve better, and earn more. Here's what our partners are experiencing:"
+				},
+				"sliders": {
+					"slider1": {
+						"title": "Increase in New Clients",
+						"description": "Reach more customers and turn first-time visitors into loyal clients through the largest beauty and wellness platform."
+					},
+					"slider2": {
+						"title": "Fewer No-Shows",
+						"description": "Secure bookings with prepayments or deposits to reduce last-minute cancellations."
+					},
+					"slider3": {
+						"title": "Revenue Growth",
+						"description": "Easy upselling by offering add-on services directly during the online booking process."
+					},
+					"slider4": {
+						"title": "More Tips",
+						"description": "Receive higher tips through the integrated Fresha payment system and excellent customer satisfaction."
+					}
+				}
+			},
+			"support": {
+				"hero": {
+					"headline": "Dedicated To Your <i class='font-semibold' style='color:#6E00B7;font-family:emoji;'>Success</i>",
+					"subheadline": "Every business is unique — and so is our support. We’re here to help you thrive every step of the way."
+				},
+				"sections": {
+					"section1": {
+						"title": "Personal Support Manager",
+						"description": "Work closely with a dedicated success manager to unlock your full potential on the platform."
+					},
+					"section2": {
+						"title": "Brand Assistance",
+						"description": "Your account manager will help present your brand in the best possible light."
+					},
+					"section3": {
+						"title": "24/7 Priority Support",
+						"description": "Need help? Our support team is always available—day or night."
+					},
+					"section4": {
+						"title": "Easy Data Migration",
+						"description": "Switching platforms? We'll handle the transfer of your data with care and speed."
+					},
+					"section5": {
+						"title": "Custom Solutions",
+						"description": "Got a specific request or challenge? Let's solve it together."
+					},
+					"section6": {
+						"title": "Expert Advice",
+						"description": "Receive professional advice from our knowledgeable product specialists"
+					}
+				}
+			},
+			"supportSection": {
+				"mainHeading": "Always Here For You – <i class='font-semibold' style='color:#6E00B7;font-family:emoji;'>Anytime, Anywhere</i>",
+				"subtext": "Our award-winning support team is available 24/7 to keep your business running smoothly.",
+				"section1": {
+					"title": "Help Center",
+					"description": "Browse our knowledge base for expert tips, how-to guides, and useful insights.",
+					"button": "Go to Help Center"
+				},
+				"section2": {
+					"title": "Get Support",
+					"description": "Reach out to us by phone or email — our team is ready to help whenever you need it.",
+					"button": "Contact Us"
+				}
+			},
+			"faq_section": {
+				"main_heading": "Frequently Asked <i class='font-semibold' style='color:#6E00B7;font-family:emoji;'>Questions</i>",
+				"q1": {
+					"question": "What is the Styling Corner platform?",
+					"answer": "Our platform gives you access to genuine customer reviews that help you better assess the quality and service of different salons. Enjoy the peace of mind that your appointment will be a positive experience!"
+				},
+				"q2": {
+					"question": "How does booking work on the platform?",
+					"answer": "Bookings are made through our user-friendly interface. You can select dates, book services, and process payments securely. Our system guides you through every step of the booking process."
+				},
+				"q3": {
+					"question": "Can I change or cancel my appointment?",
+					"answer": "Yes, you can change or cancel your appointments free of charge up to 24 hours before the scheduled time. You can access and manage your bookings at any time via your customer account."
+				},
+				"q4": {
+					"question": "Are there exclusive offers for app users?",
+					"answer": "Absolutely! App users get access to exclusive offers, early booking options, and special discounts. Download our app to take advantage of these benefits."
+				}
+			},
+			"everyonePlatform": {
+				"heading": "A Platform For <i class='font-semibold' style='color:#6E00B7;font-family:emoji;'>Everyone</i>"
+			},
+			"cta_section": {
+				"heading": "Ready To <i class='font-semibold' style='color:#6E00B7;font-family:emoji;'>Grow?</i>",
+				"subheading": "Join the Styling Corner network and take your business to the next level.",
+				"button": "Start Now"
+			},
+			"app_section": {
+				"heading": "Get The <i class='font-semibold' style='color:#6E00B7;font-family:emoji;'>Styling Corner App</i>",
+				"subheading": "Discover and book beauty and wellness experiences near you – anytime, anywhere.",
+				"customer_app_title": "Booking App For Customers",
+				"customer_app_description": "Book beauty and wellness experiences near you",
+				"business_app_title": "Business App For Companies",
+				"business_app_description": "Simple, flexible and powerful software for managing your business – even on the go",
+				"app_store": "Available on App Store",
+				"play_store": "Available on Play Store"
+			}
+		}
+	}
+}

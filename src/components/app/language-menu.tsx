@@ -35,6 +35,8 @@ export const LanguageMenu = ({ value, options, icon, onChange, className }: List
 								<span className="fi fi-us text-lg" />
 							)}
 							{value === Language.DE && <span className="fi fi-ch text-lg" />}
+							{value === Language.FR && <span className="fi fi-fr text-lg" />}
+							{value === Language.IT && <span className="fi fi-it text-lg" />}
 							<span className="text-lg">{value === 'en-US' ? 'ENG' : value}</span>
 						</span>
 						<span className="pointer-events-none flex items-center">
@@ -54,8 +56,7 @@ export const LanguageMenu = ({ value, options, icon, onChange, className }: List
 								<Listbox.Option
 									key={index}
 									className={({ active }) =>
-										`relative cursor-pointer z-50 select-none py-2 pl-10 font-semibold pr-4 capitalize text-md ${
-											active ? 'bg-gray-200 text-main' : 'text-secondary bg-white'
+										`relative cursor-pointer z-50 select-none py-2 pl-10 font-semibold pr-4 capitalize text-md ${active ? 'bg-gray-200 text-main' : 'text-secondary bg-white'
 										}`
 									}
 									value={option}>
@@ -64,6 +65,8 @@ export const LanguageMenu = ({ value, options, icon, onChange, className }: List
 											<span className={`block truncate ${selected ? 'font-bold' : 'font-medium'}`}>
 												{index === 0 && <span className="fi fi-us text-lg" />}
 												{index === 1 && <span className="fi fi-ch text-lg" />}
+												{index === 2 && <span className="fi fi-fr text-lg" />}
+												{index === 3 && <span className="fi fi-it text-lg" />}
 											</span>
 											{selected ? (
 												<span className="absolute inset-y-0 left-0 flex items-center pl-3 text-primary">

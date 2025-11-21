@@ -430,7 +430,7 @@ export const Auth = () => {
 							<LanguageMenu
 								value={i18n.language || window.localStorage.i18nextLng}
 								onChange={changeLanguage}
-								options={['en', 'de']}
+								options={['en', 'de', 'fr', 'it']}
 								className="!bg-primary-light"
 							/>
 						</div>

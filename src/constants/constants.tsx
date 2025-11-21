@@ -1,6 +1,8 @@
 export enum Language {
 	EN = 'en',
-	DE = 'de'
+	DE = 'de',
+	FR = 'fr',
+	IT = 'it'
 }
 
 export enum AuthOptions {

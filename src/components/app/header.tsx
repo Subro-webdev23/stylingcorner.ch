@@ -52,7 +52,7 @@ export const AppHeader = ({ navigationItems, onLogoClick }: HeaderProps) => {
 						<LanguageMenu
 							value={i18n.language || window.localStorage.i18nextLng}
 							onChange={changeLanguage}
-							options={['en', 'de']}
+							options={['en', 'de', 'fr', 'it']}
 						/>
 					</div>
 
@@ -61,7 +61,7 @@ export const AppHeader = ({ navigationItems, onLogoClick }: HeaderProps) => {
 							<LanguageMenu
 								value={i18n.language || window.localStorage.i18nextLng}
 								onChange={changeLanguage}
-								options={['en', 'de']}
+								options={['en', 'de', 'fr', 'it']}
 							/>
 						</div>
 					</div>
@@ -340,7 +340,7 @@ export const DashboardHeader = ({ navigationItems, onLogoClick }: HeaderProps) =
 								<LanguageMenu
 									value={i18n.language || window.localStorage.i18nextLng}
 									onChange={changeLanguage}
-									options={['en', 'de']}
+									options={['en', 'de','fr','it']}
 								/>
 
 								<Menu as="div" className="relative z-50">
@@ -533,7 +533,7 @@ export const DashboardHeader = ({ navigationItems, onLogoClick }: HeaderProps) =
 								<LanguageMenu
 									value={i18n.language || window.localStorage.i18nextLng}
 									onChange={changeLanguage}
-									options={['en', 'de']}
+									options={['en', 'de', 'fr', 'it']}
 								/>
 
 								<Menu as="div" className="relative z-50">
@@ -763,7 +763,7 @@ export const HomeHeader = () => {
 							<LanguageMenu
 								value={i18n.language || window.localStorage.i18nextLng}
 								onChange={changeLanguage}
-								options={['en', 'de']}
+								options={['en', 'de', 'fr', 'it']}
 								className="text-xs !text-black"
 							/>
 							<Link
@@ -836,7 +836,7 @@ export const HomeHeader = () => {
 							<LanguageMenu
 								value={i18n.language || window.localStorage.i18nextLng}
 								onChange={changeLanguage}
-								options={['en', 'de']}
+								options={['en', 'de', 'fr', 'it']}
 								className="text-sm"
 							/>
 						</div>
@@ -1058,7 +1058,7 @@ const MobileMenu = ({ navigationItems, isOpen, onLogoClick, onClose }: MobileMen
 								<LanguageMenu
 									value={i18n.language || window.localStorage.i18nextLng}
 									onChange={changeLanguage}
-									options={['en', 'de']}
+									options={['en', 'de', 'fr', 'it']}
 									className="text-sm"
 								/>
 							</div>
